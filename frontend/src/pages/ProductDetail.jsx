@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { productsData, getProductBySlug, categoriesData } from '../data/productsData';
 import EnquiryModal from '../components/EnquiryModal';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 export default function ProductDetail() {
   const { productSlug } = useParams();
@@ -29,6 +30,7 @@ export default function ProductDetail() {
   const [selectedImage, setSelectedImage] = useState(product?.mainImage || '/assets/images/ss barrel nipple.png');
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
   const [isEnquiryModalOpen, setIsEnquiryModalOpen] = useState(false);
+  const [rfqStatus, setRfqStatus] = useState({ state: 'idle', error: '' });
 
   // Update selected image if product changes
   useEffect(() => {
@@ -36,6 +38,7 @@ export default function ProductDetail() {
       setSelectedImage(product.mainImage || product.galleryImages?.[0] || '/assets/images/ss barrel nipple.png');
       setActiveTab('description');
       setOpenFaqIndex(0);
+      setRfqStatus({ state: 'idle', error: '' });
     }
   }, [productSlug]);
 
@@ -67,6 +70,20 @@ export default function ProductDetail() {
 
   const toggleFaq = (index) => {
     setOpenFaqIndex(prev => (prev === index ? -1 : index));
+  };
+
+  const handleRfqSubmit = async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    if (rfqStatus.state === 'sending') return;
+    setRfqStatus({ state: 'sending', error: '' });
+    try {
+      await sendEnquiry({ ...Object.fromEntries(new FormData(form)), product: product.name });
+      form.reset();
+      setRfqStatus({ state: 'sent', error: '' });
+    } catch (err) {
+      setRfqStatus({ state: 'idle', error: err.message });
+    }
   };
 
   return (
@@ -503,37 +520,34 @@ export default function ProductDetail() {
                   <div className="inline-rfq-form-wrap">
                     <form 
                       className="inline-rfq-form"
-                      onSubmit={(e) => {
-                        e.preventDefault();
-                        alert('Thank you! Your quotation request has been submitted to Sunrise Industries sales engineering.');
-                      }}
+                      onSubmit={handleRfqSubmit}
                     >
                       <div className="form-grid-2">
                         <div className="form-group">
                           <label>Full Name *</label>
-                          <input type="text" required placeholder="Your Name" />
+                          <input type="text" name="name" required placeholder="Your Name" />
                         </div>
                         <div className="form-group">
                           <label>Phone / WhatsApp *</label>
-                          <input type="tel" required placeholder="+91 98765 43210" />
+                          <input type="tel" name="phone" required placeholder="+91 98765 43210" />
                         </div>
                       </div>
 
                       <div className="form-grid-2">
                         <div className="form-group">
                           <label>Email Address *</label>
-                          <input type="email" required placeholder="purchase@company.com" />
+                          <input type="email" name="email" required placeholder="purchase@company.com" />
                         </div>
                         <div className="form-group">
                           <label>Company / Location</label>
-                          <input type="text" placeholder="Company Name & City" />
+                          <input type="text" name="company" placeholder="Company Name & City" />
                         </div>
                       </div>
 
                       <div className="form-grid-3">
                         <div className="form-group">
                           <label>Preferred Grade</label>
-                          <select defaultValue="SS 304">
+                          <select name="grade" defaultValue="SS 304">
                             <option value="SS 304">SS 304 / 304L</option>
                             <option value="SS 316">SS 316 / 316L</option>
                             <option value="MS Black">Mild Steel Black</option>
@@ -543,21 +557,30 @@ export default function ProductDetail() {
                         </div>
                         <div className="form-group">
                           <label>Size Required</label>
-                          <input type="text" placeholder='e.g. 1" NB SCH 40' />
+                          <input type="text" name="size" placeholder='e.g. 1" NB SCH 40' />
                         </div>
                         <div className="form-group">
                           <label>Quantity</label>
-                          <input type="text" placeholder="e.g. 200 Pcs" />
+                          <input type="text" name="quantity" placeholder="e.g. 200 Pcs" />
                         </div>
                       </div>
 
                       <div className="form-group">
                         <label>Additional Notes / Length / Drawing Specs</label>
-                        <textarea rows="3" placeholder="Specify any custom lengths, thread types, or delivery timelines..."></textarea>
+                        <textarea name="notes" rows="3" placeholder="Specify any custom lengths, thread types, or delivery timelines..."></textarea>
                       </div>
 
-                      <button type="submit" className="btn btn-primary btn-lg mt-3">
-                        Submit RFQ Now &rarr;
+                      <input type="text" name="website" className="form-hp" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+
+                      {rfqStatus.state === 'sent' && (
+                        <p className="form-success" role="status">
+                          Thank you! Your quotation request has been sent to Sunrise Industries sales engineering.
+                        </p>
+                      )}
+                      {rfqStatus.error && <p className="form-error" role="alert">{rfqStatus.error}</p>}
+
+                      <button type="submit" className="btn btn-primary btn-lg mt-3" disabled={rfqStatus.state === 'sending'}>
+                        {rfqStatus.state === 'sending' ? 'Sending…' : <>Submit RFQ Now &rarr;</>}
                       </button>
                     </form>
                   </div>

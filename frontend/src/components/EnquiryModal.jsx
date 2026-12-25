@@ -1,6 +1,12 @@
 import React, { useState } from 'react';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
-export default function EnquiryModal({ isOpen, onClose, productName = 'SS Barrel Nipple' }) {
+// Keyed by product so the form never keeps the previous product's details
+export default function EnquiryModal({ productName = 'SS Barrel Nipple', ...props }) {
+  return <EnquiryModalForm key={productName} productName={productName} {...props} />;
+}
+
+function EnquiryModalForm({ isOpen, onClose, productName }) {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -9,26 +15,40 @@ export default function EnquiryModal({ isOpen, onClose, productName = 'SS Barrel
     grade: 'SS 304',
     size: '1/2" NB',
     quantity: '100 Pcs',
-    notes: `Looking for quote on ${productName}. Please share pricing and dispatch lead time.`
+    notes: `Looking for quote on ${productName}. Please share pricing and dispatch lead time.`,
+    website: ''
   });
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
 
   if (!isOpen) return null;
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      // simulate submission
-      setSubmitted(false);
-      onClose();
-    }, 2500);
+    if (sending) return;
+    setSending(true);
+    setError('');
+    try {
+      await sendEnquiry({ ...formData, product: productName });
+      setSubmitted(true);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setSending(false);
+    }
+  };
+
+  const handleClose = () => {
+    setSubmitted(false);
+    setError('');
+    onClose();
   };
 
   return (
-    <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true">
+    <div className="modal-backdrop" onClick={handleClose} role="dialog" aria-modal="true">
       <div className="modal-container" onClick={(e) => e.stopPropagation()}>
-        <button className="modal-close-btn" onClick={onClose} aria-label="Close modal">
+        <button className="modal-close-btn" onClick={handleClose} aria-label="Close modal">
           &times;
         </button>
 
@@ -155,9 +175,21 @@ export default function EnquiryModal({ isOpen, onClose, productName = 'SS Barrel
               />
             </div>
 
+            <input
+              type="text"
+              name="website"
+              className="form-hp"
+              tabIndex={-1}
+              autoComplete="off"
+              aria-hidden="true"
+              value={formData.website}
+              onChange={(e) => setFormData({...formData, website: e.target.value})}
+            />
+
             <div className="modal-actions">
-              <button type="submit" className="btn btn-primary modal-submit-btn">
-                Submit RFQ & Get Quote &rarr;
+              {error && <p className="form-error" role="alert">{error}</p>}
+              <button type="submit" className="btn btn-primary modal-submit-btn" disabled={sending}>
+                {sending ? 'Sending…' : <>Submit RFQ & Get Quote &rarr;</>}
               </button>
               <p className="privacy-note">
                 🔒 Direct factory price. No spam. MTC 3.1 test certificates provided on request.

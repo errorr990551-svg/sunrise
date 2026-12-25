@@ -1963,6 +1963,35 @@
   margin: 0.65rem 0 0;
 }
 
+.form-error,
+.form-success {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  font-size: 0.92rem;
+}
+
+.form-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+.form-success {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+}
+
+/* Spam trap: hidden from people, filled in by bots */
+.form-hp {
+  position: absolute !important;
+  left: -9999px;
+  width: 1px !important;
+  height: 1px;
+  opacity: 0;
+}
+
 .modal-success-state {
   text-align: center;
   padding: 2.5rem 1rem;
