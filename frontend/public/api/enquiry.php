@@ -5,6 +5,10 @@
  * Every valid enquiry is also appended to a private file outside public_html
  * (domains/<domain>/enquiries/YYYY-MM.jsonl), so a lead is not lost if the
  * email is delayed or filtered.
+ *
+ * Mail goes out through a real mailbox (SMTP) when enquiries/smtp.json exists:
+ *   {"user": "noreply@ssnipples.in", "password": "..."}
+ * That file lives on the server only; never commit it. Without it, PHP mail() is used.
  */
 declare(strict_types=1);
 
@@ -37,6 +41,44 @@ function clean(mixed $value, int $max, bool $multiline = false): string
         $text = preg_replace('/[\p{C}\s]+/u', ' ', $text);
     }
     return mb_substr(trim($text ?? ''), 0, $max);
+}
+
+/** Sends one message through an authenticated mailbox. Throws RuntimeException on any refusal. */
+function smtp_send(array $config, string $to, string $message): void
+{
+    $fp = @stream_socket_client($config['server'] ?? 'ssl://smtp.hostinger.com:465', $code, $reason, 10);
+    if (!$fp) {
+        throw new RuntimeException("connect failed: $reason");
+    }
+    stream_set_timeout($fp, 15);
+    $step = function (string $name, ?string $command, int $expected) use ($fp): void {
+        if ($command !== null) {
+            fwrite($fp, $command . "\r\n");
+        }
+        do {
+            $line = fgets($fp, 1000);
+            if ($line === false) {
+                throw new RuntimeException("$name: no answer");
+            }
+        } while (isset($line[3]) && $line[3] === '-');
+        if ((int) $line !== $expected) {
+            throw new RuntimeException("$name: " . trim($line));
+        }
+    };
+    try {
+        $step('greeting', null, 220);
+        $step('EHLO', 'EHLO ' . substr(strrchr($config['user'], '@'), 1), 250);
+        $step('AUTH', 'AUTH LOGIN', 334);
+        $step('AUTH user', base64_encode($config['user']), 334);
+        $step('AUTH password', base64_encode($config['password']), 235);
+        $step('MAIL FROM', 'MAIL FROM:<' . $config['user'] . '>', 250);
+        $step('RCPT TO', 'RCPT TO:<' . $to . '>', 250);
+        $step('DATA', 'DATA', 354);
+        $step('message', preg_replace('/^\./m', '..', rtrim($message, "\r\n")) . "\r\n.", 250);
+        fwrite($fp, "QUIT\r\n");
+    } finally {
+        fclose($fp);
+    }
 }
 
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
@@ -125,21 +167,37 @@ array_push($lines, '', 'Requirement details:', $enquiry['notes'] !== '' ? $enqui
 array_push($lines, 'Page: ' . $enquiry['page'], 'Received: ' . $received, '', 'Reply to this email to answer the customer directly.');
 
 $subject = 'Quote request: ' . ($enquiry['product'] !== '' ? $enquiry['product'] : 'Website') . ' - ' . $enquiry['name'];
-$headers = [
-    'From'                      => 'Sunrise Industries Website <' . ENQUIRY_FROM . '>',
+$smtp = json_decode((string) @file_get_contents($dir . '/smtp.json'), true);
+$from = $smtp['user'] ?? ENQUIRY_FROM;
+
+$encodedSubject = mb_encode_mimeheader($subject, 'UTF-8', 'B', "\r\n");
+$body           = chunk_split(base64_encode(implode("\r\n", $lines)));
+$headers        = [
+    'From'                      => 'Sunrise Industries Website <' . $from . '>',
     'Reply-To'                  => $enquiry['email'],
     'MIME-Version'              => '1.0',
     'Content-Type'              => 'text/plain; charset=UTF-8',
     'Content-Transfer-Encoding' => 'base64',
 ];
 
-$sent = mail(
-    ENQUIRY_TO,
-    mb_encode_mimeheader($subject, 'UTF-8', 'B', "\r\n"),
-    chunk_split(base64_encode(implode("\r\n", $lines))),
-    $headers,
-    '-f' . ENQUIRY_FROM
-);
+if ($smtp) {
+    $headers = [
+        'Date'       => date(DATE_RFC2822),
+        'Message-ID' => '<' . bin2hex(random_bytes(16)) . strrchr($from, '@') . '>',
+        'To'         => ENQUIRY_TO,
+        'Subject'    => $encodedSubject,
+    ] + $headers;
+    $head = implode("\r\n", array_map(fn ($name, $value) => "$name: $value", array_keys($headers), $headers));
+    try {
+        smtp_send($smtp, ENQUIRY_TO, $head . "\r\n\r\n" . $body);
+        $sent = true;
+    } catch (RuntimeException $e) {
+        error_log('enquiry.php: SMTP ' . $e->getMessage());
+        $sent = false;
+    }
+} else {
+    $sent = mail(ENQUIRY_TO, $encodedSubject, $body, $headers, '-f' . $from);
+}
 
 $file   = $dir . '/' . gmdate('Y-m') . '.jsonl';
 $record = json_encode(['received' => $received, 'emailed' => $sent] + $enquiry, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
@@ -150,7 +208,7 @@ if (@file_put_contents($file, $record . "\n", FILE_APPEND | LOCK_EX) === false) 
 }
 
 if (!$sent) {
-    error_log('enquiry.php: mail() refused the message');
+    error_log('enquiry.php: the enquiry was saved but not emailed');
     respond(502, ['ok' => false, 'error' => 'We could not send your request. Please call or WhatsApp +91 62641 31446.']);
 }
 
