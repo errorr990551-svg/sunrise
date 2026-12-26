@@ -212,3 +212,9 @@ h3.section-gap { font-size: 1.35rem; margin-bottom: 0.75rem; }
   .stack-table td { min-width: 0; padding: 0.15rem 0; border: 0; }
   .stack-table td::before { content: attr(data-label) ': '; color: var(--text-muted); font-weight: 600; }
 }
+
+/* Long words in the trust figures must stay inside their box on tablets and desktops too */
+@media (min-width: 769px) {
+  .stat-card { min-width: 0; }
+  .stat-number { font-size: clamp(1.5rem, 2.5vw, 2.25rem); }
+}
