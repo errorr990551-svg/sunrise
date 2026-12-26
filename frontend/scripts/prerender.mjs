@@ -89,6 +89,7 @@ ${built.map(({ path, module, data = [] }) => {
 // Plain-text guide to the site for AI assistants (llmstxt.org)
 const line = ({ path, seo }) => `- [${seo.title.split(' | ')[0]}](${SITE_URL}${path}): ${seo.description}`;
 const inSection = (test) => built.filter((page) => test(page.path)).map(line).join('\n');
+// Plain hyphens, because some readers guess the wrong encoding for .txt files
 save('llms.txt', `# Sunrise Industries
 
 > Manufacturer, stockist and exporter of stainless steel, mild steel and brass pipe nipples in Ahmedabad, Gujarat, India. Also supplies flanges, couplings, tubes, sheets, brass parts and CNC-machined parts. Working since 2010.
@@ -116,7 +117,7 @@ ${inSection((path) => path.startsWith('/product/'))}
 ## States and cities supplied
 
 ${states.map((state) => `- [${state.name}](${SITE_URL}/${state.slug}): ${state.cities.map((city) => `[${city.name}](${SITE_URL}/${state.slug}/${city.slug})`).join(', ')}`).join('\n')}
-`);
+`.replace(/[–—]/g, '-'));
 
 // Old addresses that used to show a city page without its state
 const cityRedirects = states.flatMap((state) => state.cities.map((city) => `  RewriteRule ^${city.slug}/?$ ${SITE_URL}/${state.slug}/${city.slug} [R=301,L]`));
