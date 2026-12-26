@@ -326,7 +326,7 @@ export const categoryDetails = {
   },
 
   'ss-ms-tubes': {
-    intro: 'Tube is bought by standard first and size second, because the standard tells you what was tested. The first table goes from the job to the tube. The second shows what each standard covers, so that two quotes can be compared fairly.',
+    intro: 'Tube is bought by standard first and size second, because the standard tells you what was tested. The first table goes from the job to the tube. The second shows what each standard covers, so that two quotes can be compared fairly. Our stainless steel tubes carry the BIS mark.',
     jobs: {
       columns: ['Your job', 'Tube to order', 'Standard to quote', 'Buying note'],
       rows: [
@@ -384,7 +384,7 @@ export const categoryDetails = {
       'Photograph dents before the truck leaves.'
     ],
     faqs: [
-      { q: 'Does stainless tube need a BIS mark in India?', a: 'Stainless steel pipes and tubes for general service come under the Stainless Steel Pipes and Tubes (Quality Control) Order, 2025. It covers IS 17875 (seamless) and IS 17876 (welded) and has applied since 1 August 2025. Mild steel tube to IS 1239 Part 1 is also on the BIS compulsory list. Scope and exemptions can change, so check the current list on the BIS website and ask for the licence number with your quote.' },
+      { q: 'Does stainless tube need a BIS mark in India?', a: 'Stainless steel pipes and tubes for general service come under the Stainless Steel Pipes and Tubes (Quality Control) Order, 2025. It covers IS 17875 (seamless) and IS 17876 (welded) and has applied since 1 August 2025. Mild steel tube to IS 1239 Part 1 is also on the BIS compulsory list. Our stainless steel tubes carry the BIS mark. Ask for the licence number with your quote and match it with the mark on the tube. Scope and exemptions can change, so check the current list on the BIS website.' },
       { q: 'Can ASTM A554 tube carry pressure?', a: 'It should not. A554 is a mechanical tube standard for frames, furniture and railings. For pressure, order ASTM A269, A213 or A249 tube, or A312 pipe.' },
       { q: 'How do I avoid getting a 200-series tube in place of SS 304?', a: 'The two look the same when new, but 200-series steel has less nickel and rusts sooner outdoors. Write SS 304 and the standard on the order, ask for the mill certificate and test one length from each bundle with a PMI gun.' }
     ]
