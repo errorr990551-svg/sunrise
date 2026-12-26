@@ -12,7 +12,6 @@ export const categoriesData = [
     h1: 'SS Nipples: Types, Sizes, Grades and Threads',
     primaryKeywords: 'SS nipples manufacturer in Ahmedabad, stainless steel nipples, SS pipe nipple supplier India, SS nipple exporter',
     heroSubheading: 'An SS nipple is a short stainless steel pipe piece with male threads that joins two female fittings. We make hex, barrel, close, reducing and hose types in SS 304 and 316, with BSP or NPT threads.',
-    description: 'Sunrise Industries is a manufacturer and exporter of stainless steel nipples in Ahmedabad, Gujarat. Operating 10+ precision CNC turning and threading lines, we supply standard stock sizes and bespoke nipples machined directly to client drawings. Nipples are made to ASTM A733 with ASME B1.20.1 or ISO 7-1 threads, checked with Go/No-Go gauges, and supplied with an MTC 3.1 on request.',
     image: '/assets/images/ss-barrel-nipple.webp',
     productSlugs: [
       'ss-barrel-nipple',
@@ -42,7 +41,6 @@ export const categoriesData = [
     h1: 'MS Nipples Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'MS nipples manufacturer in Ahmedabad, mild steel nipples, MS pipe nipple supplier India, GI nipple manufacturer, carbon steel nipple',
     heroSubheading: 'An MS nipple is a short mild steel pipe piece, threaded at one or both ends, that joins two fittings. We supply black and galvanised types from 1/8" to 4", with BSP or NPT threads.',
-    description: 'Manufactured from heavy-duty IS 1239 and ASTM A53 / A106 carbon steel pipe, our MS nipples offer exceptional tensile strength and pressure resistance for water supply, fire fighting, steam lines, and HVAC networks. Available in black unplated and GI zinc-galvanised coatings.',
     image: '/assets/images/ss-close-nipple.webp',
     productSlugs: [
       'ms-barrel-nipple',
@@ -63,7 +61,6 @@ export const categoriesData = [
     h1: 'Brass Nipples Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'brass nipples manufacturer in Ahmedabad, brass pipe nipple, brass hex nipple supplier India, brass threaded nipple, CNC brass nipple',
     heroSubheading: 'A brass nipple joins two female-threaded fittings on water, air and gas lines. We machine barrel, hex, close and reducing types from 1/8" to 2", with BSP or NPT threads.',
-    description: 'Sunrise Industries manufactures brass nipples in barrel, hex, close and reducing configurations on precision CNC machines from extruded brass rod and tube. Excellent corrosion resistance in water and air, non-sparking, with sharp leak-tight threads in BSP and NPT standards.',
     image: '/assets/images/ss-hex-nipple.webp',
     productSlugs: ['brass-barrel-nipple', 'brass-hex-nipple', 'brass-close-nipple', 'brass-reducing-nipple']
   },
@@ -79,7 +76,6 @@ export const categoriesData = [
     h1: 'SS Flanges Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'SS flanges manufacturer in Ahmedabad, stainless steel flanges, SS flange supplier India, ASME B16.5 flanges, SS 316 flanges',
     heroSubheading: 'An SS flange joins pipe to pipe, valves or equipment with bolts and a gasket, so the joint can be opened again. We supply slip-on, weld neck, blind, socket weld and threaded types in SS 304 and 316, Class 150 to 600.',
-    description: 'Forged and CNC-machined stainless steel flanges manufactured to ASME B16.5 standards in SS 304, 304L, 316, and 316L. Available in Class 150 to 600 in raised face (RF), flat face (FF), and RTJ configurations from 1/2" to 24" NB.',
     image: '/assets/images/ss-pipe-fittings-range.webp',
     productSlugs: [
       'ss-slip-on-flange',
@@ -105,7 +101,6 @@ export const categoriesData = [
     h1: 'SS Couplings Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'SS couplings manufacturer in Ahmedabad, stainless steel couplings, SS pipe coupling supplier India, SS threaded coupling, SS 316 coupling',
     heroSubheading: 'An SS coupling is a short sleeve that joins two pipes end to end. We make full, half, reducing, threaded and socket weld types in SS 304 and 316, from 1/8" to 4".',
-    description: 'Sunrise Industries manufactures and supplies high-grade stainless steel couplings in forged and bar-machined construction to ASME B16.11 and ASTM A182 standards. Available in full, half, reducing, hex, extended, welded and socket weld configurations in SS 304, 304L, 316, and 316L.',
     image: '/assets/images/ss-reducing-nipple.webp',
     productSlugs: [
       'ss-full-coupling',
@@ -131,7 +126,6 @@ export const categoriesData = [
     h1: 'SS & MS Tubes Manufacturer & Stockist in Ahmedabad',
     primaryKeywords: 'SS tubes supplier in Ahmedabad, stainless steel tubes, MS tubes manufacturer, SS square tube, SS seamless tube',
     heroSubheading: 'We supply stainless steel and mild steel tubes in round, square and rectangular sections, seamless or welded. SS tubes come in 304 and 316 to ASTM A269 and A554.',
-    description: 'Sunrise Industries stocks and supplies stainless steel and mild steel tubes across round, square, and rectangular cross sections. Available in seamless and welded forms to ASTM A269, A213, A554, and IS 4923 specifications, cut to exact lengths with satin, 2B, mirror, black and GI finishes.',
     image: '/assets/images/cnc-turning-ss-nipple.webp',
     productSlugs: [
       'ss-round-tube',
@@ -158,7 +152,6 @@ export const categoriesData = [
     h1: 'SS Sheets & Circles Supplier & Stockist in Ahmedabad',
     primaryKeywords: 'SS sheet supplier in Ahmedabad, stainless steel sheets, SS 304 sheet, SS circles manufacturer, SS perforated sheet',
     heroSubheading: 'We stock SS 304 and 316 sheets, perforated sheets, circles and chequered plates in Ahmedabad. Choose 2B, BA or No. 4 finish, to ASTM A240.',
-    description: 'Sunrise Industries stocks and supplies premium stainless steel sheets, perforated sheets, circles and chequered plates in SS 304, 304L, 316 and 316L in Ahmedabad. Available in 2B, BA, No. 4 satin and mirror finishes to ASTM A240, cut to size for fabrication, dairy, pharma and architectural applications.',
     image: '/assets/images/cnc-turning-ss-nipple.webp',
     productSlugs: [
       'ss-304-sheet',
@@ -184,7 +177,6 @@ export const categoriesData = [
     h1: 'Brass Parts Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'brass parts manufacturer in Ahmedabad, CNC brass components, brass turned parts, brass fittings supplier India, custom brass parts',
     heroSubheading: 'We machine brass parts on CNC lathes to your drawing: turned components, fittings, bushes, nuts, washers and inserts, in small or bulk quantities.',
-    description: 'Sunrise Industries is a manufacturer and supplier of precision CNC brass parts in Ahmedabad. We machine high-grade free-cutting brass (CW614N, CW617N, IS 319) into turned components, pipe fittings, bushes, hex nuts, washers, threaded inserts, cable glands and terminals with micron tolerances for plumbing, gas, electrical and OEM applications.',
     image: '/assets/images/custom-cnc-nipples.webp',
     productSlugs: [
       'brass-turned-parts',
@@ -209,7 +201,6 @@ export const categoriesData = [
     h1: 'Custom Manufacturing Services in Ahmedabad',
     primaryKeywords: 'custom manufacturing Ahmedabad, custom metal parts manufacturer India, contract manufacturing metal, build to print manufacturer, custom metal fabrication',
     heroSubheading: 'We make custom parts in stainless steel, mild steel, brass and aluminium. Services cover fabrication, prototypes, sheet metal work and mass production.',
-    description: 'Sunrise Industries provides end-to-end custom metal manufacturing services in Ahmedabad, Gujarat. Operating an ISO 9001:2015 certified facility, we deliver custom metal fabrication, rapid prototype development, mass production, sheet metal fabrication, laser cutting, press components, welding fabrication, and surface finishing under one roof.',
     image: '/assets/images/cnc-machinist-workshop.webp',
     productSlugs: [
       'custom-metal-fabrication',
@@ -234,7 +225,6 @@ export const categoriesData = [
     h1: 'CNC Machining Services in Ahmedabad',
     primaryKeywords: 'CNC machining services Ahmedabad, custom CNC machining India, CNC turning services, CNC milling services, precision machined components',
     heroSubheading: 'We machine parts to your drawing in stainless steel, mild steel, brass and aluminium. Services cover CNC turning, milling, VMC and multi-axis work, from one prototype to a production batch.',
-    description: 'Sunrise Industries delivers comprehensive CNC machining services in Ahmedabad. We operate high-precision CNC turning, CNC milling, vertical machining centers (VMC), CNC drilling, CNC thread cutting, precision shafts and bushes manufacturing, multi-axis machining, and custom CNC fasteners production in SS, MS, brass and aluminium.',
     image: '/assets/images/custom-cnc-nipples.webp',
     productSlugs: [
       'cnc-turning',

@@ -16,7 +16,7 @@ const camel = (slug) => slug.replace(/-(\w)/g, (_, letter) => letter.toUpperCase
 export const pages = [
   { path: '/', module: 'src/pages/Home.jsx' },
   { path: '/products', module: 'src/pages/Products.jsx', data: ['src/data/productsData.js'] },
-  ...categoriesData.map((category) => ({ path: `/product-category/${category.slug}`, module: 'src/pages/CategoryDetail.jsx', data: ['src/data/productsData.js', 'src/data/categoryGuides.js', 'src/data/productBulk.js'] })),
+  ...categoriesData.map((category) => ({ path: `/product-category/${category.slug}`, module: 'src/pages/CategoryDetail.jsx', data: ['src/data/productsData.js', 'src/data/categoryGuides.js', 'src/data/categoryDetails.js', 'src/data/productBulk.js'] })),
   ...Object.keys(productsData).map((slug) => ({ path: `/product/${slug}`, module: 'src/pages/ProductDetail.jsx', data: ['src/data/productsData.js', 'src/data/productBulk.js', 'src/data/bulkTables.js'] })),
   { path: '/bulk-orders', module: 'src/pages/BulkOrders.jsx', data: ['src/data/bulkTables.js'] },
   { path: '/about-us', module: 'src/pages/AboutUs.jsx' },
