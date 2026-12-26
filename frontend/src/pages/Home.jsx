@@ -1,6 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import FaqAccordion from '../components/FaqAccordion';
+import Img from '../components/Img';
+import QuoteSection from '../components/QuoteSection';
+import Seo from '../components/Seo';
+import { faqSchema, itemListSchema } from '../seo/schema';
+import { categoriesData } from '../data/categoriesData';
+import { states } from '../data/locations';
 
 const homeFaqs = [
   { q: 'What is an SS nipple?', a: 'A short piece of stainless steel pipe, threaded on one or both ends, used to connect two pipe fittings such as valves, couplings or elbows.' },
@@ -20,28 +26,37 @@ const homeFaqs = [
 export default function Home() {
   return (
     <>
+      <Seo
+        title="SS Nipple Manufacturer in Ahmedabad | Sunrise Industries"
+        description="SS nipple manufacturer in Ahmedabad since 2010. Hex, barrel, close, reducing and hose nipples in SS 304 and 316, BSP and NPT. Get a quote today."
+        path="/"
+        extra={[
+          itemListSchema('Product categories', categoriesData.map((category) => ({ name: category.name, path: category.url }))),
+          faqSchema(homeFaqs)
+        ]}
+      />
       {/* Section 1: Hero Banner */}
       <section className="hero">
         <div className="container">
           <div className="hero-content">
             <div className="hero-tagline">
-              <h2>SS Nipple Manufacturer, Stockist and Exporter</h2>
+              <p>Made and stocked in Ahmedabad since 2010</p>
             </div>
-            <h1>Stainless Steel Nipples, Stocked and Made to Order in India</h1>
+            <h1>SS Nipple Manufacturer and Exporter in Ahmedabad, India</h1>
             <p className="hero-subhead">
               Hex, barrel, close, reducing and hose nipples in SS 304 and SS 316, plus MS and brass. Standard sizes from stock, special sizes machined to your drawing.
             </p>
             <p className="hero-desc">
-              A nipple is a small part that causes big problems when it's wrong. A thread that doesn't match, a grade that corrodes in six months, a length that leaves no room for a spanner: any of these can stop a line or a production shift. Sunrise Industries has been manufacturing and supplying stainless steel nipples in Ahmedabad for all over india since 2010, and we treat the small part with the care the big system deserves.
+              A nipple is a small part that causes big problems when it's wrong. A thread that doesn't match, a grade that corrodes in six months, a length that leaves no room for a spanner: any of these can stop a line or a production shift. Sunrise Industries has been manufacturing stainless steel nipples in Ahmedabad and supplying them across India since 2010, and we treat the small part with the care the big system deserves.
             </p>
 
             <div className="hero-actions">
               <a href="#quote-form" className="btn btn-primary btn-lg">
                 Get a Nipple Quote <span className="btn-arrow">&rarr;</span>
               </a>
-              <a href="#nipple-range" className="btn btn-outline-white btn-lg">
+              <Link to="/products" className="btn btn-outline-white btn-lg">
                 View All Products &rarr;
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -87,7 +102,7 @@ export default function Home() {
           <div className="section-header">
             <span className="tagline-badge">Industrial Fundamentals</span>
             <h2>What Is an SS Nipple, and Why Does It Matter?</h2>
-            <h3>A short piece of pipe that joins two fittings, and holds the whole joint together</h3>
+            <p className="section-subhead">A short piece of pipe that joins two fittings, and holds the whole joint together</p>
           </div>
 
           <div className="fundamentals-two-col">
@@ -104,10 +119,9 @@ export default function Home() {
             </div>
 
             <div className="fundamentals-photo-card">
-              <img 
-                src="/assets/images/Stainless Steel Pipe Fittings Collection.png" 
-                alt="Stainless Steel Pipe Fittings Collection - Sunrise Industries" 
-                loading="lazy"
+              <Img 
+                src="/assets/images/ss-pipe-fittings-range.webp" 
+                alt="Stainless Steel Pipe Fittings Collection - Sunrise Industries"
               />
               <span className="photo-caption-badge">SS Nipple Range</span>
             </div>
@@ -122,7 +136,7 @@ export default function Home() {
             <div>
               <span className="tagline-badge">Product Range</span>
               <h2>Every Type of SS Nipple, From One Manufacturer</h2>
-              <h3 style={{ margin: 0 }}>Choose by how the joint is built, not just by size</h3>
+              <p className="section-subhead" style={{ margin: 0 }}>Choose by how the joint is built, not just by size</p>
             </div>
             <div>
               <Link to="/products" className="btn btn-outline">
@@ -134,7 +148,7 @@ export default function Home() {
           <div className="cards-grid">
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Hex Nipple.png" alt="SS Hex Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-hex-nipple.webp" alt="SS hex nipple with male thread at both ends and hexagonal centre" />
               </div>
               <h3 className="feature-card-title">SS Hex Nipple</h3>
               <p className="feature-card-desc">
@@ -145,7 +159,7 @@ export default function Home() {
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/ss barrel nipple.png" alt="SS Barrel Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-barrel-nipple.webp" alt="SS barrel nipple threaded at both ends with a plain centre" />
               </div>
               <h3 className="feature-card-title">SS Barrel Nipple</h3>
               <p className="feature-card-desc">
@@ -156,7 +170,7 @@ export default function Home() {
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Close Nipple.png" alt="SS Close Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-close-nipple.webp" alt="Short SS pipe nipple with male thread at both ends" />
               </div>
               <h3 className="feature-card-title">SS Close Nipple</h3>
               <p className="feature-card-desc">
@@ -167,7 +181,7 @@ export default function Home() {
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Reducing Nipple.png" alt="SS Reducing Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-reducing-nipple.webp" alt="SS reducing hex nipple with a smaller thread at one end" />
               </div>
               <h3 className="feature-card-title">SS Reducing Nipple</h3>
               <p className="feature-card-desc">
@@ -178,7 +192,7 @@ export default function Home() {
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/Custom CNC Nipples.png" alt="SS Hose Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-hose-nipple.webp" alt="SS hose nipple with barbed hose end, hex body and male pipe thread" />
               </div>
               <h3 className="feature-card-title">SS Hose Nipple</h3>
               <p className="feature-card-desc">
@@ -189,7 +203,7 @@ export default function Home() {
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/Custom CNC Nipples.png" alt="Long & Custom Nipples" loading="lazy" />
+                <Img src="/assets/images/custom-cnc-nipples.webp" alt="Six custom CNC-machined stainless steel nipples" />
               </div>
               <h3 className="feature-card-title">Long &amp; Custom Nipples</h3>
               <p className="feature-card-desc">
@@ -200,7 +214,7 @@ export default function Home() {
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Close Nipple.png" alt="MS Nipples" loading="lazy" />
+                <Img src="/assets/images/ss-close-nipple.webp" alt="Short pipe nipple, shown in stainless steel" />
               </div>
               <h3 className="feature-card-title">MS &amp; Carbon Steel Nipples</h3>
               <p className="feature-card-desc">
@@ -239,10 +253,9 @@ export default function Home() {
             </div>
 
             <div className="engineering-photo-card">
-              <img 
-                src="/assets/images/custom fabrication.png" 
+              <Img 
+                src="/assets/images/cnc-turning-ss-nipple.webp" 
                 alt="Precision CNC Machining Facility - Sunrise Industries" 
-                loading="lazy" 
               />
             </div>
           </div>
@@ -255,7 +268,7 @@ export default function Home() {
           <div className="section-header">
             <span className="tagline-badge">Technical Data</span>
             <h2>SS Nipple Specifications</h2>
-            <h3>What we offer, in one clear table</h3>
+            <p className="section-subhead">What we offer, in one clear table</p>
           </div>
 
           <div className="specs-split-grid">
@@ -312,6 +325,9 @@ export default function Home() {
                   </tbody>
                 </table>
               </div>
+              <p style={{ marginTop: '1.25rem' }}>
+                Need exact diameters, wall thickness, weights or threads per inch? See the <Link to="/product-category/ss-nipples#size-chart">SS nipple size and weight chart</Link> and the <Link to="/product-category/ss-nipples#thread-chart">BSP and NPT thread chart</Link>.
+              </p>
               <p style={{ marginTop: '1.25rem', color: 'var(--text-muted)', fontSize: '0.95rem' }}>
                 If your required size or thread angle is non-standard, simply ask. Our in-house CNC shop is specifically equipped to machine custom tolerances.
               </p>
@@ -319,14 +335,14 @@ export default function Home() {
 
             <div className="specs-photos-stack">
               <div className="specs-photo-card">
-                <img src="/assets/images/nipples-range.jpg" alt="SS 304 and 316 Nipple Stock Range" loading="lazy" />
-                <h4>Standard Stocked Sizes (⅛" to 4")</h4>
+                <Img src="/assets/images/ss-nipples-304-316-bsp-npt.webp" alt="SS 304 and 316 Nipple Stock Range" />
+                <h3>Standard Stocked Sizes (⅛" to 4")</h3>
                 <p>SS 304 &amp; SS 316 with stamped grade &amp; thread identification.</p>
               </div>
 
               <div className="specs-photo-card">
-                <img src="/assets/images/Custom CNC Nipples.png" alt="Precision CNC Machined Nipples" loading="lazy" />
-                <h4>Custom Machined &amp; High-Pressure Types</h4>
+                <Img src="/assets/images/custom-cnc-nipples.webp" alt="Precision CNC Machined Nipples" />
+                <h3>Custom Machined &amp; High-Pressure Types</h3>
                 <p>Schedule 80 heavy wall, custom threads, and non-standard hexes.</p>
               </div>
             </div>
@@ -340,7 +356,7 @@ export default function Home() {
           <div className="section-header text-center">
             <span className="tagline-badge">Buying Guide</span>
             <h2>How to Get Started with Your SS Nipple Requirement</h2>
-            <h3>A structured 4-step workflow from engineering spec to rapid dispatch</h3>
+            <p className="section-subhead">A structured 4-step workflow from engineering spec to rapid dispatch</p>
           </div>
 
           <div className="iota-steps-flow">
@@ -416,7 +432,7 @@ export default function Home() {
           <div className="section-header text-center">
             <span className="tagline-badge">Metallurgy Guide</span>
             <h2>SS 304, SS 316, Mild Steel or Brass Nipples: Which One?</h2>
-            <h3>Match the material to the environment, not just the upfront budget</h3>
+            <p className="section-subhead">Match the material to the environment, not just the upfront budget</p>
           </div>
 
           <div className="metallurgy-center-wrap">
@@ -484,7 +500,7 @@ export default function Home() {
           <div className="section-header text-center">
             <span className="tagline-badge">Best Practices &amp; Engineering Standards</span>
             <h2>Why Industrial Engineers Rely on Sunrise Precision</h2>
-            <h3>Engineered practices that eliminate leaks, galling, and unexpected downtime</h3>
+            <p className="section-subhead">Engineered practices that eliminate leaks, galling, and unexpected downtime</p>
           </div>
 
           <div className="best-practices-grid">
@@ -544,10 +560,9 @@ export default function Home() {
         <div className="container">
           <div className="custom-fab-grid">
             <div className="custom-fab-photo">
-              <img 
-                src="/assets/images/custom fabrication.png" 
+              <Img 
+                src="/assets/images/cnc-turning-ss-nipple.webp" 
                 alt="Custom CNC Machining of Stainless Steel Nipples - Sunrise Industries" 
-                loading="lazy" 
               />
             </div>
 
@@ -582,7 +597,7 @@ export default function Home() {
 
               <div style={{ marginTop: '2rem' }}>
                 <a href="#quote-form" className="btn btn-primary btn-lg">
-                  Upload Your Drawing &rarr;
+                  Request a Custom Nipple Quote &rarr;
                 </a>
               </div>
             </div>
@@ -597,18 +612,18 @@ export default function Home() {
             <div>
               <span className="tagline-badge">Complementary Products</span>
               <h2>Couplings, Flanges, Pipes and More, Ordered Together</h2>
-              <h3 style={{ color: 'var(--text-secondary)', marginBottom: '1.25rem' }}>
+              <p className="section-subhead" style={{ color: 'var(--text-secondary)', marginBottom: '1.25rem' }}>
                 One supplier for the whole joint, not just the nipple
-              </h3>
+              </p>
               <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: 'var(--text-secondary)' }}>
                 Most piping installations require more than just nipples. Sunrise stocks and manufactures the complete assembly of high-integrity stainless jointing hardware:
               </p>
               <ul style={{ margin: '1rem 0 1.5rem 1.25rem', lineHeight: '1.9', color: 'var(--text-primary)' }}>
-                <li>&bull; <strong>SS Couplings &amp; Sockets:</strong> Full and half couplings for joining pipe &amp; nipples</li>
-                <li>&bull; <strong>SS Flanges:</strong> Slip-on, blind, weld neck and threaded companion flanges</li>
+                <li>&bull; <strong><Link to="/product-category/ss-couplings">SS Couplings &amp; Sockets</Link>:</strong> Full and half couplings for joining pipe &amp; nipples</li>
+                <li>&bull; <strong><Link to="/product-category/ss-flanges">SS Flanges</Link>:</strong> Slip-on, blind, weld neck and threaded companion flanges</li>
                 <li>&bull; <strong>IC Investment-Cast Fittings:</strong> SS elbows, tees, unions and cross fittings</li>
-                <li>&bull; <strong>Pipes &amp; Tubes:</strong> ASTM A312 seamless, welded and EFW pipes</li>
-                <li>&bull; <strong>Raw Materials:</strong> Stainless steel sheets, plates, coils, flats and round bars</li>
+                <li>&bull; <strong><Link to="/product-category/ss-ms-tubes">Pipes &amp; Tubes</Link>:</strong> ASTM A312 seamless, welded and EFW pipes</li>
+                <li>&bull; <strong><Link to="/product-category/ss-sheets-circles">Sheets, Plates &amp; Circles</Link>:</strong> Stainless steel sheets, plates, coils, flats and round bars</li>
               </ul>
               <p style={{ fontWeight: 600, color: 'var(--text-dark)' }}>
                 Consolidating your bill of materials with Sunrise means one single purchase order, synchronized dispatch, and zero mismatched thread standards.
@@ -616,18 +631,17 @@ export default function Home() {
             </div>
 
             <div className="complementary-photo-card">
-              <img 
-                src="/assets/images/Stainless Steel Pipe Fittings Collection.png" 
+              <Img 
+                src="/assets/images/ss-pipe-fittings-range.webp" 
                 alt="Stainless Steel Pipe Fittings and Nipples Range" 
-                loading="lazy" 
               />
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Full Pipe Fitting Hardware Range</h4>
+              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Full Pipe Fitting Hardware Range</h3>
               <p style={{ fontSize: '0.92rem', color: 'var(--text-muted)', marginBottom: '1.25rem' }}>
                 Available in SS 304, 304L, 316 and 316L in standard BSP and NPT threading.
               </p>
-              <a href="#quote-form" className="btn btn-primary" style={{ width: '100%' }}>
+              <Link to="/products" className="btn btn-primary" style={{ width: '100%' }}>
                 View All Products &rarr;
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -639,13 +653,13 @@ export default function Home() {
           <div className="section-header text-center">
             <span className="tagline-badge">Applications</span>
             <h2>Industries and Applications for SS Nipples</h2>
-            <h3>Wherever fluid, gas, or steam lines require a dependable, leak-proof joint</h3>
+            <p className="section-subhead">Wherever fluid, gas, or steam lines require a dependable, leak-proof joint</p>
           </div>
 
           <div className="agri-apps-grid">
             <div 
               className="agri-app-card"
-              style={{ backgroundImage: `url('/assets/images/water.jpg.jpeg')` }}
+              style={{ backgroundImage: `url('/assets/images/water-treatment-clarifier.webp')` }}
             >
               <div className="agri-app-content">
                 <span className="agri-app-icon">💧</span>
@@ -661,7 +675,7 @@ export default function Home() {
 
             <div 
               className="agri-app-card"
-              style={{ backgroundImage: `url('/assets/images/chemical process line.jpg.jpeg')` }}
+              style={{ backgroundImage: `url('/assets/images/chemical-process-line.webp')` }}
             >
               <div className="agri-app-content">
                 <span className="agri-app-icon">⚗️</span>
@@ -677,7 +691,7 @@ export default function Home() {
 
             <div 
               className="agri-app-card"
-              style={{ backgroundImage: `url('/assets/images/food and bevrages.jpg.jpeg')` }}
+              style={{ backgroundImage: `url('/assets/images/food-beverage-cip-skid.webp')` }}
             >
               <div className="agri-app-content">
                 <span className="agri-app-icon">🥛</span>
@@ -693,7 +707,7 @@ export default function Home() {
 
             <div 
               className="agri-app-card"
-              style={{ backgroundImage: `url('/assets/images/Pharma & Clean Utilities.jpg.jpeg')` }}
+              style={{ backgroundImage: `url('/assets/images/pharma-clean-utilities.webp')` }}
             >
               <div className="agri-app-content">
                 <span className="agri-app-icon">💊</span>
@@ -709,7 +723,7 @@ export default function Home() {
 
             <div 
               className="agri-app-card"
-              style={{ backgroundImage: `url('/assets/images/Oil, Gas & Energy.jpg.jpeg')` }}
+              style={{ backgroundImage: `url('/assets/images/oil-gas-energy-plant.webp')` }}
             >
               <div className="agri-app-content">
                 <span className="agri-app-icon">⚡</span>
@@ -725,7 +739,7 @@ export default function Home() {
 
             <div 
               className="agri-app-card"
-              style={{ backgroundImage: `url('/assets/images/Marine & Port Side.jpg.jpeg')` }}
+              style={{ backgroundImage: `url('/assets/images/marine-port-piping.webp')` }}
             >
               <div className="agri-app-content">
                 <span className="agri-app-icon">⚓</span>
@@ -748,15 +762,14 @@ export default function Home() {
           <div className="section-header text-center">
             <span className="tagline-badge">Why Choose Us</span>
             <h2>Why Buyers Across India Choose Sunrise for SS Nipples</h2>
-            <h3>An unbroken chain of engineering reliability from raw billet to finished joint</h3>
+            <p className="section-subhead">An unbroken chain of engineering reliability from raw billet to finished joint</p>
           </div>
 
           <div className="why-choose-iota-grid">
             <div className="why-choose-photo-side">
-              <img 
-                src="/assets/images/why choose us.png" 
+              <Img 
+                src="/assets/images/cnc-machinist-workshop.webp" 
                 alt="Sunrise Industries Machinist Operating CNC Machine in Ahmedabad" 
-                loading="lazy" 
               />
               <div className="why-choose-badge-overlay">
                 <strong>Sunrise Industries Manufacturing Plant</strong>
@@ -768,7 +781,7 @@ export default function Home() {
               <div className="why-flow-item">
                 <div className="why-flow-icon">🏭</div>
                 <div className="why-flow-text">
-                  <h4>1. Direct Factory Manufacturing</h4>
+                  <h3>1. Direct Factory Manufacturing</h3>
                   <p>No middlemen markups. Nipples are manufactured directly at our Ahmedabad works with complete batch traceability.</p>
                 </div>
               </div>
@@ -778,7 +791,7 @@ export default function Home() {
               <div className="why-flow-item">
                 <div className="why-flow-icon">⚙️</div>
                 <div className="why-flow-text">
-                  <h4>2. In-House CNC Machining &amp; Customization</h4>
+                  <h3>2. In-House CNC Machining &amp; Customization</h3>
                   <p>10+ production lines machining hex, barrel, close and reducing configurations to your custom drawing specifications.</p>
                 </div>
               </div>
@@ -788,7 +801,7 @@ export default function Home() {
               <div className="why-flow-item">
                 <div className="why-flow-icon">📦</div>
                 <div className="why-flow-text">
-                  <h4>3. Raw Material Stock Under One Roof</h4>
+                  <h3>3. Raw Material Stock Under One Roof</h3>
                   <p>Substantial on-site inventory of prime SS 304, 316, brass, and MS rounds ensures zero supply chain hold-ups.</p>
                 </div>
               </div>
@@ -798,7 +811,7 @@ export default function Home() {
               <div className="why-flow-item">
                 <div className="why-flow-icon">✓</div>
                 <div className="why-flow-text">
-                  <h4>4. 100% Quality &amp; Gauge Inspection</h4>
+                  <h3>4. 100% Quality &amp; Gauge Inspection</h3>
                   <p>Every single thread verified against calibrated ring gauges. Full chemical and physical MTC 3.1 provided with dispatch.</p>
                 </div>
               </div>
@@ -808,7 +821,7 @@ export default function Home() {
               <div className="why-flow-item">
                 <div className="why-flow-icon">🚚</div>
                 <div className="why-flow-text">
-                  <h4>5. Pan-India Dispatch &amp; Global Exports</h4>
+                  <h3>5. Pan-India Dispatch &amp; Global Exports</h3>
                   <p>Rapid dispatch across all 28+ Indian states within 3-7 business days, plus seaworthy export shipping worldwide.</p>
                 </div>
               </div>
@@ -830,7 +843,7 @@ export default function Home() {
               <div className="agri-order-card">
                 <div className="agri-order-icon">📋</div>
                 <h3>1. Share Your Spec</h3>
-                <p>Send your required size, thread standard (BSP/NPT), stainless grade (304/316), wall schedule, and quantities — or upload a CAD drawing.</p>
+                <p>Send your required size, thread standard (BSP/NPT), stainless grade (304/316), wall schedule, and quantities — or share a drawing on WhatsApp.</p>
               </div>
 
               <div className="agri-order-card">
@@ -861,34 +874,33 @@ export default function Home() {
           <div className="section-header text-center">
             <span className="tagline-badge">FAQs</span>
             <h2>SS Nipple Frequently Asked Questions</h2>
-            <h3>Direct answers to common questions about types, materials, threads, and dispatch</h3>
+            <p className="section-subhead">Direct answers to common questions about types, materials, threads, and dispatch</p>
           </div>
 
           <FaqAccordion items={homeFaqs} />
         </div>
       </section>
 
-      {/* Section 16: Direct Factory Quotation (Agrifuture Bottom CTA Style) */}
-      <section className="section" id="quote-form">
+      {/* Section 16: Where we supply */}
+      <section className="section">
         <div className="container">
-          <div className="agri-cta-box">
-            <div className="agri-cta-text">
-              <h2>Need SS Nipples? Tell Us the Size, Type and Quantity.</h2>
-              <p>
-                Stainless steel nipples, CNC precision fittings, and raw material stock dispatched directly from our Ahmedabad manufacturing facility.
-              </p>
-            </div>
-            <div className="agri-cta-btns">
-              <a href="tel:+916264131446" className="agri-cta-btn-primary">
-                Get a Quote &rarr;
-              </a>
-              <a href="#nipple-range" className="agri-cta-btn-secondary">
-                View All Products &rarr;
-              </a>
-            </div>
+          <div className="section-header text-center">
+            <h2>SS Nipples Supplied Across India</h2>
+            <p className="section-subhead">State pages with local grade and thread advice, plus every city we cover</p>
           </div>
+          <ul className="link-list link-list-center">
+            {states.map((state) => <li key={state.slug}><Link to={`/${state.slug}`}>SS nipples in {state.name}</Link></li>)}
+            <li><Link to="/market-area">All cities we supply</Link></li>
+          </ul>
         </div>
       </section>
+
+      {/* Section 17: Quote form */}
+      <QuoteSection
+        title="Need SS Nipples? Tell Us the Size, Type and Quantity."
+        text="Stainless steel nipples, CNC precision fittings and raw material, dispatched directly from our Ahmedabad works."
+        productName="SS Nipples"
+      />
     </>
   );
 }

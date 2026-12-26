@@ -1,0 +1,52 @@
+import React from 'react';
+import { Writable } from 'node:stream';
+import { renderToPipeableStream } from 'react-dom/server';
+import { StaticRouter } from 'react-router-dom/server';
+import App from './App';
+import { SeoContext, headTags } from './components/Seo';
+import { categoriesData, productsData } from './data/productsData';
+import { states } from './data/locations';
+
+export { headTags, categoriesData, productsData, states };
+export { SITE_URL } from './site';
+
+const camel = (slug) => slug.replace(/-(\w)/g, (_, letter) => letter.toUpperCase());
+
+// Every indexable page, the module that renders it and the files its content comes from
+export const pages = [
+  { path: '/', module: 'src/pages/Home.jsx' },
+  { path: '/products', module: 'src/pages/Products.jsx', data: ['src/data/productsData.js'] },
+  ...categoriesData.map((category) => ({ path: `/product-category/${category.slug}`, module: 'src/pages/CategoryDetail.jsx', data: ['src/data/productsData.js', 'src/data/categoryGuides.js'] })),
+  ...Object.keys(productsData).map((slug) => ({ path: `/product/${slug}`, module: 'src/pages/ProductDetail.jsx', data: ['src/data/productsData.js'] })),
+  { path: '/about-us', module: 'src/pages/AboutUs.jsx' },
+  { path: '/contact-us', module: 'src/pages/ContactUs.jsx' },
+  { path: '/market-area', module: 'src/pages/MarketArea.jsx', data: ['src/data/locations.js'] },
+  ...states.flatMap((state) => {
+    const data = [`src/data/${camel(state.slug)}Data.js`];
+    return [
+      { path: `/${state.slug}`, module: 'src/pages/StatePage.jsx', data: [...data, 'src/data/stateGuides.js'] },
+      ...state.cities.map((city) => ({ path: `/${state.slug}/${city.slug}`, module: 'src/pages/CityDetail.jsx', data }))
+    ];
+  })
+];
+
+export function render(path) {
+  return new Promise((resolve, reject) => {
+    const collector = {};
+    let html = '';
+    const sink = new Writable({
+      write(chunk, _encoding, done) { html += chunk; done(); },
+      final(done) { resolve({ html, seo: collector.seo }); done(); }
+    });
+    const stream = renderToPipeableStream(
+      <React.StrictMode>
+        <SeoContext.Provider value={collector}>
+          <StaticRouter location={path} future={{ v7_relativeSplatPath: true }}>
+            <App />
+          </StaticRouter>
+        </SeoContext.Provider>
+      </React.StrictMode>,
+      { onAllReady: () => stream.pipe(sink), onError: reject }
+    );
+  });
+}

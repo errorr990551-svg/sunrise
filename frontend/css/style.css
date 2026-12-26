@@ -3,8 +3,6 @@
    Matching theme, typography, colors, and layout of sunrise.industries
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Hind:wght@300;400;500;600;700&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap');
-
 :root {
   /* Colors */
   --primary: #f5a623;
@@ -558,7 +556,7 @@ ul, ol {
 
 .footer-top {
   display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  grid-template-columns: 1.4fr 0.8fr 1fr 1.2fr 1.2fr;
   gap: 2.5rem;
   padding-bottom: 4rem;
 }
@@ -591,7 +589,7 @@ ul, ol {
   letter-spacing: 0.5px;
 }
 
-.footer-col h4 {
+.footer-heading {
   font-family: var(--font-heading);
   color: #ffffff;
   font-size: 1.15rem;
@@ -600,7 +598,7 @@ ul, ol {
   padding-bottom: 0.75rem;
 }
 
-.footer-col h4::after {
+.footer-heading::after {
   content: '';
   position: absolute;
   bottom: 0;

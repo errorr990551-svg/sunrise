@@ -1,5 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import { categoriesData } from '../data/categoriesData';
+import { states } from '../data/locations';
 
 export default function Footer() {
   return (
@@ -10,7 +12,7 @@ export default function Footer() {
             <img src="/assets/images/logo-white.svg" alt="Sunrise Industries" width="220" height="44" />
           </Link>
           <p>
-            Established in 2010 in Ahmedabad. ISO 9001:2015 certified manufacturer and stockist of stainless steel nipples, couplings, flanges, and precision CNC turned components serving all over India and exporting globally.
+            Established in 2010 in Ahmedabad. ISO 9001:2015 certified manufacturer and stockist of stainless steel nipples, couplings, flanges, and precision CNC turned components supplying buyers across India and overseas.
           </p>
           <div className="footer-address-mini">
             <strong>Works &amp; Facility:</strong><br />
@@ -21,18 +23,18 @@ export default function Footer() {
         </div>
 
         <div className="footer-col">
-          <h4>Quick Links</h4>
+          <h2 className="footer-heading">Quick Links</h2>
           <div className="footer-links">
             <Link to="/">Home</Link>
             <Link to="/about-us">About Us</Link>
             <Link to="/products">Products Catalog</Link>
-            <a href="#footer-contact">Contact</a>
+            <Link to="/contact-us">Contact Us</Link>
             <Link to="/market-area">Market Area</Link>
           </div>
         </div>
 
         <div className="footer-col">
-          <h4>SS Nipples</h4>
+          <h2 className="footer-heading">SS Nipples</h2>
           <div className="footer-links">
             <Link to="/product/ss-hex-nipple">SS Hex Nipple</Link>
             <Link to="/product/ss-barrel-nipple">SS Barrel Nipple</Link>
@@ -43,8 +45,15 @@ export default function Footer() {
           </div>
         </div>
 
+        <div className="footer-col">
+          <h2 className="footer-heading">Products</h2>
+          <div className="footer-links">
+            {categoriesData.map((category) => <Link key={category.slug} to={category.url}>{category.name}</Link>)}
+          </div>
+        </div>
+
         <div className="footer-col" id="footer-contact">
-          <h4>Contact Details</h4>
+          <h2 className="footer-heading">Contact Details</h2>
           <div className="footer-links">
             <div className="footer-contact-item">
               <span className="footer-contact-label">Phone Support:</span>
@@ -60,6 +69,11 @@ export default function Footer() {
           </div>
         </div>
       </div>
+
+      <nav className="container footer-states" aria-label="States we supply">
+        <span>States we supply:</span>
+        {states.map((state) => <Link key={state.slug} to={`/${state.slug}`}>{state.name}</Link>)}
+      </nav>
 
       <div className="footer-bottom">
         <div className="container footer-bottom-flex">

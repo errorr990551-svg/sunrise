@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
+import Img from './Img';
 import { categoriesData, productsData } from '../data/productsData';
 
 // Curated compact metadata badges to keep cards neat and uniform like SS Nipples
@@ -43,7 +44,7 @@ const COMPACT_SPEC_MAP = {
   'brass-nuts': 'Hex & lock nuts',
   'brass-washers': 'Plain & spring',
   'brass-inserts': 'Knurled threaded',
-  'brass-cable-glands': 'IP68 certified',
+  'brass-cable-glands': 'Up to IP68',
   'brass-terminals': 'Electrical & earth'
 };
 
@@ -76,8 +77,6 @@ export default function MegaMenu({ isOpen, onClose }) {
   return (
     <div 
       className="mega-menu-container"
-      role="menu"
-      aria-label="Products Catalog Mega Menu"
     >
       <div className="mega-menu-inner">
         {/* Left Side: Categories List */}
@@ -120,7 +119,7 @@ export default function MegaMenu({ isOpen, onClose }) {
           <div className="mega-menu-content-header">
             <div>
               <span className="category-badge">{activeCategory.badge || 'Manufactured in Ahmedabad'}</span>
-              <h3 className="category-heading">{activeCategory.name}</h3>
+              <p className="category-heading">{activeCategory.name}</p>
               <p className="category-subheading">{activeCategory.heroSubheading || activeCategory.metaDescription}</p>
             </div>
             <Link 
@@ -142,14 +141,14 @@ export default function MegaMenu({ isOpen, onClose }) {
                   onClick={onClose}
                 >
                   <div className="product-card-thumb">
-                    <img 
-                      src={product.mainImage || '/assets/images/ss barrel nipple.png'} 
-                      alt={product.name} 
-                      loading="lazy"
+                    <Img 
+                      src={product.mainImage || '/assets/images/ss-barrel-nipple.webp'} 
+                      alt=""
+                      sizes="64px"
                     />
                   </div>
                   <div className="product-card-info">
-                    <h4 className="product-card-title">{product.name}</h4>
+                    <span className="product-card-title">{product.name}</span>
                     <span className="product-card-meta">
                       {getCompactSpec(product)}
                     </span>

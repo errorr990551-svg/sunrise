@@ -1009,7 +1009,7 @@
   padding: 1.5rem;
 }
 
-.custom-specs-callout h4 {
+.custom-specs-callout h3 {
   font-size: 1.1rem;
   font-weight: 800;
   color: #92400e;
@@ -1560,7 +1560,7 @@
   margin-bottom: 1rem;
 }
 
-.qa-box h4 {
+.qa-box h3 {
   font-size: 1.15rem;
   font-weight: 800;
   color: #0f172a;

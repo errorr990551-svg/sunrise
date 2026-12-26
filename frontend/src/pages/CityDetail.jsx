@@ -1,68 +1,66 @@
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
-import { citiesData } from '../data/citiesData';
+import Breadcrumbs from '../components/Breadcrumbs';
 import FaqAccordion from '../components/FaqAccordion';
+import Img from '../components/Img';
+import QuoteSection from '../components/QuoteSection';
+import Seo from '../components/Seo';
+import NotFound from './NotFound';
+import { faqSchema, serviceSchema } from '../seo/schema';
+import { stateOfCity } from '../data/locations';
 
 // Industry background image mapping
 const industryImages = [
-  '/assets/images/water.jpg.jpeg',
-  '/assets/images/chemical process line.jpg.jpeg',
-  '/assets/images/food and bevrages.jpg.jpeg',
-  '/assets/images/Pharma & Clean Utilities.jpg.jpeg',
-  '/assets/images/Oil, Gas & Energy.jpg.jpeg',
-  '/assets/images/Marine & Port Side.jpg.jpeg'
+  '/assets/images/water-treatment-clarifier.webp',
+  '/assets/images/chemical-process-line.webp',
+  '/assets/images/food-beverage-cip-skid.webp',
+  '/assets/images/pharma-clean-utilities.webp',
+  '/assets/images/oil-gas-energy-plant.webp',
+  '/assets/images/marine-port-piping.webp'
 ];
 
 const industryIcons = ['🚗', '⚡', '🏭', '⚗️', '⚓', '💧'];
 
-export default function CityDetail() {
+export default function CityDetail({ state, cities }) {
   const { citySlug } = useParams();
-  const city = citiesData[citySlug];
+  const city = cities[citySlug];
+  if (!city) return <NotFound />;
 
-  React.useEffect(() => {
-    if (city) {
-      document.title = city.title || `${city.name} | Sunrise Industries`;
-      const metaDesc = document.querySelector('meta[name="description"]');
-      if (metaDesc && city.metaDescription) {
-        metaDesc.setAttribute('content', city.metaDescription);
-      }
-    }
-  }, [city]);
-
-  if (!city) {
-    return (
-      <div className="container" style={{ padding: '6rem 1rem', textAlign: 'center' }}>
-        <h2>City Hub Not Found</h2>
-        <p style={{ margin: '1.5rem 0', color: 'var(--text-muted)' }}>
-          Please select one of our active industrial supply regions across India:
-        </p>
-        <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
-          <Link to="/market-area" className="btn btn-primary btn-sm">
-            View All Cities We Serve (Market Area) &rarr;
-          </Link>
-        </div>
-      </div>
-    );
-  }
+  const path = `/${state.slug}/${city.slug}`;
+  const crumbs = [
+    { name: 'Market Area', path: '/market-area' },
+    { name: state.name, path: `/${state.slug}` },
+    { name: city.name, path }
+  ];
 
   return (
     <>
+      <Seo
+        title={city.title}
+        description={city.metaDescription}
+        path={path}
+        breadcrumbs={crumbs}
+        extra={[
+          serviceSchema({
+            name: `SS nipple supply in ${city.name}`,
+            description: city.metaDescription,
+            path,
+            areaServed: { '@type': 'Place', name: `${city.name}, ${state.name}, India` }
+          }),
+          faqSchema(city.faqs)
+        ]}
+      />
       {/* Section 1: Hero Banner */}
       <section className="hero">
         <div className="container">
           <div className="hero-content">
-            <nav className="breadcrumbs" aria-label="Breadcrumb">
-              <Link to="/">Home</Link>
-              <span className="separator">/</span>
-              <Link to="/market-area">Market Area</Link>
-              <span className="separator">/</span>
-              <span className="current">{city.name}</span>
-            </nav>
+            <Breadcrumbs items={crumbs} />
             <div className="hero-tagline">
-              <h2>{city.tagline}</h2>
+              <p>{city.tagline}</p>
             </div>
             <h1>{city.h1}</h1>
-            <p className="hero-subhead">{city.subHeading}</p>
+            <p className="hero-subhead">{city.headline}</p>
+            <p className="hero-desc">{city.subHeading}</p>
             {city.heroParagraphs.map((para, idx) => (
               <p key={idx} className="hero-desc">{para}</p>
             ))}
@@ -101,7 +99,7 @@ export default function CityDetail() {
           <div className="section-header">
             <span className="tagline-badge">Regional Analysis</span>
             <h2>{city.whyTitle}</h2>
-            <h3>{city.whySubtitle}</h3>
+            <p className="section-subhead">{city.whySubtitle}</p>
           </div>
 
           <div className="fundamentals-two-col">
@@ -112,10 +110,9 @@ export default function CityDetail() {
             </div>
 
             <div className="fundamentals-photo-card">
-              <img 
-                src="/assets/images/Stainless Steel Pipe Fittings Collection.png" 
-                alt={`Stainless Steel Pipe Fittings and Nipples for ${city.name}`} 
-                loading="lazy"
+              <Img 
+                src="/assets/images/ss-pipe-fittings-range.webp" 
+                alt="Range of stainless steel nipples, tees, couplings and pipe fittings"
               />
               <span className="photo-caption-badge">Precision Joints for {city.name} Industrial Plants</span>
             </div>
@@ -130,80 +127,80 @@ export default function CityDetail() {
             <div>
               <span className="tagline-badge">Local Demand Profile</span>
               <h2>The SS Nipples {city.name} Buyers Order Most</h2>
-              <h3 style={{ margin: 0 }}>Choose by connection type, then size, then stainless grade</h3>
+              <p className="section-subhead" style={{ margin: 0 }}>Choose by connection type, then size, then stainless grade</p>
             </div>
             <div>
-              <a href="#specifications" className="btn btn-outline">
-                View All Products &rarr;
-              </a>
+              <Link to="/product-category/ss-nipples" className="btn btn-outline">
+                View All SS Nipples &rarr;
+              </Link>
             </div>
           </div>
 
           <div className="cards-grid">
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Hex Nipple.png" alt="SS Hex Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-hex-nipple.webp" alt="SS hex nipple with male thread at both ends and hexagonal centre" />
               </div>
               <h3 className="feature-card-title">SS Hex Nipple</h3>
               <p className="feature-card-desc">
                 The industrial workhorse. The hexagon lets you hold the nipple with a spanner while tightening, protecting threads and providing a leak-tight joint.
               </p>
-              <a href="#quote-form" className="feature-card-btn">Click Here</a>
+              <Link to="/product/ss-hex-nipple" className="feature-card-btn">View SS Hex Nipple &rarr;</Link>
             </div>
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/ss barrel nipple.png" alt="SS Barrel Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-barrel-nipple.webp" alt="SS barrel nipple threaded at both ends with a plain centre" />
               </div>
               <h3 className="feature-card-title">SS Barrel Nipple</h3>
               <p className="feature-card-desc">
                 Threaded at both ends with a plain, unthreaded centre. Used where you need length between a valve and a tee, pump outlet or manifold port.
               </p>
-              <a href="#quote-form" className="feature-card-btn">Click Here</a>
+              <Link to="/product/ss-barrel-nipple" className="feature-card-btn">View SS Barrel Nipple &rarr;</Link>
             </div>
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Close Nipple.png" alt="SS Close Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-close-nipple.webp" alt="Short SS pipe nipple with male thread at both ends" />
               </div>
               <h3 className="feature-card-title">SS Close Nipple</h3>
               <p className="feature-card-desc">
                 Fully threaded along its entire body so fittings sit nearly touching. Common on compact equipment manifolds, skids and instrument panels.
               </p>
-              <a href="#quote-form" className="feature-card-btn">Click Here</a>
+              <Link to="/product/ss-close-nipple" className="feature-card-btn">View SS Close Nipple &rarr;</Link>
             </div>
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/SS Reducing Nipple.png" alt="SS Reducing Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-reducing-nipple.webp" alt="SS reducing hex nipple with a smaller thread at one end" />
               </div>
               <h3 className="feature-card-title">SS Reducing Nipple</h3>
               <p className="feature-card-desc">
                 Steps a line up or down from one nominal size to another (e.g. ¾" down to ½") at gauge, sensor, or pump connections without redundant fittings.
               </p>
-              <a href="#quote-form" className="feature-card-btn">Click Here</a>
+              <Link to="/product/ss-reducing-nipple" className="feature-card-btn">View SS Reducing Nipple &rarr;</Link>
             </div>
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/7a8533f9-c0ee-4957-8664-a72711dc71b7.png" alt="SS Hose Nipple" loading="lazy" />
+                <Img src="/assets/images/ss-hose-nipple.webp" alt="SS hose nipple with barbed hose end, hex body and male pipe thread" />
               </div>
               <h3 className="feature-card-title">SS Hose Nipple</h3>
               <p className="feature-card-desc">
                 Barbed or ribbed end for gripping flexible hose securely, with a threaded pipe end for the rigid machine connection.
               </p>
-              <a href="#quote-form" className="feature-card-btn">Click Here</a>
+              <Link to="/product/ss-hose-nipple" className="feature-card-btn">View SS Hose Nipple &rarr;</Link>
             </div>
 
             <div className="feature-card">
               <div className="product-thumb-wrap">
-                <img src="/assets/images/Custom CNC Nipples.png" alt="Custom CNC Nipples" loading="lazy" />
+                <Img src="/assets/images/custom-cnc-nipples.webp" alt="Six custom CNC-machined stainless steel nipples" />
               </div>
               <h3 className="feature-card-title">Custom CNC Nipples</h3>
               <p className="feature-card-desc">
                 Special lengths, mixed-thread ends (BSPT to NPT), and non-standard hex flats machined to drawing for OEM and prototype requirements.
               </p>
-              <a href="#quote-form" className="feature-card-btn">Click Here</a>
+              <Link to="/product/ss-long-nipple" className="feature-card-btn">View long and custom nipples &rarr;</Link>
             </div>
           </div>
 
@@ -236,10 +233,9 @@ export default function CityDetail() {
             </div>
 
             <div className="engineering-photo-card">
-              <img 
-                src="/assets/images/custom fabrication.png" 
-                alt={`Precision CNC Machining Facility for ${city.name} - Sunrise Industries`} 
-                loading="lazy" 
+              <Img 
+                src="/assets/images/cnc-turning-ss-nipple.webp" 
+                alt="CNC lathe cutting a thread on a stainless steel nipple" 
               />
             </div>
           </div>
@@ -252,7 +248,7 @@ export default function CityDetail() {
           <div className="section-header">
             <span className="tagline-badge">Engineer's Matrix</span>
             <h2>{city.snapshotTitle}</h2>
-            <h3>Engineering reference matrix for {city.name} industrial environments</h3>
+            <p className="section-subhead">Engineering reference matrix for {city.name} industrial environments</p>
           </div>
 
           <div className="specs-split-grid">
@@ -281,6 +277,9 @@ export default function CityDetail() {
                   </tbody>
                 </table>
               </div>
+              <p style={{ marginTop: '1.25rem' }}>
+                Check exact sizes in the <Link to="/product-category/ss-nipples#size-chart">SS nipple size and weight chart</Link> and the <Link to="/product-category/ss-nipples#thread-chart">BSP and NPT thread chart</Link>.
+              </p>
               {city.snapshotNote && (
                 <p style={{ marginTop: '1.25rem', fontSize: '0.95rem', color: 'var(--text-muted)' }}>
                   {city.snapshotNote}
@@ -290,14 +289,14 @@ export default function CityDetail() {
 
             <div className="specs-photos-stack">
               <div className="specs-photo-card">
-                <img src="/assets/images/nipples-range.jpg" alt={`${city.name} SS Nipple Stock Range`} loading="lazy" />
-                <h4>Certified Stock Sizes (⅛" to 4")</h4>
+                <Img src="/assets/images/ss-nipples-304-316-bsp-npt.webp" alt="Four stainless steel nipples marked with grade and thread, such as 304 SS 1/2 BSP" />
+                <h3>Certified Stock Sizes (⅛" to 4")</h3>
                 <p>SS 304 &amp; 316 with stamped grade &amp; thread identification.</p>
               </div>
 
               <div className="specs-photo-card">
-                <img src="/assets/images/Custom CNC Nipples.png" alt={`${city.name} Custom Machined Nipples`} loading="lazy" />
-                <h4>Heavy Duty Schedule 80 Types</h4>
+                <Img src="/assets/images/custom-cnc-nipples.webp" alt="Custom CNC-machined stainless steel nipples in six shapes" />
+                <h3>Heavy Duty Schedule 80 Types</h3>
                 <p>NPT and BSP threads machined to exact mating specs.</p>
               </div>
             </div>
@@ -311,7 +310,7 @@ export default function CityDetail() {
           <div className="section-header text-center">
             <span className="tagline-badge">Buying Guide</span>
             <h2>{city.questionsTitle || `Questions to Ask Before You Order in ${city.name}`}</h2>
-            <h3>{city.questionsSubtitle || `Tailored specifically for ${city.name}'s industrial conditions`}</h3>
+            <p className="section-subhead">{city.questionsSubtitle || `Tailored specifically for ${city.name}'s industrial conditions`}</p>
           </div>
 
           <div className="iota-steps-flow">
@@ -342,7 +341,7 @@ export default function CityDetail() {
           <div className="section-header text-center">
             <span className="tagline-badge">Metallurgy Guide</span>
             <h2>SS 304, SS 316, MS or Brass: {city.name} Edition</h2>
-            <h3>Match the material to the line environment, not just the upfront budget</h3>
+            <p className="section-subhead">Match the material to the line environment, not just the upfront budget</p>
           </div>
 
           <div className="metallurgy-center-wrap">
@@ -382,7 +381,7 @@ export default function CityDetail() {
           <div className="section-header text-center">
             <span className="tagline-badge">Operational Realities</span>
             <h2>{city.conditionsTitle}</h2>
-            <h3>{city.conditionsSubtitle}</h3>
+            <p className="section-subhead">{city.conditionsSubtitle}</p>
           </div>
 
           <div className="best-practices-grid">
@@ -402,14 +401,14 @@ export default function CityDetail() {
             <div className="section-header text-center">
               <span className="tagline-badge">Field Fitting Advice</span>
               <h2>Fitting Stainless Nipples in {city.name} Without Headaches</h2>
-              <h3>Practical field habits that save plant hours and prevent leaks</h3>
+              <p className="section-subhead">Practical field habits that save plant hours and prevent leaks</p>
             </div>
 
             <div className="best-practices-grid">
               {city.fittingTips.map((tip, idx) => (
                 <div key={idx} className="best-practice-card">
                   <div className="bp-icon-badge">🔧</div>
-                  <h3 className="best-practice-title">Tip {idx + 1}</h3>
+                  <p className="best-practice-title">Tip {idx + 1}</p>
                   <p className="best-practice-desc">{tip}</p>
                 </div>
               ))}
@@ -423,10 +422,9 @@ export default function CityDetail() {
         <div className="container">
           <div className="custom-fab-grid">
             <div className="custom-fab-photo">
-              <img 
-                src="/assets/images/custom fabrication.png" 
-                alt={`Custom CNC Machined SS Nipples for ${city.name}`} 
-                loading="lazy" 
+              <Img 
+                src="/assets/images/cnc-turning-ss-nipple.webp" 
+                alt="Machinist watching a stainless steel nipple being turned on a CNC lathe" 
               />
             </div>
 
@@ -448,7 +446,7 @@ export default function CityDetail() {
 
               <div style={{ marginTop: '2rem' }}>
                 <a href="#quote-form" className="btn btn-primary btn-lg">
-                  Upload Your Drawing or Sample &rarr;
+                  Request a Custom Nipple Quote &rarr;
                 </a>
               </div>
             </div>
@@ -467,10 +465,10 @@ export default function CityDetail() {
                 {city.completeLineText}
               </p>
               <ul style={{ margin: '1rem 0 1.5rem 1.25rem', lineHeight: '1.9', color: 'var(--text-primary)' }}>
-                <li>&bull; <strong>SS Couplings &amp; Sockets:</strong> Full, half and reducing couplings</li>
-                <li>&bull; <strong>SS Companion Flanges:</strong> Table D/E, ANSI 150/300# slip-on &amp; blind</li>
+                <li>&bull; <strong><Link to="/product-category/ss-couplings">SS Couplings &amp; Sockets</Link>:</strong> Full, half and reducing couplings</li>
+                <li>&bull; <strong><Link to="/product-category/ss-flanges">SS Companion Flanges</Link>:</strong> Table D/E, ANSI 150/300# slip-on &amp; blind</li>
                 <li>&bull; <strong>IC Investment Cast Fittings:</strong> High precision 90° elbows, tees and unions</li>
-                <li>&bull; <strong>Pipes &amp; Tubes:</strong> ASTM A312 seamless and welded in SS 304 and 316</li>
+                <li>&bull; <strong><Link to="/product-category/ss-ms-tubes">Pipes &amp; Tubes</Link>:</strong> ASTM A312 seamless and welded in SS 304 and 316</li>
               </ul>
               <p style={{ fontWeight: 600, color: 'var(--text-dark)' }}>
                 Direct dispatch from Ahmedabad ensures synchronized delivery for your entire piping bill of materials.
@@ -478,18 +476,17 @@ export default function CityDetail() {
             </div>
 
             <div className="complementary-photo-card">
-              <img 
-                src="/assets/images/Stainless Steel Pipe Fittings Collection.png" 
-                alt={`Pipe Fitting Range for ${city.name}`} 
-                loading="lazy" 
+              <Img 
+                src="/assets/images/ss-pipe-fittings-range.webp" 
+                alt="Stainless steel tees, elbows, sockets and nipples" 
               />
-              <h4 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Full Jointing Hardware Range</h4>
+              <h3 style={{ fontSize: '1.2rem', marginBottom: '0.5rem' }}>Full Jointing Hardware Range</h3>
               <p style={{ fontSize: '0.92rem', color: 'var(--text-muted)', marginBottom: '1.25rem' }}>
                 Manufactured and stocked under one roof at Sunrise Industries.
               </p>
-              <a href="#quote-form" className="btn btn-primary" style={{ width: '100%' }}>
+              <Link to="/products" className="btn btn-primary" style={{ width: '100%' }}>
                 View All Products &rarr;
-              </a>
+              </Link>
             </div>
           </div>
         </div>
@@ -501,7 +498,7 @@ export default function CityDetail() {
           <div className="section-header text-center">
             <span className="tagline-badge">Sectors Served</span>
             <h2>Where {city.name}'s SS Nipples Go</h2>
-            <h3>Engineered piping solutions for {city.name}'s core manufacturing clusters</h3>
+            <p className="section-subhead">Engineered piping solutions for {city.name}'s core manufacturing clusters</p>
           </div>
 
           <div className="agri-apps-grid">
@@ -533,15 +530,14 @@ export default function CityDetail() {
           <div className="section-header text-center">
             <span className="tagline-badge">Our Commitment</span>
             <h2>Why {city.name} Buyers Choose Sunrise for SS Nipples</h2>
-            <h3>Direct manufacturer accountability from Ahmedabad to {city.name}</h3>
+            <p className="section-subhead">Direct manufacturer accountability from Ahmedabad to {city.name}</p>
           </div>
 
           <div className="why-choose-iota-grid">
             <div className="why-choose-photo-side">
-              <img 
-                src="/assets/images/why choose us.png" 
-                alt="Sunrise Industries CNC Machining Shop" 
-                loading="lazy" 
+              <Img 
+                src="/assets/images/cnc-machinist-workshop.webp" 
+                alt="Machinist loading a nipple into a CNC machine" 
               />
               <div className="why-choose-badge-overlay">
                 <strong>Sunrise Industries Direct Supply</strong>
@@ -555,7 +551,6 @@ export default function CityDetail() {
                   <div className="why-flow-item">
                     <div className="why-flow-icon">✓</div>
                     <div className="why-flow-text">
-                      <h4>Pillar {idx + 1}</h4>
                       <p>{reason}</p>
                     </div>
                   </div>
@@ -575,7 +570,7 @@ export default function CityDetail() {
           <div className="agri-order-container">
             <div className="agri-order-header">
               <h2>From Ahmedabad to {city.name}: How It Works</h2>
-              <p>Direct dispatches with established road freight carriers across {city.stateName || 'Tamil Nadu'}.</p>
+              <p>Direct dispatches with established road freight carriers across {state.name}.</p>
             </div>
 
             <div className="agri-order-grid">
@@ -584,7 +579,7 @@ export default function CityDetail() {
                   <div className="agri-order-icon">
                     {idx === 0 ? '📋' : idx === 1 ? '💰' : idx === 2 ? '⚙️' : '🚚'}
                   </div>
-                  <h3>Step {idx + 1}</h3>
+                  <p className="agri-order-step">Step {idx + 1}</p>
                   <p>{step}</p>
                 </div>
               ))}
@@ -599,54 +594,28 @@ export default function CityDetail() {
           <div className="section-header text-center">
             <span className="tagline-badge">FAQs</span>
             <h2>{city.name} SS Nipple Frequently Asked Questions</h2>
-            <h3>Direct engineering answers for buyers and project engineers in {city.name}</h3>
+            <p className="section-subhead">Direct engineering answers for buyers and project engineers in {city.name}</p>
           </div>
 
           <FaqAccordion items={city.faqs} />
         </div>
       </section>
 
-      {/* Section 16: Final CTA (Agrifuture Bottom CTA Style + Interlinks) */}
-      <section className="section" id="quote-form">
-        <div className="container">
-          <div className="agri-cta-box">
-            <div className="agri-cta-text">
-              <h2>{city.ctaHeadline}</h2>
-              <p>{city.ctaSub}</p>
-            </div>
-            <div className="agri-cta-btns">
-              <a href="tel:+916264131446" className="agri-cta-btn-primary">
-                Call +91 62641 31446 &rarr;
-              </a>
-              <a href="#nipple-range" className="agri-cta-btn-secondary">
-                View All Products &rarr;
-              </a>
-            </div>
-          </div>
+      {/* Section 16: Quote form */}
+      <QuoteSection title={city.ctaHeadline} text={city.ctaSub} productName={`SS nipples for ${city.name}`} />
 
-          {/* Interlinking Neighbouring Cities */}
-          {city.neighbourLinks && city.neighbourLinks.length > 0 && (
-            <div style={{ marginTop: '3.5rem', paddingTop: '2rem', borderTop: '1px solid var(--light-border)', textAlign: 'left' }}>
-              <h4 style={{ fontSize: '1.05rem', marginBottom: '0.75rem' }}>Neighbouring Industrial Supply Belts:</h4>
-              <div style={{ display: 'flex', gap: '1.25rem', flexWrap: 'wrap', fontSize: '0.95rem' }}>
-                {city.neighbourLinks.map((nb) => (
-                  <Link 
-                    key={nb.slug || nb.name} 
-                    to={nb.to || `/${nb.stateSlug || city.stateSlug || (city.stateName === 'Odisha' ? 'odisha' : (city.stateName === 'Andhra Pradesh' ? 'andhra-pradesh' : (city.stateName === 'Madhya Pradesh' ? 'madhya-pradesh' : (city.stateName === 'West Bengal' ? 'west-bengal' : (city.stateName === 'Telangana' ? 'telangana' : (city.stateName === 'Maharashtra' ? 'maharashtra' : (city.stateName === 'Karnataka' ? 'karnataka' : 'tamil-nadu')))))))}/${nb.slug}`} 
-                    style={{ color: 'var(--primary-dark)', fontWeight: 600 }}
-                  >
-                    &rarr; {nb.name}
-                  </Link>
-                ))}
-                <Link to="/market-area" style={{ color: 'var(--primary-dark)', fontWeight: 700 }}>
-                  &rarr; All Cities We Serve (Market Area)
-                </Link>
-                <Link to="/" style={{ color: 'var(--text-primary)', fontWeight: 600 }}>
-                  &larr; Back to Home
-                </Link>
-              </div>
-            </div>
-          )}
+      {/* Section 17: Nearby cities */}
+      <section className="section section-light">
+        <div className="container">
+          <h2 className="nearby-title">SS nipples in nearby cities</h2>
+          <ul className="link-list">
+            {(city.neighbourLinks || []).map((nearby) => {
+              const nearbyPath = nearby.to || `/${stateOfCity(nearby.slug).slug}/${nearby.slug}`;
+              return <li key={nearbyPath + nearby.name}><Link to={nearbyPath}>{nearby.name}</Link></li>;
+            })}
+            <li><Link to={`/${state.slug}`}>All {state.name} cities</Link></li>
+            <li><Link to="/market-area">All cities we supply</Link></li>
+          </ul>
         </div>
       </section>
     </>

@@ -1,6 +1,12 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import Breadcrumbs from '../components/Breadcrumbs';
 import FaqAccordion from '../components/FaqAccordion';
+import QuoteSection from '../components/QuoteSection';
+import Seo from '../components/Seo';
+import { faqSchema } from '../seo/schema';
+
+const crumbs = [{ name: 'About Us', path: '/about-us' }];
 
 const aboutFaqs = [
   { q: 'When was Sunrise Industries established?', a: 'In 2010, in Ahmedabad, Gujarat, India.' },
@@ -13,14 +19,18 @@ const aboutFaqs = [
 export default function AboutUs() {
   return (
     <>
+      <Seo
+        title="About Sunrise Industries | SS Nipple Maker, Ahmedabad"
+        description="Sunrise Industries has made stainless steel nipples, fittings and CNC parts in Ahmedabad since 2010. See how we work, check quality and serve buyers."
+        path="/about-us"
+        pageType="AboutPage"
+        breadcrumbs={crumbs}
+        extra={[faqSchema(aboutFaqs)]}
+      />
       {/* Section 1: Banner */}
       <section className="page-banner">
         <div className="container">
-          <nav className="breadcrumbs" aria-label="Breadcrumb">
-            <Link to="/">Home</Link>
-            <span className="separator">/</span>
-            <span className="current">About Us</span>
-          </nav>
+          <Breadcrumbs items={crumbs} />
           <h1>About Sunrise Industries: SS Nipples and Precision Parts From Ahmedabad</h1>
           <p className="page-banner-sub">
             Making and stocking stainless steel nipples, fittings and CNC parts since 2010.
@@ -34,7 +44,7 @@ export default function AboutUs() {
           <div className="section-header">
             <span className="tagline-badge">Our Origins</span>
             <h2>We Started With a Small Part and Built a Business Around It</h2>
-            <h3>Why a nipple manufacturer cares so much about getting details right</h3>
+            <p className="section-subhead">Why a nipple manufacturer cares so much about getting details right</p>
           </div>
           <div style={{ maxWidth: '850px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.8' }}>
             <p>
@@ -90,7 +100,7 @@ export default function AboutUs() {
           <div className="section-header">
             <span className="tagline-badge">Capabilities</span>
             <h2>From a Single Nipple to a Full Production Run</h2>
-            <h3>Our core product and everything that grew around it</h3>
+            <p className="section-subhead">Our core product and everything that grew around it</p>
           </div>
 
           <div className="cards-grid">
@@ -99,7 +109,7 @@ export default function AboutUs() {
               <p className="feature-card-desc">
                 Hex, barrel, close, reducing and hose nipples in SS 304 and 316, with mild steel and brass options.
               </p>
-              <a href="#contact" className="feature-card-btn">Click Here</a>
+              <Link to="/product-category/ss-nipples" className="feature-card-btn">View SS nipples &rarr;</Link>
             </div>
 
             <div className="feature-card">
@@ -107,7 +117,7 @@ export default function AboutUs() {
               <p className="feature-card-desc">
                 SS couplings, flanges and investment-cast pipe fittings engineered for high pressure joints.
               </p>
-              <a href="#contact" className="feature-card-btn">Click Here</a>
+              <Link to="/product-category/ss-flanges" className="feature-card-btn">View SS flanges &rarr;</Link>
             </div>
 
             <div className="feature-card">
@@ -115,7 +125,7 @@ export default function AboutUs() {
               <p className="feature-card-desc">
                 Seamless, welded and EFW pipes, plus stainless sheets, plates, coils and slit strips.
               </p>
-              <a href="#contact" className="feature-card-btn">Click Here</a>
+              <Link to="/product-category/ss-ms-tubes" className="feature-card-btn">View tubes &rarr;</Link>
             </div>
 
             <div className="feature-card">
@@ -123,7 +133,7 @@ export default function AboutUs() {
               <p className="feature-card-desc">
                 Perforated sheets, expanded metal mesh, decorative sheets and profiles, billets and special alloy plates.
               </p>
-              <a href="#contact" className="feature-card-btn">Click Here</a>
+              <Link to="/product-category/ss-sheets-circles" className="feature-card-btn">View sheets and circles &rarr;</Link>
             </div>
 
             <div className="feature-card">
@@ -131,7 +141,7 @@ export default function AboutUs() {
               <p className="feature-card-desc">
                 CNC machining in stainless, mild steel, brass and aluminium, from one-off prototypes to mass production.
               </p>
-              <a href="#contact" className="feature-card-btn">Click Here</a>
+              <Link to="/product-category/cnc-machining-services" className="feature-card-btn">View CNC machining &rarr;</Link>
             </div>
 
             <div className="feature-card">
@@ -139,7 +149,7 @@ export default function AboutUs() {
               <p className="feature-card-desc">
                 Laser cutting, sheet-metal bending, powder coating, pickling passivation and PVD coating.
               </p>
-              <a href="#contact" className="feature-card-btn">Click Here</a>
+              <Link to="/product-category/custom-manufacturing" className="feature-card-btn">View custom manufacturing &rarr;</Link>
             </div>
           </div>
         </div>
@@ -177,7 +187,7 @@ export default function AboutUs() {
           <div className="section-header">
             <span className="tagline-badge">Manufacturing Process</span>
             <h2>How a Nipple Gets Made at Sunrise</h2>
-            <h3>Four steps, each with a check</h3>
+            <p className="section-subhead">Four steps, each with a check</p>
           </div>
 
           <ol className="steps-list">
@@ -198,7 +208,7 @@ export default function AboutUs() {
           <div className="section-header">
             <span className="tagline-badge">Quality Assurance</span>
             <h2>Quality You Can Point To</h2>
-            <h3>An ISO 9001:2015 system behind every batch</h3>
+            <p className="section-subhead">An ISO 9001:2015 system behind every batch</p>
           </div>
           <div style={{ maxWidth: '850px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.8' }}>
             <p>
@@ -218,23 +228,23 @@ export default function AboutUs() {
 
           <div className="conditions-grid" style={{ maxWidth: '1000px', margin: '0 auto' }}>
             <div className="condition-item">
-              <h4>Precision</h4>
+              <h3>Precision</h3>
               <p>Threads and dimensions have to match. We measure with calibrated gauges instead of assuming.</p>
             </div>
             <div className="condition-item">
-              <h4>Honesty</h4>
+              <h3>Honesty</h3>
               <p>If 304 won't last in your application and 316 will, we'll say so, even when 304 is the cheaper sale.</p>
             </div>
             <div className="condition-item">
-              <h4>Responsiveness</h4>
+              <h3>Responsiveness</h3>
               <p>Clear technical questions, quick quotes and no vague answers.</p>
             </div>
             <div className="condition-item">
-              <h4>Reliability</h4>
+              <h3>Reliability</h3>
               <p>Orders arrive when promised, packed properly, with all paperwork in order.</p>
             </div>
             <div className="condition-item">
-              <h4>Continuous Improvement</h4>
+              <h3>Continuous Improvement</h3>
               <p>We keep upgrading machines and methods, so complex parts become routine.</p>
             </div>
           </div>
@@ -247,7 +257,7 @@ export default function AboutUs() {
           <div className="section-header">
             <span className="tagline-badge">Markets We Serve</span>
             <h2>Who We Supply</h2>
-            <h3>Industrial buyers across sectors, in India and overseas</h3>
+            <p className="section-subhead">Industrial buyers across sectors, in India and overseas</p>
           </div>
           <div style={{ maxWidth: '850px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.8' }}>
             <p>
@@ -311,24 +321,12 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* Section 13: Final CTA */}
-      <section className="section section-light" id="quote-form">
-        <div className="container" style={{ maxWidth: '800px', textAlign: 'center' }}>
-          <span className="tagline-badge">Work With Us</span>
-          <h2>Looking for an SS Nipple Supplier You Can Rely On?</h2>
-          <h3 style={{ color: 'var(--text-muted)', fontWeight: 500, marginBottom: '2rem' }}>
-            Tell us what you need.
-          </h3>
-          <div style={{ display: 'flex', justifyContent: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
-            <a href="tel:+916264131446" className="btn btn-primary btn-lg">
-              Get a Quote &rarr;
-            </a>
-            <a href="tel:+916264131446" className="btn btn-outline btn-lg">
-              Call Now
-            </a>
-          </div>
-        </div>
-      </section>
+      {/* Section 13: Quote form */}
+      <QuoteSection
+        title="Looking for an SS Nipple Supplier You Can Rely On?"
+        text="Tell us the type, size, grade, thread and quantity you need."
+        productName="SS Nipples"
+      />
     </>
   );
 }

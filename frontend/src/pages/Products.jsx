@@ -1,18 +1,19 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { categoriesData, productsData } from '../data/productsData';
 import EnquiryModal from '../components/EnquiryModal';
+import Breadcrumbs from '../components/Breadcrumbs';
+import Img from '../components/Img';
+import Seo from '../components/Seo';
+import { itemListSchema } from '../seo/schema';
+
+const crumbs = [{ name: 'All Products', path: '/products' }];
 
 export default function Products() {
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [modalProduct, setModalProduct] = useState('Stainless Steel Nipples');
-
-  useEffect(() => {
-    document.title = 'Industrial Pipe Nipples & Fittings Manufacturer | Sunrise Industries';
-    window.scrollTo(0, 0);
-  }, []);
 
   const allProductsList = Object.values(productsData);
 
@@ -26,15 +27,17 @@ export default function Products() {
 
   return (
     <div className="products-directory-wrapper">
-      <nav className="product-breadcrumb-nav" aria-label="breadcrumb">
-        <div className="container">
-          <ol className="breadcrumb-list">
-            <li><Link to="/">Home</Link></li>
-            <li><span className="breadcrumb-separator">/</span></li>
-            <li className="active" aria-current="page">All Products</li>
-          </ol>
-        </div>
-      </nav>
+      <Seo
+        title="Pipe Nipples, Fittings & CNC Parts Catalogue | Sunrise"
+        description="Browse 83 products: SS, MS and brass nipples, flanges, couplings, tubes, sheets and CNC parts, made or stocked in Ahmedabad. Compare specs and get a quote."
+        path="/products"
+        pageType="CollectionPage"
+        breadcrumbs={crumbs}
+        extra={[itemListSchema('All products', allProductsList.map((product) => ({ name: product.name, path: `/product/${product.slug}` })))]}
+      />
+      <div className="product-breadcrumb-nav">
+        <div className="container"><Breadcrumbs items={crumbs} /></div>
+      </div>
 
       <section className="products-hero-banner">
         <div className="container text-center">
@@ -50,6 +53,7 @@ export default function Products() {
               placeholder="Search by nipple type, material grade, or thread standard..." 
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
+              aria-label="Search products"
             />
           </div>
         </div>
@@ -83,14 +87,14 @@ export default function Products() {
       {/* Products Grid */}
       <section className="products-grid-section">
         <div className="container">
+          <h2 className="visually-hidden">Product list</h2>
           <div className="products-directory-grid">
             {filteredProducts.map(prod => (
               <div key={prod.slug} className="product-dir-card">
                 <div className="dir-card-media">
-                  <img 
-                    src={prod.mainImage || '/assets/images/ss barrel nipple.png'} 
-                    alt={prod.name} 
-                    loading="lazy" 
+                  <Img 
+                    src={prod.mainImage || '/assets/images/ss-barrel-nipple.webp'} 
+                    alt={prod.imageAlt || prod.name} 
                   />
                   <span className="dir-cat-badge">{prod.categoryName}</span>
                 </div>
@@ -140,6 +144,15 @@ export default function Products() {
               </button>
             </div>
           )}
+        </div>
+      </section>
+
+      <section className="section section-light">
+        <div className="container">
+          <h2 className="nearby-title">Browse by category</h2>
+          <ul className="link-list">
+            {categoriesData.map((category) => <li key={category.slug}><Link to={category.url}>{category.name}</Link></li>)}
+          </ul>
         </div>
       </section>
 

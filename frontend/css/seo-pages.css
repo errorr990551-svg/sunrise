@@ -1,0 +1,137 @@
+/* ==========================================================================
+   Shared pieces for state, contact, category and product pages:
+   sub-headings, reference tables, guides, quote section, link lists
+   ========================================================================== */
+[hidden] { display: none !important; }
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 2000;
+  background: var(--primary);
+  color: #12151a;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+}
+.skip-link:focus { top: 1rem; }
+
+.page-loading { min-height: 80vh; }
+
+/* Keep section titles clear of the sticky header when a link jumps to them */
+[id] { scroll-margin-top: 7rem; }
+
+.section-subhead {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+.section-dark .section-subhead { color: var(--text-white); }
+
+.page-banner h1 { margin-bottom: 0.75rem; }
+.page-banner-sub { max-width: 760px; color: #cbd5e1; font-size: 1.15rem; }
+.breadcrumbs { flex-wrap: wrap; }
+.product-breadcrumb-nav .breadcrumbs { margin-bottom: 0; font-size: 0.85rem; color: #64748b; }
+.product-breadcrumb-nav .breadcrumbs a { color: #64748b; }
+.product-breadcrumb-nav .breadcrumbs span.current { color: #1e293b; font-weight: 600; }
+
+.container.narrow { max-width: 900px; }
+.prose { max-width: 800px; }
+
+/* Links inside body copy must look like links */
+.prose p a, .section p a:not(.btn), .ref-table a, .checklist-actions p a, .nipple-guide a {
+  color: var(--primary-dark);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Reference tables */
+.charts-title, .state-cities-title, .nearby-title { margin-bottom: 1.5rem; }
+.category-intro { max-width: 850px; margin-bottom: 1.75rem; }
+.ref-table-block + .ref-table-block { margin-top: 3rem; }
+.ref-table-scroll { overflow-x: auto; border: 1px solid var(--light-border); border-radius: var(--radius-md); background: #fff; }
+.ref-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
+.ref-table caption { text-align: left; padding: 0.85rem 1rem; color: var(--text-muted); font-size: 0.9rem; }
+.ref-table th, .ref-table td { padding: 0.65rem 1rem; text-align: left; border-top: 1px solid var(--light-border); white-space: nowrap; }
+.ref-table thead th { background: var(--dark-bg); color: #fff; font-weight: 600; white-space: normal; vertical-align: bottom; }
+.ref-table tbody th { color: var(--text-primary); font-weight: 600; }
+.ref-table tbody tr:nth-child(even) { background: var(--light-bg); }
+.ref-table-text td { white-space: normal; min-width: 200px; }
+.ref-table-note { margin-top: 0.75rem; font-size: 0.9rem; color: var(--text-muted); max-width: 850px; }
+.tech-spec-table th.spec-param-name { text-align: left; }
+
+/* Buying guide cards */
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+.guide-card { background: #fff; border: 1px solid var(--light-border); border-radius: var(--radius-lg); padding: 1.5rem; }
+.guide-card h3 { font-size: 1.15rem; }
+.guide-card p { font-size: 1rem; }
+
+/* State pages */
+.state-city-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.25rem; }
+.state-city-card { background: #fff; border: 1px solid var(--light-border); border-radius: var(--radius-lg); padding: 1.5rem; }
+.state-city-card h3 a { color: var(--text-primary); text-decoration: underline; text-decoration-color: var(--primary); text-underline-offset: 4px; }
+.state-city-card h3 a:hover { color: var(--primary-dark); }
+.state-city-card p { font-size: 1rem; }
+.state-city-industries { font-size: 0.92rem; color: var(--text-muted); }
+
+/* Lists of links */
+.link-list { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.link-list a { display: inline-block; padding: 0.55rem 1rem; border: 1px solid var(--light-border); border-radius: var(--radius-md); background: #fff; color: var(--text-primary); font-weight: 500; }
+.link-list a:hover { border-color: var(--primary); color: var(--primary-dark); }
+.link-list-center { justify-content: center; }
+
+.tick-list li { position: relative; padding: 0.35rem 0 0.35rem 1.75rem; }
+.tick-list li::before { content: '\2713'; position: absolute; left: 0; color: var(--primary-dark); font-weight: 700; }
+
+/* Quote section, contact page and order checklist */
+.quote-section, .contact-layout, .checklist-layout { display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem; align-items: start; }
+.quote-card { background: #fff; border: 1px solid var(--light-border); border-top: 4px solid var(--primary); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md); }
+.quote-section-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1.5rem 0 1rem; }
+.quote-section-hint { font-size: 0.95rem; color: var(--text-muted); }
+.success-title { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--text-primary); }
+.contact-details { margin: 1.25rem 0 1.75rem; }
+.contact-details dt { font-weight: 700; color: var(--text-primary); margin-top: 1rem; }
+.contact-details dd a { color: var(--primary-dark); text-decoration: underline; text-underline-offset: 3px; }
+.contact-details address { font-style: normal; }
+.contact-checklist-title { margin-top: 2.5rem; font-size: 1.5rem; }
+.contact-map { width: 100%; height: 380px; border: 0; border-radius: var(--radius-lg); }
+.checklist-actions { display: flex; flex-direction: column; gap: 0.75rem; align-items: flex-start; }
+.not-found h1 { font-size: 2.25rem; }
+.not-found .link-list { margin-top: 1.5rem; }
+
+.faq-heading { margin: 0; font-size: inherit; letter-spacing: 0; }
+.footer-states { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; padding-bottom: 2rem; font-size: 0.92rem; color: #9da3af; }
+.footer-states a:hover { color: var(--primary); }
+
+@media (max-width: 900px) {
+  .quote-section, .contact-layout, .checklist-layout { grid-template-columns: 1fr; gap: 2rem; }
+  .quote-card { padding: 1.25rem; }
+  .ref-table th, .ref-table td { padding: 0.55rem 0.75rem; }
+}
+
+.page-banner h1 { color: #fff; }
+.section-title-wrap.text-center { text-align: center; }
+.section-title-wrap .related-title-divider { margin-left: auto; margin-right: auto; }
+.card-actions-flex .btn { white-space: nowrap; padding-left: 0.75rem; padding-right: 0.75rem; }
+
+/* Let wide tables scroll inside their column on phones instead of widening the page */
+.specs-split-grid > *, .metallurgy-center-wrap > * { min-width: 0; }
+.condition-item + .condition-item { margin-top: 1.25rem; }
+.tagline-badge { color: var(--primary-dark); }
+.section-dark .tagline-badge, .hero .tagline-badge { color: var(--primary); }
+.products-hero-banner .container { text-align: center; }
+.products-hero-banner .tagline-badge { color: var(--primary); }

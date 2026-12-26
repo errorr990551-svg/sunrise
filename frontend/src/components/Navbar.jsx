@@ -1,8 +1,10 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { lazy, Suspense, useState, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import MegaMenu from './MegaMenu';
 import EnquiryModal from './EnquiryModal';
-import { categoriesData } from '../data/productsData';
+import { categoriesData } from '../data/categoriesData';
+
+// Holds every product, so it is only downloaded when someone opens the menu
+const MegaMenu = lazy(() => import('./MegaMenu'));
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -77,7 +79,7 @@ export default function Navbar() {
       <header className="main-header">
         <div className="container navbar">
           <Link to="/" className="nav-brand" onClick={closeMenus}>
-            <img src="/assets/images/logo.svg" alt="Sunrise Industries Logo" width="260" height="52" />
+            <img src="/assets/images/logo.svg" alt="Sunrise Industries, SS nipple manufacturer in Ahmedabad" width="260" height="52" />
           </Link>
 
           <nav className={`nav-menu ${mobileMenuOpen ? 'active' : ''}`}>
@@ -117,10 +119,11 @@ export default function Navbar() {
               </button>
 
               {/* Desktop Mega Dropdown */}
-              <MegaMenu 
-                isOpen={megaMenuOpen} 
-                onClose={() => setMegaMenuOpen(false)} 
-              />
+              {megaMenuOpen && (
+                <Suspense fallback={null}>
+                  <MegaMenu isOpen onClose={() => setMegaMenuOpen(false)} />
+                </Suspense>
+              )}
             </div>
 
             {/* Mobile Accordion for Products */}
@@ -159,13 +162,17 @@ export default function Navbar() {
               Market Area
             </Link>
             
-            <a href="/#specifications" className="nav-link" onClick={closeMenus}>
-              Specifications
-            </a>
-            
-            <a href="#contact" className="nav-link" onClick={closeMenus}>
+            <Link to="/product-category/ss-nipples#size-chart" className="nav-link" onClick={closeMenus}>
+              Size Chart
+            </Link>
+
+            <Link
+              to="/contact-us"
+              className={`nav-link ${location.pathname === '/contact-us' ? 'active' : ''}`}
+              onClick={closeMenus}
+            >
               Contact Us
-            </a>
+            </Link>
           </nav>
 
           <div className="nav-actions">

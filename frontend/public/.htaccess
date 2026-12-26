@@ -1,12 +1,65 @@
-# Single-page app routing: serve index.html for page URLs that are not real files,
-# so direct visits and refreshes on /product/..., /tamil-nadu/... etc. work.
+# Each page is a real HTML file made by scripts/prerender.mjs, for example
+# /product/ss-hex-nipple is served from product/ss-hex-nipple.html
+ErrorDocument 404 /404.html
+DirectoryIndex index.html
+Options -Indexes -MultiViews
+
+<IfModule mod_dir.c>
+  # /odisha is both a page (odisha.html) and a folder of city pages
+  DirectorySlash Off
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
-  RewriteRule ^index\.html$ - [L]
-  # Missing images, scripts and styles should stay a real 404
-  RewriteRule ^assets/ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+
+  RewriteRule ^404$ - [R=404,L]
+
+  # The enquiry handler answers as it is
+  RewriteRule ^api/ - [L]
+
+  # Addresses that moved
+  RewriteRule ^cities-we-serve/?$ https://ssnipples.in/market-area [R=301,L]
+  RewriteRule ^product/?$ https://ssnipples.in/products [R=301,L]
+  RewriteRule ^product-category/?$ https://ssnipples.in/products [R=301,L]
+  # CITY REDIRECTS
+
+  # One address per page: no "www", no ".html", no slash at the end
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^(.*/)?index\.html$ https://ssnipples.in/$1 [R=301,L]
+  RewriteCond %{THE_REQUEST} \s/[^\s?]+\.html[\s?] [NC]
+  RewriteRule ^(.+)\.html$ https://ssnipples.in/$1 [R=301,L]
+  RewriteRule ^(.+)/$ https://ssnipples.in/$1 [R=301,L]
+  RewriteCond %{HTTP_HOST} ^www\.ssnipples\.in$ [NC]
+  RewriteRule ^(.*)$ https://ssnipples.in/$1 [R=301,L]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteCond %{HTTP_HOST} ^ssnipples\.in$ [NC]
+  RewriteRule ^(.*)$ https://ssnipples.in/$1 [R=301,L]
+
+  # Serve the page's file. Anything without one gets the 404 page.
+  RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+  RewriteRule ^(.+)$ /$1.html [L]
+</IfModule>
+
+<IfModule mod_mime.c>
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddCharset utf-8 .html .txt .xml .css .js
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  # Pages: always check for a newer version
+  <FilesMatch "\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(webp|jpg|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # Vite puts a content hash in these names, so they never change
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|css|woff2?)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
 </IfModule>

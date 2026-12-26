@@ -13,12 +13,8 @@ export default function FaqAccordion({ items = [] }) {
         const isOpen = openIndex === index;
         return (
           <div key={index} className={`faq-item ${isOpen ? 'active' : ''}`}>
-            <button
-              type="button"
-              className="faq-question"
-              onClick={() => toggle(index)}
-              aria-expanded={isOpen}
-            >
+            <h3 className="faq-heading">
+              <button type="button" className="faq-question" onClick={() => toggle(index)} aria-expanded={isOpen}>
               <span>{item.q}</span>
               <span className="faq-icon" style={{ transform: isOpen ? 'rotate(180deg)' : 'none', transition: 'transform 0.25s ease' }}>
                 <svg viewBox="0 0 320 512" width="10" height="10">
@@ -26,11 +22,11 @@ export default function FaqAccordion({ items = [] }) {
                 </svg>
               </span>
             </button>
-            {isOpen && (
-              <div className="faq-answer" style={{ display: 'block' }}>
-                {item.a}
-              </div>
-            )}
+            </h3>
+            {/* Always in the page, so search engines and AI tools can read closed answers */}
+            <div className="faq-answer" hidden={!isOpen} style={isOpen ? { display: 'block' } : undefined}>
+              {item.a}
+            </div>
           </div>
         );
       })}
