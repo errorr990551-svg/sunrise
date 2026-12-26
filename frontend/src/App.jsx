@@ -10,6 +10,7 @@ const Home = lazy(() => import('./pages/Home'));
 const AboutUs = lazy(() => import('./pages/AboutUs'));
 const ContactUs = lazy(() => import('./pages/ContactUs'));
 const MarketArea = lazy(() => import('./pages/MarketArea'));
+const BulkOrders = lazy(() => import('./pages/BulkOrders'));
 const Products = lazy(() => import('./pages/Products'));
 const ProductDetail = lazy(() => import('./pages/ProductDetail'));
 const CategoryDetail = lazy(() => import('./pages/CategoryDetail'));
@@ -51,6 +52,7 @@ export default function App() {
             <Route path="/about-us" element={<AboutUs />} />
             <Route path="/contact-us" element={<ContactUs />} />
             <Route path="/market-area" element={<MarketArea />} />
+            <Route path="/bulk-orders" element={<BulkOrders />} />
             <Route path="/cities-we-serve" element={<Navigate to="/market-area" replace />} />
 
             {/* Product & Category Routes */}

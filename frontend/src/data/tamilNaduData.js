@@ -1,5 +1,8 @@
+import { bulk } from './bulk/tamil-nadu.js';
+
 export const tamilNaduData = {
   chennai: {
+    bulk: bulk.chennai,
     slug: 'chennai',
     name: 'Chennai',
     title: 'SS Nipple Supplier in Chennai | Sunrise Industries',
@@ -27,7 +30,6 @@ export const tamilNaduData = {
       'An automotive plant in Oragadam needs hundreds of nipples for compressed-air drops, coolant lines, paint-shop water and test rigs, and it cares about consistency and delivery dates. An Ambattur fabricator needs a few dozen of several sizes for a skid that ships next week. A process contractor in Manali needs stainless that survives chemicals and humidity, and often wants paperwork to go with it. A port-side buyer needs parts that won’t rust in a month.',
       'We supply all three. The common thread is that nobody in Chennai wants to call a supplier twice about the same order.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Chennai Applications',
     snapshotTable: [
       { app: 'Port-side and outdoor lines', grade: 'SS 316 / 316L', type: 'Hex, barrel', thread: 'BSPT or NPT', note: 'Salt exposure; Sch 80 where mechanically stressed' },
       { app: 'Plant water and compressed-air headers', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Indoor general service' },
@@ -65,17 +67,14 @@ export const tamilNaduData = {
       'Don’t over-tighten. Tapered threads seal by wedging, extra force can crack cast fittings or gall threads.',
       'Wipe off factory oil and swarf before assembly on clean water lines.',
       'Keep stainless apart from carbon-steel tools during fitting to avoid embedded rust particles.',
-      'Support long runs carrying heavy valves to prevent lever stress.',
-      'Rinse and dry exposed joints after installation if coastal salt spray is active.'
+      'Support long runs carrying heavy valves to prevent lever stress.'
     ],
     customDetails: [
-      'A nipple with BSPT on one end and NPT on the other, to connect imported instruments.',
       'Extended barrel nipples for equipment with deep recesses.',
       'Machined hex nipples with specific across-flats dimensions to fit fixed tooling.',
       'Prototype batches of 5 to 50 before committing to production.',
       'Repeat OEM orders on a monthly schedule.'
     ],
-    completeLineText: 'Most Chennai jobs need more than nipples. We also supply SS couplings, SS flanges, IC investment-cast pipe fittings, seamless, welded and EFW pipes and tubes, sheets and plates, perforated sheets and coils, and laser cutting and fabrication. One enquiry covers everything.',
     industries: [
       { name: 'Automotive & EV', desc: 'Compressed air, coolant, test rigs, and paint-shop water lines.' },
       { name: 'Electronics & Appliances', desc: 'Precision cooling loops and clean utility lines.' },
@@ -88,16 +87,10 @@ export const tamilNaduData = {
       'Nipples are our main product: We handle thread and grade questions every day.',
       'Coastal-aware advice: We steer you to 316 when 304 won’t last.',
       'Stock plus custom: Common sizes ready, unusual ones CNC-machined.',
-      'ISO 9001:2015 certified: Documented quality management system.',
       'Export-ready packing: Useful if goods ship out of Chennai or Kamarajar ports.',
       'One order for the whole joint: Nipples, couplings, flanges and pipe.'
     ],
-    deliverySteps: [
-      'Send requirement: Size, type, thread, grade, schedule, quantity, or drawing/photo.',
-      'Get quote: Price, availability, and transit schedule confirmed.',
-      'We supply or machine: Stock is picked or the part is machined and inspected.',
-      'Packed & dispatched: Dispatched by road freight from Ahmedabad to Chennai.'
-    ],
+    route: 'Dispatched by road freight from Ahmedabad to Chennai.',
     faqs: [
       { q: 'Which SS nipple is best for coastal Chennai?', a: 'SS 316 or 316L. They resist salt and chlorides significantly better than 304.' },
       { q: 'Do you supply BSPT and NPT nipples in Chennai?', a: 'Yes. Tell us your fitting’s thread and we provide the matching thread family.' },
@@ -115,6 +108,7 @@ export const tamilNaduData = {
   },
 
   coimbatore: {
+    bulk: bulk.coimbatore,
     slug: 'coimbatore',
     name: 'Coimbatore',
     title: 'SS Nipple Supplier in Coimbatore | Sunrise Industries',
@@ -141,7 +135,6 @@ export const tamilNaduData = {
       'Every one of those products has threaded ports. Pump suction and delivery, pressure-gauge tappings, drain and vent points, priming connections, manifold links. Each port uses a nipple, a coupling or an adapter. A pump manufacturer with 60 models has dozens of nipple variants to manage, many in short batches.',
       'That’s the Coimbatore opportunity for us: not the big, standard orders that local stockists already serve, but the variants, the rush batches and the awkward sizes.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Coimbatore Uses',
     snapshotTable: [
       { app: 'Domestic & agricultural pump outlets', grade: 'Brass or SS 304', type: 'Reducing, hex', thread: 'BSP / NPT', note: 'Match thread to export or domestic spec' },
       { app: 'Industrial pump suction & delivery', grade: 'SS 304 / 316', type: 'Reducing, barrel', thread: 'BSPT', note: 'Choose 316 for corrosive fluids' },
@@ -189,7 +182,6 @@ export const tamilNaduData = {
       'Replacement nipples for older models made from sample.',
       'Pilot batches before a new pump model enters production.'
     ],
-    completeLineText: 'Beyond nipples, we supply SS couplings, SS flanges, brass parts, round and hex bars for turned components, perforated sheets for machine guards, special alloy sheets and plates, and laser cutting and CNC machining.',
     industries: [
       { name: 'Pump & Motor Builders', desc: 'Domestic, agricultural, submersible, and industrial slurry pumps.' },
       { name: 'Valve Manufacturers', desc: 'Port fittings, bypass lines, and manifold connectors.' },
@@ -203,15 +195,9 @@ export const tamilNaduData = {
       'Stainless and brass under one roof: Easy consolidated procurement.',
       'Custom CNC machining: Odd sizes and mixed threads are routine.',
       'Straight talk on cost: We say if a spec is adding cost needlessly.',
-      'ISO 9001:2015 certified: Documented quality controls.',
       'Repeat-order scheduling: Buffer stocking for steady demand.'
     ],
-    deliverySteps: [
-      'Send drawing or size list with batch quantities.',
-      'Get a quote with pricing, availability, and freight timeline.',
-      'We supply or machine the nipples and inspect dimensions.',
-      'Packed and dispatched by road freight directly to Coimbatore.'
-    ],
+    route: 'Packed and dispatched by road freight directly to Coimbatore.',
     faqs: [
       { q: 'Do you supply brass nipples in Coimbatore?', a: 'Yes. Brass is one of our core materials alongside stainless steel.' },
       { q: 'Can you make nipples for pump variants?', a: 'Yes, to drawing or sample with mixed threads and custom spanner flats.' },
@@ -229,6 +215,7 @@ export const tamilNaduData = {
   },
 
   hosur: {
+    bulk: bulk.hosur,
     slug: 'hosur',
     name: 'Hosur',
     title: 'SS Nipple Supplier in Hosur | Sunrise Industries',
@@ -254,7 +241,6 @@ export const tamilNaduData = {
       'Hosur sits roughly 40 km from Bengaluru, and its industry reflects that. SIPCOT’s industrial areas house two-wheeler, commercial-vehicle and consumer-products plants, with names such as TVS Motor, Ashok Leyland and Titan long associated with the town. Around them runs a wide tier-2 and tier-3 supplier base, including machine shops, die-casting and foundry units, electronics assemblers and tool rooms.',
       'Hosur’s cooler, less humid climate is a plus for metal. It’s inland, away from the coastal salt that makes Chennai hard on stainless. For most Hosur duty, the question isn’t "will it corrode?" but "will it be the same as last time?"'
     ],
-    snapshotTitle: 'What We Typically Recommend for Hosur Uses',
     snapshotTable: [
       { app: 'Compressed-air headers and drops', grade: 'SS 304 or MS', type: 'Barrel, hex', thread: 'BSPT', note: 'Stainless resists condensate corrosion over years' },
       { app: 'Coolant circuits', grade: 'SS 304', type: 'Hex', thread: 'BSPT', note: 'Clean, scale-free passages prevent machine clogging' },
@@ -288,20 +274,16 @@ export const tamilNaduData = {
     ],
     fittingTips: [
       'Fit a drain point at low spots in compressed-air lines where condensate collects.',
-      'Use sealant suited to the fluid: PTFE tape for air and water; verify compatibility for coolants and oils.',
       'Avoid over-tightening into cast or die-cast aluminum or iron pneumatic housings.',
       'Keep stainless threads lubricated with anti-seize compound to prevent galling on repeat assembly.',
-      'Label thread types on mixed BSPT and NPT lines to save maintenance confusion.',
       'Support long drops subject to machine and stamping press vibration.'
     ],
     customDetails: [
-      'Extra-short close nipples for compact automation cells.',
       'Mixed-thread nipples for connecting imported machinery to local lines.',
       'Specific across-flats hex dimensions for fixed assembly spanners.',
       'Prototype batches for a new vehicle or product programme.',
       'Repeat OEM parts to a revision-controlled drawing.'
     ],
-    completeLineText: 'We also supply CNC brass parts, aluminium machined parts, laser-cut brackets, sheet-metal fabrication, powder coating, SS couplings and flanges, and Kovar and Invar sheets for electronics. One supplier for the nipple and the parts around it.',
     industries: [
       { name: 'Two-Wheeler & CV Makers', desc: 'Plant utilities, assembly line air drops, coolant circuits and test rigs.' },
       { name: 'Auto-Component Suppliers', desc: 'Machine coolant lines, wash systems, and pneumatic test fixtures.' },
@@ -318,18 +300,11 @@ export const tamilNaduData = {
       'Combined Hosur and Bengaluru dispatch: Regular freight consolidation down the national highway.',
       'Repeat scheduling for steady demand: Buffer stocking prevents plant line stoppages.'
     ],
-    deliverySteps: [
-      'Send drawing or size list with revision index and quantity.',
-      'Get a quote with pricing, availability, and transit schedule.',
-      'We supply or machine: Nipples are CNC machined, threaded, deburred, and inspected.',
-      'Packed and dispatched: Shipped via established road freight via Bengaluru right into SIPCOT Hosur.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru right into SIPCOT Hosur.',
     faqs: [
-      { q: 'Do you supply the same nipple every month?', a: 'Yes. Send your annual quantity and call-off rhythm for scheduled monthly dispatches.' },
       { q: 'Can you combine Hosur and Bengaluru deliveries?', a: 'Often. Tell us both delivery addresses and we coordinate consolidated shipments.' },
       { q: 'SS or MS for compressed-air lines?', a: 'MS works well for dry lines. Stainless or brass lasts longer wherever moisture and condensate accumulate.' },
-      { q: 'Do you need 316 in Hosur?', a: 'Usually not. SS 304 handles most inland duty comfortably. We will advise you if 316 is genuinely needed.' },
-      { q: 'Do you machine to revision-controlled drawings?', a: 'Yes. Send the drawing revision number with your RFQ.' }
+      { q: 'Do you need 316 in Hosur?', a: 'Usually not. SS 304 handles most inland duty comfortably. We will advise you if 316 is genuinely needed.' }
     ],
     ctaHeadline: 'Hosur, SIPCOT, Zuzuwadi, Shoolagiri: What Size Do You Need?',
     ctaSub: "Send the drawing and we'll tell you how we'd make it.",
@@ -341,6 +316,7 @@ export const tamilNaduData = {
   },
 
   tiruppur: {
+    bulk: bulk.tiruppur,
     slug: 'tiruppur',
     name: 'Tiruppur',
     title: 'SS Nipple Supplier in Tiruppur | Sunrise Industries',
@@ -367,7 +343,6 @@ export const tamilNaduData = {
       'That makes Tiruppur an unusual market for a nipple supplier. Most cities buy nipples for water, air and general utilities. Tiruppur’s dye houses buy them for liquor that is hot, salty and alkaline, and for steam lines that cycle between hot and cold every shift. Effluent treatment adds acids, alkalis and oxidising chemicals.',
       'When the metal is chosen well, the nipple lasts for years. When it isn’t, you’re back in the shed every few months.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Tiruppur Uses',
     snapshotTable: [
       { app: 'Dye-liquor lines (salt, alkali)', grade: 'SS 316 / 316L', type: 'Hex, barrel', thread: 'BSPT', note: 'Molybdenum offers essential chloride pitting resistance' },
       { app: 'Steam headers', grade: 'SS 316 or 304, Sch 80', type: 'Barrel, hex', thread: 'BSPT / NPT', note: 'High-temperature sealant; confirm operating pressure' },
@@ -403,7 +378,6 @@ export const tamilNaduData = {
       { title: 'Effluent plant chemicals', text: 'ZLD dosing lines carry acids, alkalis and oxidising chemicals. Confirm grade compatibility for every line before installation.' }
     ],
     fittingTips: [
-      'Use the right sealant: PTFE tape suits cold water/air; steam lines need a high-temperature compatible compound.',
       'Don’t over-tighten stainless: Excess force galls threads and cracks cast fittings. Tapered threads seal by geometry.',
       'Use anti-seize on reusable joints: Essential on filter and strainer connections opened during cleaning.',
       'Re-check after the first heat cycles on new steam joints.',
@@ -413,11 +387,8 @@ export const tamilNaduData = {
     customDetails: [
       'Mixed-thread nipples (BSPT one end, NPT on the other).',
       'Replacement nipples for imported machines, replicated from a worn sample.',
-      'Extra-long barrel nipples for deep connections on heat exchangers.',
-      'Spares-kit assortments of the sizes that fail most frequently.',
       'Prototype batches before a complete dyehouse upgrade.'
     ],
-    completeLineText: 'Tiruppur lines need more than nipples. We also supply SS couplings, SS flanges, seamless and welded pipes and tubes for liquor and steam lines, perforated sheets for filters and screens, sheets and plates for tanks and covers, and laser cutting and fabrication.',
     industries: [
       { name: 'Dyeing & Bleaching Units', desc: 'Hot liquor lines, soda ash and brine feed pipes, wash-down points, and steam connections.' },
       { name: 'Knitting & Garments', desc: 'Boiler manifolds, steam irons and presses, and compressed air distribution drops.' },
@@ -434,12 +405,7 @@ export const tamilNaduData = {
       'ISO 9001:2015 certified: Traceable quality and material test certificates on request.',
       'Straight answers on duty limits: Including when a job needs your process engineer’s review.'
     ],
-    deliverySteps: [
-      'Send requirement: Line fluid, temperature, size, thread standard, and quantity, or drawing/sample.',
-      'Get quote: Confirmed price, stock status, and transit schedule.',
-      'We supply or machine: Parts are picked from stock or CNC machined and inspected.',
-      'Packed and dispatched: Sent by road freight via Bengaluru, Salem, and Erode into Tiruppur.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru, Salem, and Erode into Tiruppur.',
     faqs: [
       { q: 'Which SS nipple is best for dyeing units?', a: 'SS 316 or 316L where salt, alkali or chemicals are present, because molybdenum provides required resistance to chloride pitting.' },
       { q: 'Will 304 work in a dye house?', a: 'In clean-service lines such as soft water and air, yes. In salt-bearing dye liquor it pits rapidly, so use 316.' },
@@ -457,6 +423,7 @@ export const tamilNaduData = {
   },
 
   salem: {
+    bulk: bulk.salem,
     slug: 'salem',
     name: 'Salem',
     title: 'SS Nipple Supplier in Salem | Sunrise Industries',
@@ -483,7 +450,6 @@ export const tamilNaduData = {
       'That creates three kinds of nipple buyer. Dealers and traders stock nipples to resell to contractors and plumbers, and care about assortments, packing and reorder speed. Fabricators and kitchen-equipment makers build nipples into their products, and care about consistency and finish. Processing plants buy replacements for water, steam and wash-down lines, and care about grade and delivery.',
       'In a city this familiar with steel, a supplier can’t win on slogans. We win on fit, finish and a straight answer when a spec needs changing.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Salem Buyers',
     snapshotTable: [
       { app: 'Dealers and traders', grade: 'SS 304', type: 'Hex, barrel, reducing assortments', thread: 'BSPT / BSP', note: 'Popular sizes packed in volume cartons' },
       { app: 'Kitchen-equipment makers', grade: 'SS 304', type: 'Close, hex, barrel', thread: 'BSPT', note: 'Clean, deburred threads for food and potable water' },
@@ -525,13 +491,10 @@ export const tamilNaduData = {
       'Support heavy cantilevered pipe runs: A long barrel nipple holding a heavy gate valve acts as a lever and should be braced.'
     ],
     customDetails: [
-      'Extra-long barrel nipples for deep tank and commercial water-heater ports.',
-      'Mixed-thread nipples, with BSPT on one end and NPT on the other.',
       'Specific hex sizes for fixed assembly tooling and spanner clearance.',
       'Short, close-coupled nipples for compact commercial kitchen layouts.',
       'Prototype and pilot batches before a new appliance goes into production.'
     ],
-    completeLineText: 'Salem buyers often need more than nipples. We also supply SS couplings, SS flanges, SS circles and sheets, perforated sheets and expanded mesh, decorative stainless sheets and profiles, pipes and tubes, billets and special alloys, plus laser cutting, fabrication and PVD coating.',
     industries: [
       { name: 'Dealers & Hardware Traders', desc: 'High-volume resale assortments for plumbing, industrial hardware, and sanitaryware shops.' },
       { name: 'Commercial Kitchen Makers', desc: 'Deburred water, steam, and gas-side nipples for catering counters and steam kettles.' },
@@ -545,15 +508,9 @@ export const tamilNaduData = {
       'Stock plus custom machining: Fast shipping on standard items and precision turning for non-catalog parts.',
       'Clean threads, consistent batches: Gauged threads that fit smooth without stripping.',
       'ISO 9001:2015 certified: Documented quality system for full peace of mind.',
-      'One order for nipples, couplings, flanges and sheets: Simplify logistics and dispatch.',
       'Straight talk on grade and cost: No false claims or downgrading of metal chemistries.'
     ],
-    deliverySteps: [
-      'Send your size list or drawing: State required sizes, quantities, and preferred packaging.',
-      'Get a comprehensive quote: Confirmation of pricing, assortment discounts, and transit timeline.',
-      'We supply or machine: Parts are drawn from inventory or machined, inspected, and packed.',
-      'Dispatched by road freight: Prompt transit via the Bengaluru–Hosur–Salem route directly to your address.'
-    ],
+    route: 'Dispatched by road freight via the Bengaluru–Hosur–Salem route directly to your address.',
     faqs: [
       { q: 'Do you supply SS nipples in bulk to dealers in Salem?', a: 'Yes. Send your top fast-moving sizes and monthly volume expectations for distributor tier pricing.' },
       { q: 'Can you supply mixed-size assortments?', a: 'Yes, we package popular sizes as pre-balanced assortments for convenient dealer restocking.' },
@@ -570,6 +527,7 @@ export const tamilNaduData = {
   },
 
   madurai: {
+    bulk: bulk.madurai,
     slug: 'madurai',
     name: 'Madurai',
     title: 'SS Nipple Supplier in Madurai | Sunrise Industries',
@@ -596,7 +554,6 @@ export const tamilNaduData = {
       'Such buildings have long hot-water and chilled-water runs, steam for laundries and sterilisation, RO and softening plants, and kitchen lines that never fully shut down. Maintenance teams here don’t want to wait weeks for a fitting, and contractors fitting out a new hotel buy dozens of sizes at once.',
       'Madurai is also the trade hub for Dindigul, Theni, Virudhunagar, Sivaganga and Ramanathapuram. A plumbing and hardware dealer in Madurai often supplies contractors across half of southern Tamil Nadu, so the quantity you buy here can travel a long way.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Madurai Uses',
     snapshotTable: [
       { app: 'Hotel & kitchen water lines', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Hygienic, scale-free, prevents rust staining' },
       { app: 'Hot-water & solar heater lines', grade: 'SS 304', type: 'Barrel, hex', thread: 'BSPT', note: 'Withstands daily thermal cycling without loosening' },
@@ -640,11 +597,9 @@ export const tamilNaduData = {
     customDetails: [
       'Mixed-thread nipples for connecting imported combi-ovens and commercial washers to local piping.',
       'Extra-long barrel nipples for deep water-heater manifolds and storage tanks.',
-      'Replacement nipples for older plant equipment, machined from a worn physical sample.',
       'Short close nipples for compact stainless kitchen counter layouts.',
       'Pilot batches before a major multi-floor hotel fit-out.'
     ],
-    completeLineText: 'Building-services jobs need more than nipples. We also supply SS couplings, SS flanges, pipes and tubes for railings and service lines, sheets and coils for kitchen equipment, decorative sheets and profiles, perforated sheets, and laser cutting, fabrication and PVD coating.',
     industries: [
       { name: 'Hotels, Lodges & Resorts', desc: 'Kitchen piping, solar hot water circuits, boiler feeds, and institutional laundries.' },
       { name: 'Hospitals & Medical Centers', desc: 'Autoclave steam sterilizers, hot water loops, and clean RO treatment rooms.' },
@@ -658,15 +613,9 @@ export const tamilNaduData = {
       'Clean, consistent threads: Eliminates galling and leaks on critical installations.',
       'Custom machining for imported equipment: Seamlessly adapt overseas appliances.',
       'One quote for a full size list: Consolidated packing saves logistics handling.',
-      'ISO 9001:2015 certified: Traceable quality and documented inspections.',
       'Honest engineering advice: We guide on suitability without inflated claims.'
     ],
-    deliverySteps: [
-      'Send your size list or drawing: Provide itemized sizes, schedules, and quantities.',
-      'Get a comprehensive quote: Price, stock status, and road freight schedule.',
-      'We supply or machine: Parts are picked, inspected, and packed for long-distance transit.',
-      'Dispatched by road freight: Shipped via Bengaluru, Salem, and Dindigul straight to Madurai.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru, Salem, and Dindigul straight to Madurai.',
     faqs: [
       { q: 'Which SS nipple is best for hotel kitchens?', a: 'SS 304 for general kitchen water, hot water and steam. It keeps water scale-free and will never discolour or flake.' },
       { q: 'Can I use SS nipples for gas lines?', a: 'Follow your gas installer’s specification and local regulations. We can supply exactly to that approved spec.' },
@@ -683,6 +632,7 @@ export const tamilNaduData = {
   },
 
   tiruchirappalli: {
+    bulk: bulk.tiruchirappalli,
     slug: 'tiruchirappalli',
     name: 'Tiruchirappalli',
     title: 'SS Nipple Supplier in Tiruchirappalli | Sunrise Industries',
@@ -709,7 +659,6 @@ export const tamilNaduData = {
       'That network works to specifications, drawings and inspection regimes. A supplier’s job is to match the requirement exactly, document it and deliver on time. The work is also repeat-oriented: the same fittings, in the same sizes, order after order for a customer who audits.',
       'That suits how we work. We treat the nipple as a controlled part, not a commodity.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Trichy Applications',
     snapshotTable: [
       { app: 'Boiler accessory & instrument tappings', grade: 'SS 304 / 316', type: 'Hex, close', thread: 'BSPT / NPT', note: 'Sch 80; confirm duty with your design code requirements' },
       { app: 'Steam and condensate small-bore', grade: 'SS 316', type: 'Barrel, hex', thread: 'BSPT / NPT', note: 'Sch 80; high-temperature sealant; withstands pressure pulses' },
@@ -745,19 +694,16 @@ export const tamilNaduData = {
     fittingTips: [
       'Use the specified sealant: Note the approved chemical compound on the job inspection report.',
       'Clean threads before assembly: Completely clear cutting oil, dirt, and swarf from threads and bores.',
-      'Don’t over-tighten: Tapered threads seal by wedging, and stainless can gall. Use a measured torque wrench where procedures give one.',
       'Use anti-seize compound: Essential on stainless threads that will be opened during routine inspection cycles.',
       'Support instrument lines: Secure impulse piping so equipment vibration doesn’t loosen threaded joints.',
       'Gauge check prior to installation: Verify thread pitch and crest engagement with calibrated plug/ring gauges.'
     ],
     customDetails: [
       'Nipples with specific length and tight tolerance for repeat supply to an ancillary customer.',
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported instruments.',
       'Heavy-wall nipples machined from solid round bar or heavy pipe stock.',
       'Marked or documented lots as your end customer audit requires.',
       'Prototype and pilot test batches before long-term supply agreements.'
     ],
-    completeLineText: 'Trichy jobs usually involve more than nipples. We also supply SS couplings, SS flanges, IC investment-cast pipe fittings, seamless, welded and EFW pipes and tubes, plates and special alloy sheets such as Haynes 25, Waspaloy, Rene 41 and N-155 for demanding heat conditions, billets, and CNC machining, laser cutting and fabrication.',
     industries: [
       { name: 'Boiler & Pressure Ancillaries', desc: 'High-pressure Schedule 80 instrument connections, sampling points, and boiler accessory fittings.' },
       { name: 'Heavy Fabricators', desc: 'Utility lines, hydro-test rig connections, and skid piping for EPC projects.' },
@@ -774,12 +720,7 @@ export const tamilNaduData = {
       'ISO 9001:2015 certified: Traceable quality systems back every manufacturing run.',
       'Honest about limits: If a requirement is outside what we certify or stock, you hear it at quote stage.'
     ],
-    deliverySteps: [
-      'Send your specification: Grade, wall thickness, thread standard, tolerances, and inspection documents needed.',
-      'Get a detailed quote: Pricing, lead time, and confirmation of what documentation can be provided.',
-      'We supply or machine: Parts are machined and inspected strictly against your acceptance criteria.',
-      'Packed and dispatched: Shipped via established road freight via Bengaluru into central Tamil Nadu.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru into central Tamil Nadu.',
     faqs: [
       { q: 'Which standards do SS pipe nipples follow?', a: 'ASTM A733 is commonly referenced for stainless pipe nipples, and ASME B1.20.1 for NPT tapered pipe thread forms.' },
       { q: 'Can you supply material test certificates?', a: 'Tell us the certificate type your inspector needs, and we will confirm what documentation accompanies the batch.' },
@@ -796,6 +737,7 @@ export const tamilNaduData = {
   },
 
   erode: {
+    bulk: bulk.erode,
     slug: 'erode',
     name: 'Erode',
     title: 'SS Nipple Supplier in Erode | Sunrise Industries',
@@ -822,7 +764,6 @@ export const tamilNaduData = {
       'The city is also a textile hub: yarn mills, powerlooms, handloom and home-textile clusters at Chennimalai and Bhavani, and dyeing and processing units across the district. Industrial growth around Perundurai adds food, engineering and general manufacturing.',
       'So Erode needs two kinds of nipple. For food and spice lines, clean 304 stainless that won’t contaminate or stain. For dyeing and textile processing, grades that resist salt, alkali and hot water. We supply both.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Erode Uses',
     snapshotTable: [
       { app: 'Turmeric boiling & hot-water lines', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Food contact, frequent cleaning without oxidation' },
       { app: 'Wash-down and hose points', grade: 'SS 304', type: 'Hose, hex', thread: 'BSPT', note: 'Withstands daily floor and equipment washing' },
@@ -838,7 +779,7 @@ export const tamilNaduData = {
       { num: '01', title: 'Does the fluid touch food or spice?', text: 'For turmeric, spice, oil and other food-contact lines, choose stainless and avoid painted, galvanised or plated fittings that can flake. 304 is the standard choice for food-contact water and steam.' },
       { num: '02', title: 'Is there salt, dye or chemical?', text: 'Dyeing uses salt and alkali. For those lines choose 316 or 316L. If bleaching chemicals are involved, send chemical, strength and temperature so we can verify suitability.' },
       { num: '03', title: 'How hot is line, and how often opened?', text: 'Steam lines need a heavier wall and high-temperature sealant. Lines opened for cleaning each shift need clean, deburred threads and suitable anti-seize paste.' },
-      { num: '04', title: 'Which thread does machine use?', text: 'Imported mill, loom and processing equipment often has different threads from local pipework. BSPT and NPT are not interchangeable. Send a photo or part number.' }
+      { num: '04', title: 'Which thread does machine use?', text: "Looms, dye machines and oil expellers in Erode come from many makers. Unscrew one nipple, match it to a gauge and send us the reading or a photo." }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Food contact, hot water, steam, wash-down', bad: 'Salt-bearing liquor, strong chlorides' },
@@ -866,12 +807,9 @@ export const tamilNaduData = {
     ],
     customDetails: [
       'Replacement nipples for imported processing and finishing equipment, replicated from a worn sample.',
-      'Mixed-thread nipples, with BSPT on one end and NPT on the other.',
-      'Extra-long barrel nipples for deep boiling tank and boiler header connections.',
       'Loom and mill spares such as small-bore connections and centralized lubrication fittings.',
       'Pilot batches before a complete equipment refit.'
     ],
-    completeLineText: 'Processing and textile lines need more than nipples. We also supply SS couplings, SS flanges, pipes and tubes, perforated sheets for drying trays and screens, expanded metal mesh for machine guards, sheets and plates for tanks and covers, and laser cutting and fabrication.',
     industries: [
       { name: 'Turmeric & Spice Processors', desc: 'Boiling vessels, steam manifolds, and hot wash-down connections.' },
       { name: 'Agro & Edible Oil Mills', desc: 'Clean water lines, extraction headers, and hygienic process piping.' },
@@ -885,15 +823,9 @@ export const tamilNaduData = {
       'Honest grade advice: Including when 304 is completely sufficient for your budget.',
       'Custom machining for imported equipment: Reverse engineered from sample fittings.',
       'Clean, burr-free threads: Smooth surfaces for hygienic food lines.',
-      'ISO 9001:2015 certified: Traceable quality backed by material test reports.',
-      'One order for nipples, couplings, flanges and sheets: Consolidation saves time.'
+      'ISO 9001:2015 certified: Traceable quality backed by material test reports.'
     ],
-    deliverySteps: [
-      'Send size list, drawing or sample: Include line duty, temperature, and quantity.',
-      'Get a comprehensive quote: Confirmation of pricing, stock status, and freight timeline.',
-      'We supply or machine: Parts are picked from inventory or custom-machined and inspected.',
-      'Dispatched by road freight: Prompt transit via Bengaluru and Salem directly into Erode.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru and Salem directly into Erode.',
     faqs: [
       { q: 'Are your SS nipples suitable for food-contact lines?', a: 'We supply stainless steel suitable for food-processing applications. Tell us the product and operating temperature, and we confirm the ideal grade.' },
       { q: 'Which nipple for turmeric boiling units?', a: 'SS 304 for hot-water and steam distribution lines, with clean, smooth deburred threads.' },
@@ -911,6 +843,7 @@ export const tamilNaduData = {
   },
 
   thoothukudi: {
+    bulk: bulk.thoothukudi,
     slug: 'thoothukudi',
     name: 'Thoothukudi',
     title: 'SS Nipple Supplier in Thoothukudi | Sunrise Industries',
@@ -937,7 +870,6 @@ export const tamilNaduData = {
       'That adds up to a heavy load on metal. Chloride, in air, brine and cleaning water, is the main enemy of stainless steel. Standard 304 resists many environments but can pit in constant chloride exposure. 316 and 316L contain molybdenum, which improves resistance to pitting, and they are the usual choice near the sea.',
       'Nothing about this is exotic to people who work here. What buyers need from a supplier is straight advice on grades, parts that match the thread, and honest word on delivery to the far south.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Thoothukudi Uses',
     snapshotTable: [
       { app: 'Seawater and brine lines', grade: 'SS 316L', type: 'Hex, barrel', thread: 'BSPT / NPT', note: 'Chloride resistance; confirm fluid concentration & temp' },
       { app: 'Desalination and RO plants', grade: 'SS 316 / 316L', type: 'Hex, reducing', thread: 'BSPT / NPT', note: 'Resists concentrated brine and chlorinated feedwater' },
@@ -981,13 +913,10 @@ export const tamilNaduData = {
       'Support outdoor spans: Wind buffeting and valve weight on coastal jetties loosen joints unless properly braced.'
     ],
     customDetails: [
-      'Mixed-thread nipples (NPT on one end, BSPT on the other) for imported desalination gear.',
       'Replacement nipples for older power plant or marine machinery, duplicated from a worn sample.',
-      'Extra-long barrel nipples for deep tank bulkheads and pump suction flanges.',
       'Small-bore instrument nipples for chemical dosing and water sampling points.',
       'Pilot batches before a comprehensive plant overhaul.'
     ],
-    completeLineText: 'Coastal jobs need more than nipples. We also supply SS couplings, SS flanges, pipes and tubes, sheets and plates, perforated sheets for drainage and screening, and powder coating and PVD coating for parts that can’t be stainless.',
     industries: [
       { name: 'Port & Marine Operations', desc: 'Bunkering lines, jetty utility connections, and shipboard piping systems.' },
       { name: 'Salt Pans & Chemicals', desc: 'Concentrated brine pumping lines, crystallizer manifolds, and chemical transfer pipes.' },
@@ -1004,12 +933,7 @@ export const tamilNaduData = {
       'ISO 9001:2015 certified: Traceable quality systems with material test reports.',
       'Honest limits: If a duty needs a specialized super-duplex alloy, we advise accordingly.'
     ],
-    deliverySteps: [
-      'Send size list, drawing or sample: Include details on environment, fluid salinity, and temperature.',
-      'Get a comprehensive quote: Confirmation of pricing, stock status, and road freight transit time.',
-      'We supply or machine: Parts are picked or CNC turned and packaged for coastal conditions.',
-      'Dispatched by road freight: Shipped via Bengaluru, Salem, and Madurai directly into Thoothukudi.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru, Salem, and Madurai directly into Thoothukudi.',
     faqs: [
       { q: 'Is 304 stainless good enough near the sea?', a: 'For constant salt-air or seawater exposure, 316 or 316L is the safer choice. Standard 304 can show tea-staining and pit in humid coastal environments.' },
       { q: 'Which nipple for seawater lines?', a: 'SS 316L as a reliable baseline. For permanently submerged or hot seawater service, consult with your engineer whether a higher alloy like duplex is specified.' },
@@ -1026,6 +950,7 @@ export const tamilNaduData = {
   },
 
   namakkal: {
+    bulk: bulk.namakkal,
     slug: 'namakkal',
     name: 'Namakkal',
     title: 'SS Nipple Supplier in Namakkal | Sunrise Industries',
@@ -1052,7 +977,6 @@ export const tamilNaduData = {
       'That makes Namakkal a buyer of nipples in volume. Fleet workshops replace fittings constantly. Rig and compressor builders use air, hydraulic and water connections on every machine. Tanker builders fit outlets, valves and wash-down points. And everything shakes: vibration from engines, compressors and rough roads loosens threaded joints.',
       'What these buyers want is parts that fit, hold their threads and arrive on time, from a supplier who understands that downtime on a truck or a rig costs money by the hour.'
     ],
-    snapshotTitle: 'What We Typically Recommend for Namakkal Uses',
     snapshotTable: [
       { app: 'Truck and trailer air lines', grade: 'Brass or MS', type: 'Barrel, close', thread: 'BSP', note: 'Dry air; secure against road chassis vibration' },
       { app: 'Borewell-rig air & hydraulics', grade: 'MS, heavy wall', type: 'Barrel, hex', thread: 'BSPT / NPT', note: 'Continuous vibration; use thread locking measures' },
@@ -1096,12 +1020,10 @@ export const tamilNaduData = {
     ],
     customDetails: [
       'Heavy-wall Schedule 80 and Schedule 160 nipples for high-pressure drilling hydraulics and air hammers.',
-      'Mixed-thread nipples, with BSPT on one end and NPT on the other, for imported air compressors.',
       'Extra-long barrel nipples for tanker bulkheads and water-bowser manifolds.',
       'Replacement nipples for older rigs, turned from a worn sample fitting.',
       'Production batch runs for truck-body and tanker fabrication shops.'
     ],
-    completeLineText: 'Namakkal builders need more than nipples. We also supply SS and MS couplings, flanges, MS and SS tubes and sections, sheets and plates, laser cutting, sheet-metal fabrication and powder coating for durable finishes on vehicle and tanker parts.',
     industries: [
       { name: 'Truck-Body & Trailers', desc: 'Chassis pneumatic drops, brake air manifolds, and structural utility lines.' },
       { name: 'Borewell Rigs (Tiruchengode)', desc: 'High-pressure air delivery lines, rotary hydraulic connections, and mud pump manifolds.' },
@@ -1111,19 +1033,12 @@ export const tamilNaduData = {
       { name: 'Agri-Equipment Fabricators', desc: 'Hydraulic tractor attachments, spray equipment, and water bowser fittings.' }
     ],
     whySunrise: [
-      'MS, stainless and brass nipples from one supplier: Complete bill consolidation.',
       'Assortments of fast-moving sizes: Ready-to-use boxed assortments for fleet garages.',
       'Custom machining for rig and tanker designs: Heavy-wall turning and special threads.',
       'Consistent threads batch after batch: Accurate gauging prevents loose fittings under vibration.',
-      'ISO 9001:2015 certified: Documented quality and material assurance.',
       'One order for nipples, couplings, tubes and cut parts: Direct factory logistics.'
     ],
-    deliverySteps: [
-      'Send size list, drawing or sample: State materials, working pressures, and quantities.',
-      'Get a comprehensive quote: Confirmation of pricing, stock availability, and road freight schedule.',
-      'We supply or machine: Parts are picked from stock or CNC turned, inspected, and packed.',
-      'Dispatched by road freight: Prompt transit via Bengaluru and Salem straight into Namakkal.'
-    ],
+    route: 'Dispatched by road freight via Bengaluru and Salem straight into Namakkal.',
     faqs: [
       { q: 'Do you supply nipples for truck air-brake and pneumatic lines?', a: 'We supply threaded nipples to your engineering specification. Brake-system components must comply with your vehicle manufacturer’s requirements.' },
       { q: 'Do you supply poultry nipple drinkers?', a: 'No. Our nipples are threaded pipe nipples that connect industrial and utility pipe fittings. We do not manufacture poultry drinker nipples.' },

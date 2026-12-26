@@ -46,8 +46,8 @@
 .page-banner-sub { max-width: 760px; color: #cbd5e1; font-size: 1.15rem; }
 .breadcrumbs { flex-wrap: wrap; }
 .product-breadcrumb-nav .breadcrumbs { margin-bottom: 0; font-size: 0.85rem; color: #64748b; }
-.product-breadcrumb-nav .breadcrumbs a { color: #64748b; }
-.product-breadcrumb-nav .breadcrumbs span.current { color: #1e293b; font-weight: 600; }
+.product-breadcrumb-nav .breadcrumbs a, .market-header-section .breadcrumbs a { color: #64748b; }
+.product-breadcrumb-nav .breadcrumbs span.current, .market-header-section .breadcrumbs span.current { color: #1e293b; font-weight: 600; }
 
 .container.narrow { max-width: 900px; }
 .prose { max-width: 800px; }
@@ -135,3 +135,40 @@
 .section-dark .tagline-badge, .hero .tagline-badge { color: var(--primary); }
 .products-hero-banner .container { text-align: center; }
 .products-hero-banner .tagline-badge { color: var(--primary); }
+
+/* Bulk-buying blocks on city, product and bulk order pages */
+.bulk-split { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; align-items: start; margin-top: 2rem; }
+.bulk-split > * { min-width: 0; }
+.bulk-split h3 { font-size: 1.2rem; margin-bottom: 0.5rem; }
+.bulk-split p + h3, .bulk-split ul + h3 { margin-top: 1.5rem; }
+.bulk-split ul + p { margin-top: 1rem; }
+.po-card { background: #fff; border: 1px solid var(--light-border); border-left: 4px solid var(--primary); border-radius: var(--radius-lg); padding: 1.5rem; }
+p + .po-card { margin-top: 1.5rem; }
+.po-lines li { padding: 0.5rem 0; border-bottom: 1px dashed var(--light-border); color: var(--text-primary); }
+.po-lines li:last-child { border-bottom: 0; }
+.po-line { color: var(--text-primary); font-weight: 500; }
+.cross-list li { position: relative; padding: 0.35rem 0 0.35rem 1.75rem; }
+.cross-list li::before { content: '\2715'; position: absolute; left: 0; color: #b42318; font-weight: 700; }
+.step-list { list-style: decimal; padding-left: 1.25rem; }
+.step-list li { padding: 0.4rem 0; }
+.more-charts { margin-top: 1.5rem; max-width: 850px; }
+.nipple-types-more { margin-top: 1.5rem; }
+.local-tips { max-width: 850px; margin: 2.5rem auto 0; }
+.local-tips h3 { font-size: 1.2rem; }
+.local-tips p { margin-top: 1rem; }
+.custom-fab-content h3 { font-size: 1.2rem; margin: 1.5rem 0 0.5rem; }
+.custom-fab-content .tick-list + p { margin-top: 1.25rem; }
+#purchase-order-chart td { white-space: normal; min-width: 180px; }
+#certificate-chart td, #hsn-gst-chart td { white-space: normal; min-width: 160px; }
+
+/* Long words in the trust figures must not push the page wider than a phone */
+@media (max-width: 768px) {
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .stat-card { padding: 1rem 0.25rem; }
+  .stat-number { font-size: clamp(1.25rem, 6.4vw, 2.25rem); overflow-wrap: anywhere; }
+}
+
+@media (max-width: 900px) {
+  .bulk-split { grid-template-columns: 1fr; gap: 1.75rem; }
+  .po-card { padding: 1.25rem; }
+}

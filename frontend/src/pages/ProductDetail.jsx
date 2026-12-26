@@ -8,11 +8,11 @@ import QuoteForm from '../components/QuoteForm';
 import ReferenceTables from '../components/ReferenceTables';
 import Seo from '../components/Seo';
 import NotFound from './NotFound';
-import { applicationTips } from '../data/applicationTips';
-import { familyFor, isThreadedFamily } from '../data/categoryGuides';
+import { isThreadedFamily } from '../data/categoryGuides';
 import { imageAlt } from '../data/imageAlts';
 import { productsData } from '../data/productsData';
-import { tablesForProduct } from '../data/referenceTables';
+import { productBulk } from '../data/productBulk';
+import { chartsForProduct, hsnFor } from '../data/productCharts';
 import { faqSchema, serviceSchema } from '../seo/schema';
 import { PHONE, PHONE_HREF, whatsappLink } from '../site';
 import { findSpec } from '../utils/findSpec';
@@ -47,9 +47,9 @@ function ProductPage({ product }) {
     { name: product.categoryName, path: `/product-category/${product.categorySlug}` },
     { name: product.name, path }
   ];
-  const family = familyFor(product.categorySlug);
-  const tables = tablesForProduct(product);
-  const tips = applicationTips(product);
+  const bulk = productBulk[product.slug];
+  const hsn = hsnFor(product);
+  const { charts, links } = chartsForProduct(product);
   const isService = SERVICE_CATEGORIES.includes(product.categorySlug);
   const gallery = [...new Set([product.mainImage, ...(product.galleryImages || [])])];
 
@@ -62,9 +62,7 @@ function ProductPage({ product }) {
 
   const tabs = [
     ['description', 'Description'],
-    ['features', 'Features'],
     ['technical', 'Technical Data'],
-    ...(tips.length > 2 ? [['applications', 'Applications']] : []),
     ['faqs', 'FAQs'],
     ['quote', 'Get a Quote']
   ];
@@ -267,19 +265,6 @@ function ProductPage({ product }) {
               </div>
             </div>
 
-            <div {...pane('features')}>
-              <h2 className="tab-section-title">Why Buy From Sunrise Industries</h2>
-              <div className="features-cards-grid">
-                {family.cards.map((card) => (
-                  <div className="feature-highlight-card" key={card.title}>
-                    <div className="card-icon-circle" aria-hidden="true">&#10003;</div>
-                    <h3>{card.title}</h3>
-                    <p>{card.text}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
             <div {...pane('technical')}>
               <div className="tech-header-wrap">
                 <h2 className="tab-section-title">{product.name} Specifications</h2>
@@ -306,8 +291,8 @@ function ProductPage({ product }) {
 
               <div className="custom-specs-callout">
                 <div className="callout-content">
-                  <h3>Need a size or material that is not listed?</h3>
-                  <p>Send a drawing, a sample or the exact dimensions, and we will tell you if we can make or source it.</p>
+                  <h3>Need something that is not listed?</h3>
+                  <p>Send a drawing, a sample or the dimensions.</p>
                 </div>
                 <button
                   type="button"
@@ -318,30 +303,6 @@ function ProductPage({ product }) {
                 </button>
               </div>
             </div>
-
-            {tips.length > 2 && (
-              <div {...pane('applications')}>
-                <h2 className="tab-section-title">What to Check for Each Use</h2>
-                <div className="technical-table-responsive">
-                  <table className="tech-spec-table">
-                    <thead>
-                      <tr>
-                        <th scope="col" style={{ width: '35%' }}>Use</th>
-                        <th scope="col" style={{ width: '65%' }}>What to check</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {tips.map((item) => (
-                        <tr key={item.name}>
-                          <th scope="row" className="spec-param-name">{item.name}</th>
-                          <td className="spec-param-val">{item.tip}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
-              </div>
-            )}
 
             <div {...pane('faqs')}>
               <h2 className="tab-section-title">{product.name} FAQs</h2>
@@ -358,35 +319,61 @@ function ProductPage({ product }) {
         </div>
       </section>
 
-      {/* Charts */}
-      {tables.length > 0 && (
-        <section className="section">
-          <div className="container">
-            <h2 className="charts-title">{product.name} Charts and Dimensions</h2>
-            <ReferenceTables tables={tables} />
-          </div>
-        </section>
-      )}
-
-      {/* What to send */}
-      <section className="section section-light">
-        <div className="container checklist-layout">
-          <div>
-            <h2>How to Order {product.name}</h2>
-            <p>Send these details and we can quote without a second round of questions.</p>
-            <ul className="tick-list">
-              {family.checklist.map((item) => <li key={item}>{item}</li>)}
-            </ul>
-          </div>
-          <div className="checklist-actions">
-            <button type="button" className="btn btn-primary btn-lg" onClick={() => setIsEnquiryModalOpen(true)}>
-              Request a Quote &rarr;
-            </button>
-            <a href={PHONE_HREF} className="btn btn-outline btn-lg">Call {PHONE}</a>
-            <p>Not sure about the grade, thread or size? Read the <Link to={`/product-category/${product.categorySlug}#how-to-choose`}>{product.categoryName} buying guide</Link>.</p>
+      {/* Bulk order guide */}
+      <section className="section section-light" id="bulk-order">
+        <div className="container">
+          <h2>{isService ? `${product.name}: Planning a Large Order` : `Buying ${product.name} in Bulk`}</h2>
+          <div className="bulk-split">
+            <div>
+              <p>{bulk.plan}</p>
+              <div className="po-card">
+                <h3>Sample order line</h3>
+                <p className="po-line">{bulk.po}</p>
+                {hsn && <p className="ref-table-note">Usual HSN heading: {hsn}, usually at 18% GST. The exact code is on your tax invoice.</p>}
+              </div>
+              <div className="quote-section-btns">
+                <button type="button" className="btn btn-primary btn-lg" onClick={() => setIsEnquiryModalOpen(true)}>
+                  Get a Bulk Quote &rarr;
+                </button>
+                <a href={PHONE_HREF} className="btn btn-outline btn-lg">Call {PHONE}</a>
+              </div>
+            </div>
+            <div>
+              <h3>Order mistakes to avoid</h3>
+              <ul className="cross-list">
+                {bulk.avoid.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+              <h3>Check when it arrives</h3>
+              <ul className="tick-list">
+                {bulk.check.map((item) => <li key={item}>{item}</li>)}
+              </ul>
+              <p>
+                More help: <Link to={`/product-category/${product.categorySlug}#how-to-choose`}>{product.categoryName} buying guide</Link> and <Link to="/bulk-orders">bulk order guide</Link>.
+              </p>
+            </div>
           </div>
         </div>
       </section>
+
+      {/* Charts */}
+      {charts.length > 0 && (
+        <section className="section">
+          <div className="container">
+            <h2 className="charts-title">{product.name} Charts and Dimensions</h2>
+            <ReferenceTables tables={charts} />
+            {links.length > 0 && (
+              <p className="more-charts">
+                More charts: {links.map((table, index) => (
+                  <React.Fragment key={table.id}>
+                    {index > 0 && ', '}
+                    <Link to={`/product-category/${product.categorySlug}#${table.id}`}>{table.title}</Link>
+                  </React.Fragment>
+                ))}.
+              </p>
+            )}
+          </div>
+        </section>
+      )}
 
       {/* Related products */}
       <section className="product-related-section">

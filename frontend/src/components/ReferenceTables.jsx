@@ -11,8 +11,8 @@ export default function ReferenceTables({ tables }) {
             <tr>{table.columns.map((column) => <th key={column} scope="col">{column}</th>)}</tr>
           </thead>
           <tbody>
-            {table.rows.map((row) => (
-              <tr key={row[0]}>
+            {table.rows.map((row, rowIndex) => (
+              <tr key={rowIndex}>
                 <th scope="row">{row[0]}</th>
                 {row.slice(1).map((cell, index) => <td key={index}>{cell}</td>)}
               </tr>

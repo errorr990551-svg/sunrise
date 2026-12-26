@@ -1100,9 +1100,9 @@ export const productsData = {
       'BSP and NPT, SCH 40 and 80'
     ],
     descriptionParagraphs: [
-      'An MS close nipple is a mild steel pipe piece threaded along its entire length with no plain centre. It makes the shortest possible connection between two female-threaded fittings and is used where fittings must sit close together.',
-      'Sunrise Industries produces MS close nipples from carbon steel pipe in standard and heavy schedules. Each piece is threaded to BSP or NPT, deburred and checked for thread fit and length. Black and galvanised finishes are available.',
-      'Close nipples are common in manifolds, valve banks and compact assemblies. Custom lengths are made on request.'
+      'An MS close nipple is a short piece of carbon steel pipe with thread along its whole length. It closes the gap between two female fittings in valve banks, air headers and hydraulic return lines.',
+      'We cut them from standard and heavy-class pipe, thread them to BSP or NPT and remove the burrs. All of the wall has been cut by thread, so the heavy class is the safer choice where a line shakes or carries steam.',
+      'Dealers and machine builders order them by the thousand because they are cheap to hold and awkward to run short of. Black parts need oil and a closed bag. Galvanised parts last longer on an open shelf.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel, carbon steel' },
@@ -1123,24 +1123,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS close nipple?',
-        a: 'An MS close nipple is a mild steel nipple threaded along its full length with no plain centre. It gives the shortest joint between two female fittings.'
+        q: 'When should I not use an MS close nipple?',
+        a: 'Avoid it on lines that are opened often. There is nothing for a spanner to hold. A hex nipple costs more once and saves the port.'
       },
       {
-        q: 'What is the difference between a close nipple and a barrel nipple?',
-        a: 'A close nipple is fully threaded and very short. A barrel nipple has a plain centre section, giving a longer joint and room for a wrench.'
+        q: 'Which class should I order?',
+        a: 'Heavy class for steam, hydraulics and vibration. Medium class for ordinary air and water.'
       },
       {
-        q: 'How do I remove a close nipple?',
-        a: 'Close nipples are hard to grip because they are short. Use an internal nipple extractor or a tool that grips the bore. Using a hex nipple instead makes later removal easier.'
+        q: 'Why does a galvanised close nipple feel tight?',
+        a: 'Zinc builds up in the thread. Try one on your fitting first. If it binds, ask for the threads to be cleaned after coating.'
       },
       {
-        q: 'Is galvanised or black better?',
-        a: 'Galvanised resists rust in water and outdoor use. Black suits dry service such as oil, gas and air.'
+        q: 'How are bulk lots packed?',
+        a: 'Tell us the count you want in each bag or box. Equal counts make store checks quick.'
       },
       {
-        q: 'Do you supply in bulk?',
-        a: 'Yes. We supply stock sizes in small lots and take bulk and project orders. Send your size and quantity for a quote.'
+        q: 'Can I get BSP on one end and NPT on the other?',
+        a: 'Yes, to order. Ask for the NPT end to be marked, as the two ends look nearly the same.'
       }
     ],
     relatedSlugs: ['ms-barrel-nipple', 'ms-hex-nipple', 'ss-close-nipple', 'ms-reducing-nipple'],
@@ -1171,9 +1171,9 @@ export const productsData = {
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'An MS reducing nipple is a mild steel nipple with a larger thread on one end and a smaller thread on the other. It joins two female-threaded fittings of different sizes, so you can step a pipeline up or down without a separate reducer.',
-      'Sunrise Industries makes MS reducing nipples from carbon steel pipe at our Ahmedabad facility. Replacing a nipple and bushing with one reducing nipple cuts the number of joints and the number of possible leak points. Black and galvanised finishes are available.',
-      'Common size combinations ship from stock, and custom combinations, lengths and thread types are made to your drawing.'
+      'An MS reducing nipple is a carbon steel connector with a big male thread at one end and a small one at the other. Plant fitters use it where a 1" air header drops to a 1/2" tool line, or where a pump port is one size smaller than the pipe.',
+      'We make them at our Ahmedabad works, black or galvanised. One reducing nipple does the work of a nipple and a bush, so there is one thread less to seal and one part less to lose.',
+      'For a new plant, list all size steps on one sheet. Many jobs turn out to need only four or five combinations, and those can be made in useful quantities.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel, carbon steel' },
@@ -1194,24 +1194,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS reducing nipple?',
-        a: 'An MS reducing nipple is a mild steel nipple with different thread sizes on each end. It joins two female fittings of different sizes in one piece.'
+        q: 'Which size is written first?',
+        a: 'The larger one: 1" x 3/4". Then add length, class, thread and finish. Suppliers may read 3/4" x 1" the same way, but the box label may not match your store code.'
       },
       {
-        q: 'How do I specify the size?',
-        a: 'State the larger size first, then the smaller one, for example 1" x 1/2". Add the thread type, finish, schedule and length.'
+        q: 'How big a step can I make?',
+        a: 'One or two sizes is normal. A 2" to 1/2" step chokes the flow and puts a heavy load on a thin neck, so use a reducer and support it.'
       },
       {
-        q: 'Can a reducing nipple replace a reducer?',
-        a: 'In many layouts it replaces a nipple plus a bushing. For larger line size changes, a reducer fitting may suit better. Check your layout.'
+        q: 'Is MS good enough for compressed air?',
+        a: 'Yes for dry air. At drain points and wet ends, water collects and rusts the small thread first. Use SS or brass there.'
       },
       {
-        q: 'Should I choose MS or SS for reducing nipples?',
-        a: 'Choose MS for cost-sensitive, dry or protected lines. Choose SS where corrosion, hygiene or marine conditions apply.'
+        q: 'Can it be used on steam?',
+        a: 'Use heavy class and ask your engineer to approve the pressure. Do not use a galvanised part on hot steam lines.'
       },
       {
-        q: 'Do you make custom size combinations?',
-        a: 'Yes. Send a size list or drawing and we will make the combination, length and thread you need.'
+        q: 'Do you make uncommon steps?',
+        a: 'Yes, for example 1-1/4" x 3/8". Send the count, as an odd step needs its own set-up.'
       }
     ],
     relatedSlugs: ['ms-barrel-nipple', 'ms-hex-nipple', 'ss-reducing-nipple', 'ms-close-nipple'],
@@ -1384,9 +1384,9 @@ export const productsData = {
       'Natural, nickel or chrome finish'
     ],
     descriptionParagraphs: [
-      'A brass close nipple is a brass tube threaded along its entire length, with no plain centre section. It gives the shortest possible connection between two female-threaded fittings and is used where fittings must sit tightly together.',
-      'Sunrise Industries makes brass close nipples on CNC machines, giving clean full-length threads and accurate lengths. Brass is corrosion resistant in water and air and is easy to seal with PTFE tape or sealant. Close nipples are common in manifolds, meter assemblies, valve banks and compact plumbing.',
-      'Standard sizes are available, and custom lengths and thread types are made on request.'
+      'A brass close nipple is a short male connector with thread from end to end. It pulls two ports together until they almost touch, which keeps gauges, meters and valve banks compact.',
+      'We turn close nipples from brass bar on CNC lathes. Brass seats softly in brass and bronze ports, so the joint seals with little torque. That same softness means a careless spanner can strip it, so count spares into the order.',
+      'Panel builders and meter assemblers buy the same one or two sizes all year. Fix the length on a drawing, because "close" has no single length for BSP parts.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Brass (CW617N, IS 319 or equivalent)' },
@@ -1407,24 +1407,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is a brass close nipple?',
-        a: 'A brass close nipple is a brass fitting threaded along its full length with no plain centre. It makes the shortest joint between two female fittings.'
+        q: 'How long is a brass close nipple?',
+        a: 'Long enough for both threads and no more. There is no single BSP rule for it, so give the overall length, for example 1/2" BSPP x 28 mm.'
       },
       {
-        q: 'Where are brass close nipples used?',
-        a: 'They are used in manifolds, meter assemblies, valve banks and any layout where fittings must sit close together.'
+        q: 'Which seal should I use with BSPP ends?',
+        a: 'A bonded washer or O-ring against a flat face. Tape on a parallel thread does not make the seal. Taper threads (BSPT or NPT) use tape or paste.'
       },
       {
-        q: 'How do I seal a brass close nipple?',
-        a: 'For tapered threads (BSPT or NPT), use PTFE tape or sealant on the threads. For parallel threads (BSPP), use a washer or O-ring at the face.'
+        q: 'How do I remove one without damage?',
+        a: 'Use an internal nipple extractor. Pliers crush the thread. If the joint is opened often, a brass hex nipple is the better part.'
       },
       {
-        q: 'What is the difference between a brass close nipple and a barrel nipple?',
-        a: 'A close nipple is fully threaded and very short. A barrel nipple has a plain centre section and a longer body.'
+        q: 'Can brass close nipples be nickel plated?',
+        a: 'Yes. Ask for the plating at the enquiry stage, as it adds a little to the thread size.'
       },
       {
-        q: 'Can I order small quantities?',
-        a: 'Yes. We supply small lots from stock and also take bulk and OEM orders. Send your size and quantity for a quote.'
+        q: 'Is a small lot possible?',
+        a: 'Yes, small lots and bulk orders are both quoted. The price per piece falls as the lot gets longer.'
       }
     ],
     relatedSlugs: ['brass-barrel-nipple', 'brass-hex-nipple', 'ms-close-nipple', 'ss-close-nipple'],
@@ -1454,9 +1454,9 @@ export const productsData = {
       'BSP and NPT, 1/8" to 2"'
     ],
     descriptionParagraphs: [
-      'A brass reducing nipple is a brass fitting featuring a hexagonal center and two different male thread sizes on opposite ends. It enables direct reduction or expansion between two female-threaded ports without requiring a separate bushing or reducer.',
-      'Sunrise Industries precision-machines brass reducing nipples from high-quality CW617N and IS 319 extruded brass hex bar on CNC turning centers. This produces sharp, clean threads and ensures zero-leak joints in plumbing, pneumatic control panels, water filtration, and gas meter assemblies.',
-      'Standard reducing combinations ship from stock, while customized thread combinations (such as BSP to NPT conversions) are manufactured to order.'
+      'A brass reducing nipple has a hexagon in the middle and a different male thread at each end. A spanner fits the hex, so it is easy to fit and remove in panels, purifiers and gas trains.',
+      'We machine it from CW617N or IS 319 hex bar. The hex is chosen to suit the larger thread, which means a 3/4" x 1/4" part starts as heavy bar and leaves a lot of swarf. Close steps are cheaper per piece than wide ones.',
+      'Standard steps can be bought in small lots. BSP to NPT versions are made to order and are worth marking, because a mixed box is hard to sort by eye.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Brass (CW617N, IS 319 or equivalent)' },
@@ -1477,16 +1477,20 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is a brass reducing nipple?',
-        a: 'A brass reducing nipple is a threaded fitting with different thread sizes on each end and a hexagonal center for spanner tightening.'
+        q: 'Can one end be BSP and the other NPT?',
+        a: 'Yes. State which size carries which thread, for example 1/2" BSPT x 1/4" NPT, and ask for a groove or stamp on the NPT end.'
       },
       {
-        q: 'Can a brass reducing nipple connect BSP to NPT?',
-        a: 'Yes. We manufacture hybrid thread nipples with BSP on one end and NPT on the other to customer drawing.'
+        q: 'Which finishes can I order?',
+        a: 'Natural brass, nickel plating or chrome plating. Plating suits visible parts and damp rooms.'
       },
       {
-        q: 'What finishes are available?',
-        a: 'We supply natural raw brass, electro-nickel plating, and decorative/protective chrome plating.'
+        q: 'Does the small end limit the flow?',
+        a: 'Yes. The smaller bore sets the flow for the whole joint. Check it against your pump or regulator before you step down.'
+      },
+      {
+        q: 'Is it safe on LPG or fuel gas?',
+        a: 'Brass is common on gas fittings, but the assembly must follow the gas rules and use an approved sealant. Your licensed gas installer should confirm the part.'
       }
     ],
     relatedSlugs: ['brass-hex-nipple', 'brass-barrel-nipple', 'ms-reducing-nipple', 'ss-reducing-nipple'],
@@ -2283,9 +2287,9 @@ export const productsData = {
       'Single piece, fewer joints'
     ],
     descriptionParagraphs: [
-      'An SS reducing coupling is a stainless steel sleeve with female threads of two different sizes, one on each end. It joins two male-threaded pipes or nipples of different sizes in a straight line, so you can step a pipeline up or down without extra fittings.',
-      'Sunrise Industries makes reducing couplings from stainless steel bar and forged blanks, with threads cut to BSP or NPT. Using one reducing coupling in place of a coupling plus a bushing removes a joint and a possible leak point. They are common at pump connections, instrument lines and anywhere the pipe size changes.',
-      'Common size combinations ship from stock, and custom combinations are made to your drawing.'
+      'An SS reducing coupling is a stainless sleeve with a large female thread at one end and a small one at the other. It fits over two pipes or nipples of different size and keeps them on one centre line.',
+      'We machine them from bar or forged blanks in SS 304 and 316, with BSP or NPT threads. Compared with a full coupling and a bush, one body means fewer threads that can leak or seize.',
+      'Pump-skid builders and instrument contractors are regular buyers. They should state the class as well as the size, since a light coupling and a Class 3000 coupling can carry the same thread.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2306,24 +2310,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS reducing coupling?',
-        a: 'It is a stainless steel sleeve with female threads of two different sizes. It joins two male-threaded pipes of different sizes in a straight line.'
+        q: 'Is a reducing coupling the same as a reducing nipple?',
+        a: 'No. The coupling is female at both ends and goes over the pipe. The nipple is male at both ends and goes into a fitting.'
       },
       {
-        q: 'How is a reducing coupling different from a reducing nipple?',
-        a: 'A reducing coupling has female threads on both ends and joins two male-threaded parts. A reducing nipple has male threads on both ends and joins two female-threaded parts.'
+        q: 'Should the reducer point up or down the flow?',
+        a: 'Either way works for the thread. On a pump suction, a step can trap air at the top of the pipe, so ask your engineer whether an eccentric reducer is needed.'
       },
       {
-        q: 'How do I specify the size?',
-        a: 'State the larger size first, then the smaller one, for example 1" x 1/2". Add the thread type, grade and class.'
+        q: 'Which details fix the price?',
+        a: 'The larger thread, the class and the grade. The larger end sets the bar or forging size, so 2" x 1/2" costs nearly as much as 2" x 1-1/2".'
       },
       {
-        q: 'Can it replace a coupling plus a bushing?',
-        a: 'In many layouts, yes. One reducing coupling does the work of both and gives fewer joints and fewer leak points.'
+        q: 'Can I order it with one weld end?',
+        a: 'Send a sketch. A part with a thread at one end and a socket at the other is a special, so we quote it to drawing.'
       },
       {
-        q: 'Do you make custom size combinations?',
-        a: 'Yes. Send a size list or drawing and we will make the combination you need in your grade and thread.'
+        q: 'How do I check a delivery?',
+        a: 'Try a known good nipple in both ends, confirm that the two threads run on one centre and read the class mark on the body.'
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-reducing-nipple', 'ss-hex-reducing-nipple', 'ss-threaded-coupling'],
@@ -2836,9 +2840,9 @@ export const productsData = {
       'Cut to length on request'
     ],
     descriptionParagraphs: [
-      'An SS square tube is a hollow stainless steel section with a square cross section. The flat faces make it easy to cut, weld, bolt and clad, and it resists bending well for its weight, so it is a favourite for frames and structures.',
-      'Sunrise Industries stocks SS square tubes in 304 and 316, in welded construction, in satin and mirror finishes. Standard length is 6 metres, and we cut to size. Square tube is sized by its outside width and wall thickness, for example 25 x 25 x 1.5 mm.',
-      'Typical uses include gates, railings, furniture frames, machine frames, display stands and food equipment.'
+      'An SS square tube is a stainless box section with four equal faces. Corners meet at right angles without packing pieces, which is why gate, trolley and display-frame makers choose it over round tube.',
+      'Our square tube is welded SS 304 or 316, in satin, mirror or 2B finish, in 6 metre lengths or cut pieces. Satin sections hide site handling. Mirror sections need film and careful packing from the first day.',
+      'Most bulk orders come from railing contractors and food-equipment makers. Both need the same shade across the job, so order the full quantity in one finish batch.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2860,24 +2864,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS square tube?',
-        a: 'It is a hollow stainless steel section with a square cross section, used mainly for frames and structures.'
+        q: 'What are the common SS square tube sizes?',
+        a: '25 x 25 and 40 x 40 mm are popular for frames, and 50 x 50 mm for posts. We supply from the range in the specification table on this page.'
       },
       {
-        q: 'How do I specify a square tube size?',
-        a: 'State the outside width, then the wall thickness, for example 25 x 25 x 1.5 mm. Add the grade, finish and length.'
+        q: 'Which wall should I use for a gate or railing?',
+        a: 'Many light frames use 1.5 mm. Posts and hinges carry more load, so 2 mm or 3 mm is usual there. Follow your engineer or the building rules for railings.'
       },
       {
-        q: 'Is square tube stronger than round tube?',
-        a: 'It resists bending well along its flat sides and is easier to join at right angles. Round tube is usually better for torsion and for carrying fluids.'
+        q: 'Does the weld seam show?',
+        a: 'There is one seam inside the tube, and the outside is ground. Under mirror polish you may still see a faint line, so point that face away from view.'
       },
       {
-        q: 'Which finish is best for visible work?',
-        a: 'Satin (No. 4) hides scratches and fingerprints and is the most common. Mirror finish gives a bright, decorative look but shows marks more.'
+        q: 'Will the corners be sharp?',
+        a: 'No. Every formed tube has a small corner radius. Allow for it when two tubes butt together or when a cap is pressed in.'
       },
       {
-        q: 'Can you cut to size?',
-        a: 'Yes. We supply 6 m lengths and cut to your required sizes for fabrication jobs.'
+        q: 'Can satin and mirror tubes be mixed in one order?',
+        a: 'Yes, as separate lines. They are packed apart, because satin grit scratches a mirror face.'
       }
     ],
     relatedSlugs: ['ss-rectangular-tube', 'ss-round-tube', 'ss-welded-tube', 'ms-square-tube'],
@@ -2905,9 +2909,9 @@ export const productsData = {
       'Cut to length on request'
     ],
     descriptionParagraphs: [
-      'An SS rectangular tube is a hollow stainless steel section with a rectangular cross section. Its long side gives higher resistance to bending than a square tube of similar weight, so it is used for beams, supports and long-span frames.',
-      'Sunrise Industries stocks SS rectangular tubes in 304 and 316, in welded construction, in satin and mirror finishes. Standard length is 6 metres, and we cut to size. Rectangular tube is sized by its two outside dimensions and wall thickness, for example 50 x 25 x 1.5 mm.',
-      'Typical uses include structural frames, support rails, conveyors, equipment bases, shopfitting and architectural work.'
+      'An SS rectangular tube is a stainless box section with one side longer than the other. Fabricators pick it when a frame has to span a gap, because a 60 x 40 mm tube laid on edge sags less than a 50 x 50 mm tube of the same wall.',
+      'We supply welded rectangular tube in SS 304 and 316, in 2B, satin and mirror finish, as 6 metre lengths or cut pieces. On visible work, tell us which face will show, so that the weld seam can be turned away from it.',
+      'Conveyor builders, kitchen fabricators and shopfitters are the main buyers. They usually need several cut lengths from one size, so a cutting list saves more than a small discount on the bar rate.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2929,24 +2933,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS rectangular tube?',
-        a: 'It is a hollow stainless steel section with a rectangular cross section, used for frames, beams and supports.'
+        q: 'What is an SS rectangular tube used for?',
+        a: 'Conveyor side rails, machine bases, counters, door frames and glazing frames. It suits any stainless frame that has to carry load across a gap.'
       },
       {
-        q: 'Why choose rectangular over square tube?',
-        a: 'The longer side resists bending better in one direction, so a rectangular tube carries more load across a span for the same weight. Square tube suits equal loads in both directions.'
+        q: 'Is a rectangular tube stiffer than a square one?',
+        a: 'Only in one direction. On edge, 60 x 40 mm beats 50 x 50 mm at the same wall and weight. Laid flat, it is weaker. Use square tube if the load can come from any side.'
       },
       {
-        q: 'How do I order the correct size?',
-        a: 'State both outside dimensions, then the wall thickness, for example 50 x 25 x 1.5 mm. Add the grade, finish and length.'
+        q: 'How do I write the size?',
+        a: 'Longer side, shorter side, wall, then length: 60 x 40 x 2 mm x 6 m. Add grade and finish, such as SS 304, satin.'
       },
       {
-        q: 'Which way should I mount a rectangular tube?',
-        a: 'For beams, place the long side vertically, which gives the highest resistance to bending under load.'
+        q: 'Will a thin wall dent in use?',
+        a: 'On trolley and counter edges, yes. Walls of 1.2 mm are fine for panels, while 2 mm or more holds up better where people and machines knock against it.'
       },
       {
-        q: 'Do you supply custom lengths?',
-        a: 'Yes. We supply 6 m lengths and cut to size for your fabrication.'
+        q: 'Can the ends be mitred?',
+        a: 'Send the angle and the cut length, measured on the longer face. We will tell you if we can cut it for you or if square cuts are the better choice.'
       }
     ],
     relatedSlugs: ['ss-square-tube', 'ss-round-tube', 'ss-welded-tube', 'ms-rectangular-tube'],
@@ -3318,9 +3322,9 @@ export const productsData = {
       'Cut to length on request'
     ],
     descriptionParagraphs: [
-      'An MS square tube is a hollow mild steel section with a square cross section. The flat faces make it easy to cut, weld, bolt and mount, and it carries load well along both axes, so it is widely used for frames and structures.',
-      'Sunrise Industries supplies MS square tubes in black and galvanised finish, to IS 4923 hollow section specifications and ASTM A500. Standard length is 6 metres, and we cut to size. Sizes are specified by outside width and wall thickness, for example 40 x 40 x 2 mm.',
-      'MS square tube is the standard choice for gates, grills, shed frames, racks and machine frames, where it is usually painted or galvanised for protection.'
+      'An MS square tube is a mild steel box section with equal sides, formed from strip and closed with an ERW weld. It is the everyday material for gates, grills, racks and machine frames.',
+      'We supply black and galvanised square tube to IS 4923 and ASTM A500. A 40 x 40 x 2 mm tube is not the same product as 40 x 40 x 1.6 mm, though they look alike in a bundle. Check the wall at the tube end with a caliper before you cut.',
+      'Fabricators who weld frames every week do well with two or three standard sizes in stock and a monthly top-up, instead of a new size for each job.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel (IS 4923 YST 210/240, ASTM A500)' },
@@ -3341,24 +3345,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS square tube?',
-        a: 'It is a hollow mild steel section with a square cross section, made by ERW welding and used for frames and structures.'
+        q: 'What does ERW mean on a square tube?',
+        a: 'Electric resistance welded. Steel strip is rolled into a tube, welded along one seam and shaped into a square.'
       },
       {
-        q: 'How do I specify the size?',
-        a: 'State the outside width, then the wall thickness, for example 40 x 40 x 2 mm. Add the finish (black or GI) and the length.'
+        q: 'How do I stop square tube from rusting inside?',
+        a: 'Close the ends with caps or weld plates. For outdoor frames use galvanised tube, and leave drain holes at the lowest points so water cannot sit inside.'
       },
       {
-        q: 'Is MS square tube stronger than round tube?',
-        a: 'It resists bending well on its flat sides and is easier to join at right angles. Round tube is usually better for torsion. The right choice depends on your design.'
+        q: 'Can I weld GI square tube?',
+        a: 'Yes, with care. Grind the zinc off near the joint first, weld in moving air because zinc fumes are harmful, then paint the joint with zinc-rich primer.'
       },
       {
-        q: 'Should I paint or galvanise MS square tube?',
-        a: 'Yes, protect it against rust. Use GI tube for outdoor and humid use, or paint black tube after cleaning and priming.'
+        q: 'How many tubes are in a tonne?',
+        a: 'It depends on size and wall. The chart on this page gives the count of 6 metre lengths per tonne.'
       },
       {
-        q: 'Can you cut to length?',
-        a: 'Yes. We supply 6 m lengths and cut to your sizes.'
+        q: 'Do you supply primer-coated tube?',
+        a: 'Tell us with your enquiry. Standard supply is black or galvanised, so any coating is quoted as a separate line.'
       }
     ],
     relatedSlugs: ['ms-round-tube', 'ms-rectangular-tube', 'ss-square-tube', 'ss-welded-tube'],
@@ -3386,9 +3390,9 @@ export const productsData = {
       'Cut to length on request'
     ],
     descriptionParagraphs: [
-      'An MS rectangular tube is a hollow mild steel section with a rectangular cross section. The longer side gives much better resistance to bending than a square tube of similar weight, so it is used for beams, purlins, supports and long-span frames.',
-      'Sunrise Industries supplies MS rectangular tubes in black and galvanised finish, to IS 4923 hollow section specifications and ASTM A500. Standard length is 6 metres, and we cut to size. Sizes are specified by the two outside dimensions and wall thickness, for example 60 x 40 x 2.5 mm.',
-      'Typical uses include truss members, support beams, machine bases, vehicle frames and shop fixtures.'
+      'An MS rectangular tube is a mild steel box section made for beams, purlins and chassis members. Set on edge, it carries a roof or floor load with less steel than a square section of equal weight.',
+      'We supply it black or galvanised, to IS 4923 and ASTM A500, in 6 metre lengths or cut to size. IS 4923 names the grade by yield strength, for example YSt 210, YSt 240 and YSt 310, so quote the grade from the structural drawing and not only the size.',
+      'Shed builders, trailer makers and rack makers buy it by the tonne. For these orders, agree in advance how the weight will be billed.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel (IS 4923 YST 210/240, ASTM A500)' },
@@ -3409,24 +3413,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS rectangular tube?',
-        a: 'It is a hollow mild steel section with a rectangular cross section, used for beams, supports and frames.'
+        q: 'Where is MS rectangular tube used?',
+        a: 'Roof purlins, mezzanine beams, truck and trailer bodies, gate frames, machine stands and storage racks.'
       },
       {
-        q: 'Why choose rectangular over square tube?',
-        a: 'The longer side resists bending better in one direction, so it carries more load across a span for the same weight. Square suits equal loads in both directions.'
+        q: 'Which side goes up in a beam?',
+        a: 'The longer one. A 100 x 50 mm tube standing on its 50 mm edge is far stiffer than the same tube lying flat.'
       },
       {
-        q: 'Which way should the tube be mounted for a beam?',
-        a: 'Place the long side vertically. That gives the highest resistance to bending under load.'
+        q: 'Black or galvanised for a shed roof?',
+        a: 'Galvanised lasts longer in the open. Welding burns the zinc off, so clean every weld and coat it with zinc-rich paint. Black tube costs less and takes paint well indoors.'
       },
       {
-        q: 'How do I specify the size?',
-        a: 'State both outside dimensions, then the wall thickness, for example 60 x 40 x 2.5 mm. Add the finish and length.'
+        q: 'What does YSt 310 mean?',
+        a: 'It is the IS 4923 grade with a yield strength of 310 MPa. If the drawing asks for YSt 310, a YSt 210 tube of the same size is not a match.'
       },
       {
-        q: 'Do you supply galvanised tube?',
-        a: 'Yes. We supply black and galvanised tube. Choose galvanised for outdoor or humid use, and black if the part will be painted.'
+        q: 'Can you supply cut lengths for a full shed?',
+        a: 'Yes. Send the cutting list with counts. We can tell you how many 6 metre bars it needs.'
       }
     ],
     relatedSlugs: ['ms-square-tube', 'ms-round-tube', 'ss-rectangular-tube', 'ss-welded-tube'],

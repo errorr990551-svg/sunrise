@@ -8,6 +8,12 @@ export const categoryGuides = {
       { title: 'Choose the grade by what touches it', text: 'SS 304 suits clean water, steam, air and food lines. Choose SS 316 for salt air, seawater, chlorides and chemical dosing. Choose an L grade (304L or 316L) if the nipple will be welded.' },
       { title: 'Choose the wall by pressure', text: 'Schedule 40 covers most utility lines. Threading removes metal from the wall, so step up to Schedule 80 for higher pressure, vibration or steam.' }
     ],
+    bulk: [
+      { title: 'Merge sizes before you ask for a price', text: 'Every size change stops a lathe for a new set-up. Ten sizes of 100 pieces take far more machine time than one size of 1,000. Pool the lists from all your sites, then send one enquiry.' },
+      { title: 'Stock two grades, not four', text: 'Many plants manage with SS 304 for dry indoor lines and SS 316L for wet, salty, chemical or welded ones. Fewer grades mean fewer wrong picks at night. Your engineer should approve the switch.' },
+      { title: 'Fix the price, split the delivery', text: 'Agree one rate for the yearly quantity and call off lots by month. Write down how long the rate holds, because nickel prices move stainless prices.' },
+      { title: 'Ask for boxes your store can read', text: 'Each box should carry one size, with thread, grade, length and count on the label. If you need heat numbers, say so before production starts.' }
+    ],
     faqs: [
       { q: 'What sizes do SS nipples come in?', a: 'Our SS pipe nipples run from 1/8" to 4" nominal bore, in Schedule 40 and Schedule 80. Hex nipples, which are machined from bar, run from 1/8" to 2". Lengths and special sizes are made to order.' },
       { q: 'Is a 1/2" nipple half an inch wide?', a: 'No. 1/2" is the nominal bore. The outside diameter of a 1/2" pipe nipple is 21.3 mm. Measure the outside of the thread and compare it with the size chart on this page.' },
@@ -25,6 +31,12 @@ export const categoryGuides = {
       { title: 'Pick the pipe class', text: 'IS 1239 pipe comes in light, medium and heavy class. Match the nipple to the class of the pipe it joins, and go heavier for steam and fire lines.' },
       { title: 'Know when to move to stainless', text: 'If a mild steel nipple rusts out within a year or two, the line is telling you to change the grade. An SS 304 nipple costs more once and saves repeated shutdowns.' }
     ],
+    bulk: [
+      { title: 'Compare on weight, not on size', text: 'Two 1" MS nipples can differ by about a third in weight when one is light class and the other heavy. Ask for the pipe class and the weight of 100 pieces in each quote.' },
+      { title: 'Order galvanising with the threads in mind', text: 'Zinc adds thickness to a thread. Ask whether parts are threaded before or after coating, and try a sample on your own fitting before the full lot.' },
+      { title: 'Plan storage from day one', text: 'Black MS starts to rust in a humid store within weeks. Ask for oiled parts in closed bags, and take lots that you will use in two to three months.' },
+      { title: 'Buy pipe and nipples to one class', text: 'Fire, air and structural jobs fail inspection when the nipple is lighter than the pipe. Put both on one order with the same IS 1239 class.' }
+    ],
     faqs: [
       { q: 'What is the difference between an MS nipple and a GI nipple?', a: 'Both are mild steel. A GI nipple has a zinc coating that slows rust, so it suits water and outdoor use. An uncoated nipple is called black MS and suits oil, dry air and lines you plan to weld or paint.' },
       { q: 'Can I weld a galvanised nipple?', a: 'It is better not to. Heating zinc gives off fumes that are harmful to breathe, and it burns off the coating at the joint. Order black MS nipples if the joint will be welded.' },
@@ -38,6 +50,12 @@ export const categoryGuides = {
       { title: 'Use brass for water, air and gas', text: 'Brass resists corrosion in clean water, compressed air and fuel gas. It machines to a sharp thread and tightens easily without seizing.' },
       { title: 'Avoid brass with ammonia', text: 'Ammonia can crack brass under stress. Do not use brass on ammonia refrigeration or near fertiliser vapour. Choose stainless steel there.' },
       { title: 'Choose a finish for the job', text: 'Natural brass is fine inside panels and plant rooms. Nickel or chrome plating suits visible fittings and outdoor use.' }
+    ],
+    bulk: [
+      { title: 'Watch the metal rate', text: 'Brass costs several times more per kilo than mild steel, so metal is a large part of the price. Ask for the rate date and how long the quote is valid.' },
+      { title: 'Return the swarf value to your costing', text: 'Turning removes a lot of metal from bar. For large runs, ask whether the price already allows for the value of clean brass scrap.' },
+      { title: 'Settle plating samples early', text: 'Nickel shades differ between batches. Approve one plated piece, keep it in the store and compare every new lot with it.' },
+      { title: 'Protect soft threads', text: 'Brass dents easily. Ask for small inner bags inside the carton. A 50 kg loose sack ruins threads at the bottom.' }
     ],
     faqs: [
       { q: 'Is a brass nipple better than an SS nipple?', a: 'Brass is easier to tighten, does not seize and often costs less in small sizes. Stainless is stronger and handles heat, salt and chemicals better. For water, air and gauges, either works.' },
@@ -53,6 +71,12 @@ export const categoryGuides = {
       { title: 'Match the pressure class', text: 'Class 150 and Class 300 flanges have different bolt circles and cannot be bolted to each other. Check the class stamped on the flange you are joining.' },
       { title: 'Match the face and gasket', text: 'Raised face (RF) is the most common. Use flat face (FF) against cast-iron or plastic flanges. Ring joint (RTJ) is for high-pressure, high-temperature lines.' }
     ],
+    bulk: [
+      { title: 'Order the full joint set', text: 'Each joint needs two flanges, one gasket and a set of studs. Work the counts out together so that bolts do not hold up a finished line.' },
+      { title: 'Group by class and face', text: 'Sort the list by size, then class, then face. One RTJ flange hidden in fifty raised-face lines is easy to miss and slow to replace.' },
+      { title: 'Allow time for special bores', text: 'Slip-on and blind flanges are simple to plan. Weld neck and socket weld flanges need your pipe schedule, so freeze it before you order.' },
+      { title: 'Plan lifting and pallets', text: 'A lot of 6" flanges soon passes a tonne. Ask for pallets with face covers, and check that your site can unload them.' }
+    ],
     faqs: [
       { q: 'What is the difference between Class 150 and Class 300 flanges?', a: 'Class 300 flanges are thicker, larger and carry higher pressure at the same temperature. The bolt circles differ, so the two classes do not bolt together.' },
       { q: 'Is Class 150 the same as 150 psi?', a: 'No. The class is a rating group, not a pressure. The safe pressure depends on the material and temperature, and is read from the ASME B16.5 tables.' },
@@ -66,6 +90,12 @@ export const categoryGuides = {
       { title: 'Full, half or reducing', text: 'A full coupling joins two pipes. A half coupling is welded to a tank or header to make a threaded outlet. A reducing coupling joins two different sizes.' },
       { title: 'Threaded or welded', text: 'Threaded couplings can be taken apart for maintenance. Socket weld couplings are permanent and leak less under vibration, steam and thermal cycling.' },
       { title: 'Coupling or nipple', text: 'A coupling has female threads and goes over the pipe. A nipple has male threads and goes into the fitting. Many joints need both.' }
+    ],
+    bulk: [
+      { title: 'Buy with the nipple or pipe it joins', text: 'A coupling is only half a joint. Order the male and female parts together and test a few pairs before the lot goes to site.' },
+      { title: 'Do not mix classes in one bin', text: 'Class 3000 and Class 6000 couplings share thread sizes. Ask for the class to be marked on the part, not only on the box.' },
+      { title: 'Count weld and thread outlets apart', text: 'Tank makers often need half couplings and full couplings in one job. List them on separate lines, since a wrong count shows up after the tank is drilled.' },
+      { title: 'Match grade to the parent metal', text: 'For couplings that get welded, order the same L grade as the vessel or pipe. Tell your welder the grade so that the right filler is used.' }
     ],
     faqs: [
       { q: 'What is the difference between a coupling and a nipple?', a: 'A coupling has internal (female) threads and joins two male ends. A nipple has external (male) threads and joins two female fittings.' },
@@ -81,6 +111,12 @@ export const categoryGuides = {
       { title: 'Seamless or welded', text: 'Seamless tube suits pressure, heat and bending. Welded tube costs less, has an even wall and suits structure, furniture, railings and low-pressure lines.' },
       { title: 'Stainless or mild steel', text: 'Use stainless where the tube stays wet, touches food or stays visible. Use mild steel for frames and structures that will be painted or galvanised.' }
     ],
+    bulk: [
+      { title: 'Think in tonnes and in pieces', text: 'Mills and stockists sell by weight, while sites count lengths. Use the tables on each tube page to turn one into the other, and write both on the order.' },
+      { title: 'Agree the wall tolerance', text: 'A tube at the low end of the wall limit weighs less. If you pay by theoretical weight, you pay for metal that is not there. State how weight will be measured.' },
+      { title: 'Use your cutting list', text: 'Give the finished cut lengths and let the supplier plan the 6 m bars. Good nesting can save more than a small discount on the rate.' },
+      { title: 'Keep one heat per job', text: 'Polished and welded work looks better when all tubes come from one heat and one finish batch. Ask for this before the material is picked.' }
+    ],
     faqs: [
       { q: 'What is the difference between pipe and tube?', a: 'Tube is specified by exact outside diameter and wall thickness. Pipe is specified by nominal bore and schedule. This is why a 1" pipe and a 1" tube do not match.' },
       { q: 'Which ASTM standard applies to SS tube?', a: 'ASTM A269 covers general-service tube, A213 covers boiler and heat-exchanger tube, A249 covers welded heat-exchanger tube and A554 covers welded mechanical and ornamental tube.' },
@@ -95,9 +131,15 @@ export const categoryGuides = {
       { title: 'Choose the finish', text: '2B is smooth and dull, and is the standard for fabrication. BA is bright. No. 4 is a brushed satin that hides fingerprints. No. 8 is a mirror finish.' },
       { title: 'Work out the weight first', text: 'Sheet is priced by weight. Multiply length and width in metres by thickness in mm and by 7.93 to get the weight of an SS 304 sheet in kg.' }
     ],
+    bulk: [
+      { title: 'Choose the sheet size that wastes least', text: 'Lay your blanks on 1220, 1250 and 1500 mm widths before you choose. A wider sheet with less scrap often beats a cheaper rate per kilo.' },
+      { title: 'Agree actual or theoretical weight', text: 'Sheet can be billed by weighbridge or by calculated weight. The gap can reach several per cent, so write one method on the order.' },
+      { title: 'Order film and finish together', text: 'For visible work ask for PVC film on the face, the grain direction and a finish sample. Scratches cannot be polished out of one panel without it showing.' },
+      { title: 'Check flatness for laser work', text: 'Bent sheets stop a laser. Ask for flat, tension-free sheets if they go to a cutting table, and store them on even supports.' }
+    ],
     faqs: [
       { q: 'How do I calculate the weight of an SS sheet?', a: 'Length (m) × width (m) × thickness (mm) × 7.93 gives the weight in kg for SS 304. A 1250 × 2500 mm sheet that is 2 mm thick weighs about 49.6 kg.' },
-      { q: 'What is the difference between a sheet and a plate?', a: 'Sheet is thinner, usually up to 6 mm. Plate is thicker material. We supply sheet from 0.5 mm to 6 mm and plate from 6 mm to 50 mm.' },
+      { q: 'What is the difference between a sheet and a plate?', a: 'Sheet is thinner, usually up to 6 mm. Plate is thicker material. We supply sheet from 0.5 mm to 6 mm and plate from 6 mm to 100 mm.' },
       { q: 'What does 2B finish mean?', a: '2B is a cold-rolled, annealed and lightly rolled finish. It is smooth and slightly reflective, and it is the most common finish for tanks and fabricated parts.' },
       { q: 'What are SS circles used for?', a: 'SS circles are round blanks used for cookware, tank ends, covers and spun or deep-drawn parts. Give the diameter, thickness, grade and finish when you order.' }
     ]
@@ -108,6 +150,12 @@ export const categoryGuides = {
       { title: 'Choose the alloy by the process', text: 'CW614N cuts cleanly and suits fast CNC turning. CW617N suits parts that are forged and then machined. IS 319 is the common Indian grade for turned parts.' },
       { title: 'Send a drawing or a sample', text: 'A drawing with dimensions, threads and tolerances gives the most accurate quote. If you only have the part, send a sample and we will measure it.' },
       { title: 'Decide on plating early', text: 'Nickel, tin and chrome plating add a few microns to each surface. Mark plated threads and close fits on the drawing so the size is allowed for.' }
+    ],
+    bulk: [
+      { title: 'Start with a first-piece approval', text: 'Approve one part with a signed dimension report, then release the lot. It is the cheapest way to avoid ten thousand wrong pieces.' },
+      { title: 'Quote by yearly use', text: 'Tell the supplier both the yearly need and the size of each release. Bar can be bought for the year while you hold only a month of parts.' },
+      { title: 'Mark what really matters', text: 'Pick two to five critical dimensions. Tight limits on every line slow the machine and raise the price without a better part.' },
+      { title: 'Count small parts by weight', text: 'Lots of tiny parts are checked by weighing. Agree the piece weight at the sample stage and use it to verify each box.' }
     ],
     faqs: [
       { q: 'Why is brass used for turned parts?', a: 'Brass cuts cleanly at high speed, holds fine threads, conducts electricity and resists corrosion in water. This keeps the cost per piece low for fittings, terminals and inserts.' },
@@ -123,6 +171,12 @@ export const categoryGuides = {
       { title: 'High-volume parts', text: 'Press components need a die, which costs more at the start. The price per piece then drops sharply, so pressing suits large repeat orders.' },
       { title: 'Prove it before you scale it', text: 'Order a prototype first. Fixing a hole position on one sample is cheap. Fixing it on 5,000 pieces is not.' }
     ],
+    bulk: [
+      { title: 'Break the cost into three parts', text: 'Ask for tooling, set-up and running cost as separate figures. You can then see the quantity at which a press tool or fixture pays for itself.' },
+      { title: 'Own the drawing revision', text: 'Put the revision on the drawing, the order and the box label. Most bulk rejections start with somebody using last month\'s file.' },
+      { title: 'Decide who owns the tool', text: 'If you pay for a die or fixture, write down who owns it, where it is kept and how many strokes it should last.' },
+      { title: 'Release in steps', text: 'Move from sample to pilot lot to full run. Each step is small enough to correct before it gets expensive.' }
+    ],
     faqs: [
       { q: 'What do you need to quote a custom part?', a: 'Send a drawing (PDF, DWG, DXF or STEP), the material and grade, quantity, finish and any critical tolerances. A sample works if you have no drawing.' },
       { q: 'Which materials do you work with?', a: 'Stainless steel, mild steel, brass and aluminium.' },
@@ -137,6 +191,12 @@ export const categoryGuides = {
       { title: 'Flat and pocketed parts', text: 'CNC milling and VMC machining suit blocks, plates, slots, pockets and hole patterns.' },
       { title: 'Complex shapes', text: 'Multi-axis machining reaches several faces in one set-up. It costs more per hour but saves re-clamping and keeps features aligned.' }
     ],
+    bulk: [
+      { title: 'Send a model and a drawing', text: 'The 3D file gives the shape. The drawing gives threads, limits and finish. A quote based on only one of them often changes later.' },
+      { title: 'Spread the set-up', text: 'Set-up is the same for 10 pieces and for 1,000. If the part repeats, order a quarter at a time instead of a week at a time.' },
+      { title: 'Agree the inspection plan', text: 'State which dimensions need a report and how many parts are checked in each lot. Full reports on every piece add real cost.' },
+      { title: 'Ask about bar and blank sizes', text: 'A shaft that finishes at 40 mm may need the next bar size up. A small design change can bring it down to standard stock.' }
+    ],
     faqs: [
       { q: 'What is the difference between CNC turning and CNC milling?', a: 'In turning, the part rotates against a fixed tool, which suits round shapes. In milling, the tool rotates against a fixed part, which suits flat faces, pockets and slots.' },
       { q: 'What tolerance can CNC machining hold?', a: 'We typically hold ±0.02 mm on suitable features. For everything else, ISO 2768 medium is a common reference, and its limits are in the table on this page.' },
@@ -146,47 +206,15 @@ export const categoryGuides = {
   }
 };
 
-// Four cards and a quote checklist for each family of products.
-const threaded = {
-  cards: [
-    { title: 'Clean, gauged threads', text: 'BSPT, BSPP and NPT threads are cut on CNC lathes and checked with Go/No-Go gauges.' },
-    { title: 'Grade matched to the duty', text: 'Tell us the fluid, temperature and location, and we will suggest a grade instead of guessing.' },
-    { title: 'Your length, your thread', text: 'Special lengths, mixed BSP and NPT ends and heavier walls are made to your drawing or sample.' },
-    { title: 'Threads protected in transit', text: 'Threads are capped or sleeved before packing so they arrive without dents.' }
-  ],
-  checklist: ['Type and size', 'Length', 'Thread standard at each end (BSPT, BSPP or NPT)', 'Grade and schedule or wall thickness', 'Quantity and delivery city', 'Whether you need a test certificate']
-};
-const flanges = {
-  cards: [
-    { title: 'Drilled to ASME B16.5', text: 'Bolt circle, hole count and outside diameter follow the class you order, so the flange lines up on site.' },
-    { title: 'Faces to suit your gasket', text: 'Raised face and flat face are standard. RTJ is available on request.' },
-    { title: 'Bore matched to your pipe', text: 'Give the pipe schedule and weld neck or socket weld bores are machined to match.' },
-    { title: 'Paperwork on request', text: 'Mill test certificates can be supplied with your order.' }
-  ],
-  checklist: ['Flange type and size', 'Pressure class', 'Face type (RF, FF or RTJ)', 'Grade', 'Pipe schedule', 'Quantity and delivery city']
-};
-const stock = {
-  cards: [
-    { title: 'Cut to your size', text: 'Order full lengths and sheets, or have them cut to the size your job needs.' },
-    { title: 'Grade you can check', text: 'A mill test certificate showing the chemical and mechanical results is available on request.' },
-    { title: 'Finish to suit the job', text: 'Choose a mill finish for fabrication, or satin and mirror for visible work.' },
-    { title: 'One order, one supplier', text: 'Combine tubes, sheets, fittings and machined parts in the same enquiry.' }
-  ],
-  checklist: ['Grade', 'Thickness or wall, and outside size', 'Length or cut size', 'Finish', 'Quantity in kg, metres or pieces', 'Delivery city']
-};
-const machined = {
-  cards: [
-    { title: 'Made to your drawing', text: 'Send a PDF, DWG, DXF or STEP file, or a physical sample that we can measure.' },
-    { title: 'Prototype first', text: 'Order a prototype and check it before you commit to a full batch.' },
-    { title: 'Checked before dispatch', text: 'Threads and critical dimensions are measured before parts leave the floor.' },
-    { title: 'Material and finish together', text: 'Raw material, machining and finishing are handled in one order.' }
-  ],
-  checklist: ['Drawing or sample', 'Material and grade', 'Critical dimensions and tolerances', 'Surface finish or plating', 'Quantity', 'Delivery city and target date']
-};
+// What to send for a quote, for each family of products.
+const threaded = ['Type and size', 'Length', 'Thread standard at each end (BSPT, BSPP or NPT)', 'Grade and schedule or wall thickness', 'Quantity and delivery city', 'Whether you need a test certificate'];
+const flanges = ['Flange type and size', 'Pressure class', 'Face type (RF, FF or RTJ)', 'Grade', 'Pipe schedule', 'Quantity and delivery city'];
+const stock = ['Grade', 'Thickness or wall, and outside size', 'Length or cut size', 'Finish', 'Quantity in kg, metres or pieces', 'Delivery city'];
+const machined = ['Drawing or sample', 'Material and grade', 'Critical dimensions and tolerances', 'Surface finish or plating', 'Quantity', 'Delivery city and target date'];
 const families = {
   'ss-nipples': threaded, 'ms-nipples': threaded, 'brass-nipples': threaded, 'ss-couplings': threaded,
   'ss-flanges': flanges, 'ss-ms-tubes': stock, 'ss-sheets-circles': stock,
   'brass-parts': machined, 'custom-manufacturing': machined, 'cnc-machining-services': machined
 };
-export const familyFor = (categorySlug) => families[categorySlug] || machined;
+export const checklistFor = (categorySlug) => families[categorySlug] || machined;
 export const isThreadedFamily = (categorySlug) => families[categorySlug] === threaded;

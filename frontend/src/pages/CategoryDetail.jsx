@@ -8,7 +8,8 @@ import QuoteSection from '../components/QuoteSection';
 import ReferenceTables from '../components/ReferenceTables';
 import Seo from '../components/Seo';
 import NotFound from './NotFound';
-import { categoryGuides, familyFor } from '../data/categoryGuides';
+import { categoryGuides, checklistFor } from '../data/categoryGuides';
+import { productBulk } from '../data/productBulk';
 import { imageAlt } from '../data/imageAlts';
 import { categoriesData, productsData } from '../data/productsData';
 import { tablesForCategory } from '../data/referenceTables';
@@ -25,7 +26,6 @@ export default function CategoryDetail() {
 
   const crumbs = [{ name: 'Products', path: '/products' }, { name: category.name, path: category.url }];
   const guide = categoryGuides[category.slug];
-  const family = familyFor(category.slug);
   const tables = tablesForCategory(category.slug);
   const products = category.productSlugs.map((slug) => productsData[slug]).filter(Boolean);
   const sizeSpec = (product) => findSpec(product, ['size', 'diameter', 'thickness', 'capacity', 'tolerance', 'material']);
@@ -100,13 +100,13 @@ export default function CategoryDetail() {
           <div className="ref-table-scroll" tabIndex={0} role="region" aria-label={guide.chartLabel}>
             <table className="ref-table ref-table-text">
               <thead>
-                <tr><th scope="col">Product</th><th scope="col">What it does</th><th scope="col">Range</th></tr>
+                <tr><th scope="col">Product</th><th scope="col">Choose it when</th><th scope="col">Range</th></tr>
               </thead>
               <tbody>
                 {products.map((product) => (
                   <tr key={product.slug}>
                     <th scope="row"><Link to={`/product/${product.slug}`}>{product.name}</Link></th>
-                    <td>{product.keyFeatures[0]}</td>
+                    <td>{productBulk[product.slug].pick}</td>
                     <td>{sizeSpec(product)?.details || 'To order'}</td>
                   </tr>
                 ))}
@@ -140,14 +140,6 @@ export default function CategoryDetail() {
                     </h3>
 
                     <p className="card-product-desc">{product.heroSubheading}</p>
-
-                    <ul className="card-features-mini">
-                      {product.keyFeatures.slice(0, 3).map((feature) => (
-                        <li key={feature}>
-                          <span className="mini-chevron" aria-hidden="true">&gt;</span> {feature}
-                        </li>
-                      ))}
-                    </ul>
 
                     <div className="card-specs-row">
                       {[size, detail].filter(Boolean).map((spec) => (
@@ -186,31 +178,33 @@ export default function CategoryDetail() {
         </div>
       </section>
 
+      {/* Bulk buying */}
+      <section className="section" id="bulk-buying">
+        <div className="container">
+          <h2 className="charts-title">Buying {category.name} in Bulk</h2>
+          <div className="guide-grid">
+            {guide.bulk.map((item) => (
+              <div className="guide-card" key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{item.text}</p>
+              </div>
+            ))}
+          </div>
+          <p className="more-charts">
+            Order format, certificates, sampling and GST are in the <Link to="/bulk-orders">bulk order guide</Link>. Each product page has a sample order line and its own weight or planning chart.
+          </p>
+        </div>
+      </section>
+
       {/* Charts */}
       {tables.length > 0 && (
-        <section className="section">
+        <section className="section section-light">
           <div className="container">
             <h2 className="charts-title">{category.name}: Size, Weight and Grade Charts</h2>
             <ReferenceTables tables={tables} />
           </div>
         </section>
       )}
-
-      {/* How we work */}
-      <section className="category-qa-section">
-        <div className="container">
-          <h2 className="visually-hidden">What you get with every order</h2>
-          <div className="qa-grid">
-            {family.cards.map((card) => (
-              <div className="qa-box" key={card.title}>
-                <div className="qa-icon" aria-hidden="true">&#10003;</div>
-                <h3>{card.title}</h3>
-                <p>{card.text}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       {/* FAQs */}
       <section className="section">
@@ -222,7 +216,7 @@ export default function CategoryDetail() {
 
       <QuoteSection
         title={`Get a Quote for ${category.name}`}
-        text={`Include: ${family.checklist.map((item) => item.charAt(0).toLowerCase() + item.slice(1)).join('; ')}.`}
+        text={`Include: ${checklistFor(category.slug).map((item) => item.charAt(0).toLowerCase() + item.slice(1)).join('; ')}.`}
         productName={category.name}
       />
 

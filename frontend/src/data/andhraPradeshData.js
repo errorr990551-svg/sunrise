@@ -1,5 +1,8 @@
+import { bulk } from './bulk/andhra-pradesh.js';
+
 export const andhraPradeshData = {
   visakhapatnam: {
+    bulk: bulk.visakhapatnam,
     slug: 'visakhapatnam',
     name: 'Visakhapatnam',
     stateName: 'Andhra Pradesh',
@@ -25,13 +28,12 @@ export const andhraPradeshData = {
     whyTitle: 'Steel, Refining, Ships and Seafood on the Bay of Bengal',
     whySubtitle: 'Why Vizag buys nipples for salt, cyclones and turnarounds',
     whyParagraphs: [
-      "Visakhapatnam's economy is anchored by large public-sector plants. An integrated steel plant on the southern edge of the city runs blast furnaces, steel-melting shops and rolling mills. A refinery at Malkapuram processes crude brought in by sea, and its expansion keeps contractors busy. A shipyard in the old port area builds and repairs ships, and the Eastern Naval Command at the harbour maintains a large fleet. A zinc smelter, fertiliser plants and a heavy plates and vessels works add to the process and fabrication base. The port and the newer Gangavaram port handle iron ore, coal, crude, containers and bulk cargo, and the city is one of India's busiest seafood-export centres. More recently, large data-centre and technology investments have been announced for the city, and hotels, hospitals and apartment towers keep climbing.",
+      "Visakhapatnam's economy is anchored by large public-sector plants. An integrated steel plant on the southern edge of the city runs blast furnaces, steel-melting shops and rolling mills. A refinery at Malkapuram processes crude brought in by sea, and its expansion keeps contractors busy. A shipyard in the old port area builds and repairs ships, and the Eastern Naval Command at the harbour maintains a large fleet. Fertiliser plants and a heavy plates and vessels works add to the process and fabrication base. The port and the newer Gangavaram port handle iron ore, coal, crude, containers and bulk cargo, and the city is one of India's busiest seafood-export centres. More recently, large data-centre and technology investments have been announced for the city, and hotels, hospitals and apartment towers keep climbing.",
       "The environment is demanding in three ways. First, salt: sea spray and humidity reach everything. Second, weather: the monsoon is heavy, and cyclone season runs from October to December. Third, schedules: plants shut for planned overhauls, and parts must be on site before the window opens.",
       "We recommend materials by duty and say plainly when a duty goes beyond stainless."
     ],
     rangeTitle: 'The SS Nipples Visakhapatnam Buyers Order',
     rangeSubtitle: 'Matched to steel, refinery, port, shipyard and seafood lines',
-    snapshotTitle: 'What We Typically Recommend for Visakhapatnam Uses',
     snapshotTable: [
       { app: 'Port-side and outdoor piping', grade: 'SS 316 / 316L', wall: 'Sch 40 / 80', type: 'Hex, barrel', thread: 'BSPT / NPT', note: 'Salt air, spray and monsoon' },
       { app: 'Refinery instrument tappings', grade: 'SS 316', wall: 'Sch 80', type: 'Hex, close', thread: 'NPT', note: 'Often NPT; confirm with your engineer' },
@@ -43,11 +45,10 @@ export const andhraPradeshData = {
       { app: 'Hotel, hospital and tower plumbing', grade: 'SS 304 / 316', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT', note: 'Humidity and hidden joints' }
     ],
     snapshotNote: "Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer's specification. Typical selections only. Pressure class, temperature and code compliance are set by your design engineer.",
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for steel, refinery, port and seafood buyers',
     questions: [
       { num: '01', title: 'Is it outdoors or in salty air?', text: 'Anything outdoors in Visakhapatnam faces salt, humidity and monsoon. Choose 316 or 316L. Standard 304 can stain and pit within a season.' },
-      { num: '02', title: "What's in the line?", text: "Hydrocarbon, steam, DM-water, brine and chemical lines each call for a particular grade and wall. Name the fluid, concentration and temperature, and we'll say honestly if a duty needs more than we supply." },
+      { num: '02', title: "What's in the line?", text: "Crude, coke-oven gas, brine and DM water all run within a few kilometres here. Give the fluid and its strength, and we will say if we should not quote." },
       { num: '03', title: 'When is the shutdown?', text: 'Steel-plant and refinery overhauls run to fixed dates. Parts must be on site before the window opens. Send the full list and date. Contractors should tell us what documents their client requires.' },
       { num: '04', title: 'Is it a refrigeration line?', text: "Seafood and ice-plant systems often use ammonia. Never use brass or copper alloys on ammonia. Follow your refrigeration designer's specification." }
     ],
@@ -64,67 +65,38 @@ export const andhraPradeshData = {
     conditionsTitle: 'What Salt, Monsoon and Cyclones Do to Metal',
     conditionsSubtitle: 'Five realities of the Vizag coast',
     conditions: [
-      { title: 'Chloride pitting', text: 'Salt air and spray attack the protective film on stainless. 304 can stain and pit. 316 and 316L resist this far better.' },
-      { title: 'Cyclone season', text: 'Storms can bring wind, salt and flooding between October and December. Secure lines, and check threads after a storm.' },
+      { title: 'Chloride pitting', text: "Salt mist reaches well inland on windy days. Joints near the port roads, Gajuwaka and the beach side need 316 even when they carry clean water." },
+      { title: 'Cyclone season', text: "Hudhud struck the city in October 2014 and cut power and water for days. Plan outdoor spares as part of the cyclone checklist." },
       { title: 'Heavy monsoon', text: 'Rain falls for months, and outdoor pipework stays wet. Seal threads fully, and inspect after the monsoon.' },
-      { title: 'Turnaround deadlines', text: 'Missing small parts delay restart on very expensive units. Send lists weeks ahead.' },
-      { title: 'A long haul from Ahmedabad', text: 'Visakhapatnam is among our longer routes. Send complete lists and dates so we can consolidate dispatch.' }
+      { title: 'Turnaround deadlines', text: "Steel, refinery and port contractors draw on the same stockists. When two stops overlap, common sizes disappear from local shelves first." },
+      { title: 'A long haul from Ahmedabad', text: "Your goods cross the country from Gujarat to the Bay of Bengal. Send lists by project phase and let us load each phase as one shipment." }
     ],
     fittingTipsTitle: 'Fitting Stainless Nipples on the Vizag Coast',
     fittingTipsSubtitle: 'Habits that extend life in salt air',
     fittingTips: [
-      "Seal every thread fully with a suitable tape or paste, so salt water can't creep in.",
-      'Use a sealant compatible with the fluid. Check against solvents, acids and temperature.',
-      "Use anti-seize on stainless threads you'll open for inspection.",
-      "Don't over-tighten. Stainless can gall, and damaged threads trap salt.",
-      'Keep carbon-steel tools away from stainless surfaces.',
-      'Rinse and dry exposed joints after installation if salt spray is likely.',
-      'Inspect on a schedule for rust streaks, weeping and salt crust.'
     ],
     customTitle: 'Special Nipples for Visakhapatnam Plants and Contractors',
     customSubtitle: 'When imported equipment brings its own thread',
     customDetails: [
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported instruments.',
-      'Heavy-wall nipples for steam and hydrocarbon lines.',
-      'Replacement nipples for older plant and ship equipment, made from a worn sample.',
-      'Extra-long barrel nipples for deep tank and pump connections.',
-      'Overhaul kits of the sizes you use most.'
     ],
-    completeLineText: "We also supply SS couplings, SS flanges, IC investment-cast pipe fittings, seamless, welded and EFW pipes and tubes, sheets and plates, and powder coating and PVD coating for parts that can't be stainless. One enquiry covers the whole job.",
     industries: [
       { name: 'Steel-Plant Contractors & Vendors', desc: 'Blast furnace cooling, DM-water lines, rolling mill lubrication and utility hookups.' },
       { name: 'Refinery, Petrochem & Fertiliser', desc: 'Malkapuram refinery expansion, high-pressure hydrocarbon and chemical process lines.' },
       { name: 'Port, Shipyard & Naval Suppliers', desc: 'Old Port shipyard, Gangavaram port bulk berths, naval dockyard utilities.' },
       { name: 'Seafood Processing & Cold Stores', desc: 'Wash-down hose connections, brine handling, plate freezers and cold storage facilities.' },
-      { name: 'Zinc & Heavy Plates Fabrication', desc: 'Heavy plate and vessel fabrication, process piping and smelter utility lines.' },
+      { name: 'Heavy Plates & Vessels Fabrication', desc: 'Heavy plate and vessel fabrication, process piping and test-bench utility lines.' },
       { name: 'Hotels, Hospitals & IT Campuses', desc: 'Water risers, plumbing manifolds, HVAC loops and architectural utility piping.' },
       { name: 'Regional Hardware Dealers', desc: 'Packaged dealer assortments supplying Vizag, Vizianagaram and Srikakulam.' }
     ],
     whySunrise: [
-      "Grade advice, not just a price. We'll tell you when 316L is worth it.",
-      '316, 316L and 304 nipples from one supplier.',
       'Overhaul planning and specification-first conversations.',
-      'Custom machining for imported equipment threads.',
-      'ISO 9001:2015 certified quality system.',
       'Honest limits, including ammonia and aggressive chemicals.'
     ],
-    deliverySteps: [
-      'Send your specification, size list or sample, with the environment, fluid and the date you need the parts.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack for wet, coastal conditions.',
-      'Dispatched by road freight along the highway corridor through Hyderabad and the coastal road.'
-    ],
+    route: 'Dispatched by road freight along the highway corridor through Hyderabad and the coastal road.',
     faqs: [
-      { q: 'Is 304 stainless good enough in Visakhapatnam?', a: 'Indoors and sheltered, yes. Outdoors or in salty air, use 316 or 316L.' },
-      { q: 'Which nipple for refinery instrument lines?', a: 'Commonly SS 316 in Schedule 80, but your engineer decides. We supply to specification.' },
-      { q: 'Can I use brass nipples on ammonia ice-plant lines?', a: 'No. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer\'s specification.' },
-      { q: 'Can you deliver before our shutdown?', a: 'Tell us the date and list, and we\'ll say honestly whether we can meet it.' },
       { q: 'Can you pack for monsoon and cyclone-season delivery?', a: 'Yes. We use export-grade moisture-barrier packaging, protective thread caps, and heavy wrapping.' },
       { q: 'Can you make mixed-thread nipples for imported instruments?', a: 'Yes. We CNC-machine mixed BSPT to NPT threads to exact drawings or samples.' },
-      { q: 'Do you deliver to Gajuwaka, Gangavaram and Pendurthi?', a: 'Yes. We deliver across the Visakhapatnam region.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes. We supply full piping packages including couplings, flanges, and seamless pipes.' },
-      { q: 'Do you supply contractors and dealers?', a: 'Yes. Send your list or top sizes for wholesale and project pricing.' },
-      { q: 'What is your minimum order?', a: 'Contact our sales desk with your bill of quantities for direct quotation and dispatch terms.' }
+      { q: 'Do you deliver to Gajuwaka, Gangavaram and Pendurthi?', a: 'Yes. We deliver across the Visakhapatnam region.' }
     ],
     ctaHeadline: 'Visakhapatnam, Gajuwaka, Gangavaram, Pendurthi, Madhurawada: Send the Specification',
     ctaSub: "Tell us the shutdown date, and we'll plan backward from it.",
@@ -136,6 +108,7 @@ export const andhraPradeshData = {
   },
 
   'anakapalle-parawada': {
+    bulk: bulk['anakapalle-parawada'],
     slug: 'anakapalle-parawada',
     name: 'Anakapalle–Parawada',
     stateName: 'Andhra Pradesh',
@@ -167,7 +140,6 @@ export const andhraPradeshData = {
     ],
     rangeTitle: 'The SS Nipples Anakapalle–Parawada Buyers Order',
     rangeSubtitle: 'Matched to reactors, solvents, effluent, boilers and jaggery lines',
-    snapshotTitle: 'What We Typically Recommend for This Coast',
     snapshotTable: [
       { app: 'API reactor and process lines', grade: 'SS 316L', wall: 'Sch 40 / 80', type: 'Hex, close', thread: 'BSPT / NPT', note: 'Check chemical compatibility' },
       { app: 'Solvent-recovery and condenser lines', grade: 'SS 316L', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT / NPT', note: 'Compatibility with seals and sealants' },
@@ -179,10 +151,9 @@ export const andhraPradeshData = {
       { app: 'Apparel and SEZ utilities', grade: 'SS 304', wall: 'Sch 40', type: 'Hex, close', thread: 'BSPT', note: 'Boilers and compressed air' }
     ],
     snapshotNote: 'Typical selections only. Compatibility, pressure class and code compliance are set by your process engineer and safety team.',
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for pharma, power and jaggery buyers',
     questions: [
-      { num: '01', title: 'What exactly is in the line?', text: "Name the chemical, concentration and temperature. 316L suits many solvents, acids and alkalis, but not all. Some strong acids and hot chloride solutions attack even 316L. Send the details, and we'll tell you honestly if a duty needs a higher alloy than we supply." },
+      { num: '01', title: 'What exactly is in the line?', text: "Pharma effluent changes with each campaign at Parawada. Give the worst case for acid, chloride and heat, not the average day." },
       { num: '02', title: 'Is it batch or continuous?', text: 'Batch lines open and close often and need anti-seize and care. Continuous lines favour heavier walls and fewer joints.' },
       { num: '03', title: 'What documentation do audits need?', text: "Pharma customers and zone authorities ask for material records. Tell us before you order, and we'll confirm what accompanies the material." },
       { num: '04', title: 'Is it outdoors?', text: 'Coastal air and monsoon attack standard 304 within a season. Choose 316 or 316L for outdoor lines.' }
@@ -201,7 +172,7 @@ export const andhraPradeshData = {
     conditionsSubtitle: 'Five realities of batch chemistry beside the sea',
     conditions: [
       { title: 'Compatibility first', text: 'A grade that works for one solvent can fail in another. Match the material to the fluid, not the habit.' },
-      { title: 'Batch changeovers', text: 'Reactors are opened, cleaned and recharged often. Threads that open and close repeatedly need anti-seize and care.' },
+      { title: 'Batch changeovers', text: "A multi-product plant can open the same nipple every week. Keep a set for each reactor and scrap a thread at the first sign of galling." },
       { title: 'Safety and audit scrutiny', text: 'Plants here face intense inspection. Keep records of grade and thread.' },
       { title: 'Humidity, monsoon and cyclones', text: 'Outdoor fittings face salt air and storms. Choose 316L, and check threads after a storm.' },
       { title: 'Cane-season peaks', text: 'Jaggery units run hard in the crushing season, and a steam failure then is costly. Order spares early.' }
@@ -209,24 +180,11 @@ export const andhraPradeshData = {
     fittingTipsTitle: 'Fitting Nipples on Reactor, Effluent and Jaggery Lines',
     fittingTipsSubtitle: 'Habits that support safe, leak-free joints',
     fittingTips: [
-      'Use a sealant compatible with the fluid. Check against solvents, acids and temperature.',
-      'Use anti-seize on stainless threads you will reopen.',
-      'Don\'t over-tighten. Tapered threads seal by wedging, and stainless can gall.',
-      'Clean and degrease threads and bores before commissioning.',
-      'Leak-test with an appropriate fluid before introducing process chemicals, following your procedure.',
-      'Use a high-temperature sealant on steam lines.',
-      'Record the grade and thread of replaced parts for the next audit.'
     ],
     customTitle: 'Special Nipples for Parawada Reactors and Skids',
     customSubtitle: 'When the process equipment needs a specific part',
     customDetails: [
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported reactors and instruments.',
-      'Extra-long barrel nipples for jacket and vessel connections.',
-      'Heavy-wall nipples for steam and thermic-fluid lines.',
-      'Replacement nipples for older plant equipment, made from a worn sample.',
-      'Pilot batches before a plant upgrade.'
     ],
-    completeLineText: 'We also supply SS couplings, SS flanges, IC investment-cast pipe fittings, seamless, welded and EFW pipes and tubes, sheets and plates, special-alloy sheets and fabrication. One enquiry for the whole job.',
     industries: [
       { name: 'Parawada Pharma City Units', desc: 'Bulk-drug and formulation plants, active-ingredient synthesis and solvent recovery lines.' },
       { name: 'Atchutapuram SEZ Plants', desc: 'Export pharmaceuticals, high-volume apparel plants, and precision engineering units.' },
@@ -237,30 +195,12 @@ export const andhraPradeshData = {
       { name: 'Anakapalle–Vizag Industrial Dealers', desc: 'Regional supply houses and hardware stockists along the NH-16 corridor.' }
     ],
     whySunrise: [
-      'Compatibility-first advice and honesty about limits.',
-      '316L, 316 and 304 nipples from one supplier.',
-      'Heavy-wall options for jackets and steam.',
-      'Custom machining for imported reactors and instruments.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest lead times on a long haul.'
     ],
-    deliverySteps: [
-      'Send your specification, size list or drawing, with the fluid and temperature.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack for coastal conditions.',
-      'Dispatched by road freight along the highway corridor through Hyderabad and the coastal road.'
-    ],
+    route: 'Dispatched by road freight along the highway corridor through Hyderabad and the coastal road.',
     faqs: [
-      { q: 'Which grade for API reactor and solvent lines?', a: 'SS 316L is the usual starting point. Compatibility depends on the fluid, so send the details.' },
-      { q: 'Is 316L enough for strong acids?', a: 'Not always. Some acids and hot chlorides attack 316L. Tell us the chemical and concentration.' },
-      { q: 'Can you supply Schedule 80 nipples for steam jackets?', a: 'Yes, Schedule 80 heavy-wall nipples are stocked in SS 304 and 316L for thermal fluid and steam jackets.' },
       { q: 'What documents can you provide for audits?', a: 'Tell us what you need. We provide physical and chemical MTC 3.1 certificates and batch test records.' },
       { q: 'Can you make mixed-thread nipples for imported reactors?', a: 'Yes. We machine NPT to BSPT adapter nipples to drawing or sample.' },
-      { q: 'Which nipple for jaggery-unit steam lines?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
-      { q: 'Do you deliver to Atchutapuram, Rambilli and Nakkapalli?', a: 'Yes. We deliver across the Anakapalle district.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, full matching packages can be consolidated in one order.' },
-      { q: 'Do you supply dealers in the area?', a: 'Yes. Send your top sizes and volumes for distributor pricing.' },
-      { q: 'What is your minimum order?', a: 'Contact our sales desk with your requirements for quotation.' }
+      { q: 'Do you deliver to Atchutapuram, Rambilli and Nakkapalli?', a: 'Yes. We deliver across the Anakapalle district.' }
     ],
     ctaHeadline: 'Anakapalle, Parawada, Atchutapuram, Rambilli, Nakkapalli: Send the Specification',
     ctaSub: "Tell us what flows through it, and we'll recommend the grade.",
@@ -272,6 +212,7 @@ export const andhraPradeshData = {
   },
 
   vijayawada: {
+    bulk: bulk.vijayawada,
     slug: 'vijayawada',
     name: 'Vijayawada',
     stateName: 'Andhra Pradesh',
@@ -299,11 +240,10 @@ export const andhraPradeshData = {
     whyParagraphs: [
       "Vijayawada is a trade city first. The old market quarters around Governorpet and One Town hold wholesale hardware, iron, plumbing and electrical dealers who supply contractors and shops across the coastal districts. Autonagar is home to thousands of workshops that repair, fabricate and supply for trucks, buses and cars. Gannavaram and the surrounding estates host agro, FMCG and engineering plants, while a rice-mill and agro-processing belt runs through the delta. The Ibrahimpatnam thermal station and its contractors form a heavy-industry layer. And since the new state capital region was planned along the river at Amaravati, building contractors, MEP firms and fabricators have multiplied, with hospitals, hotels and apartment towers all rising.",
       "That makes Vijayawada a buyer of volume and variety. Workshops want a few of many sizes, quickly. Contractors want full lists on a schedule. Dealers want fast-moving sizes and reliable reorders.",
-      "The city also knows water. The Krishna can flood, as it did in the heavy monsoon of 2024, and low-lying areas of the city and its canal-fed surroundings need pipework that recovers."
+      "The city also knows water. The Budameru rivulet and the Krishna can flood, as they did in September 2024, and low-lying areas of the city and its canal-fed surroundings need pipework that recovers."
     ],
     rangeTitle: 'The SS Nipples Vijayawada Buyers Order',
     rangeSubtitle: 'Matched to workshops, power-station contractors, hospitals and builders',
-    snapshotTitle: 'What We Typically Recommend for Vijayawada Uses',
     snapshotTable: [
       { app: 'Autonagar workshop air, water and coolant', grade: 'MS / SS 304', wall: 'Sch 40', type: 'Hex, close', thread: 'BSPT', note: 'Frequent re-assembly' },
       { app: 'Gannavaram plant utilities', grade: 'SS 304 / MS', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT', note: 'Cooling water and air' },
@@ -316,13 +256,11 @@ export const andhraPradeshData = {
       { app: 'Dealer stock (Governorpet / One Town)', grade: 'Mixed', wall: 'Standard', type: 'Assortment', thread: 'BSPT', note: 'Fast-moving sizes' }
     ],
     snapshotNote: 'Typical selections only. Confirm duty conditions and pressure ratings with your plant engineer.',
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for workshops, contractors and dealers',
     questions: [
       { num: '01', title: 'Do you need a full list?', text: "Contractors for hospitals, towers and capital-region buildings buy dozens of sizes at once. Send the list from your piping drawing, and we'll quote it as one order." },
-      { num: '02', title: 'Is it a spare or a special size?', text: "Workshops often need odd sizes. Send the worn nipple or a measured sketch with thread pitch and length, and we'll machine a match." },
-      { num: '03', title: 'Could the line flood?', text: 'Low-lying sheds and basements near the river and canals can flood. Stainless and well-sealed threads recover far better than bare mild steel. Flush and dry lines afterwards.' },
-      { num: '04', title: 'Are you buying for resale?', text: 'Dealers should send top sizes and monthly volumes so we can quote assortments.' }
+      { num: '02', title: 'Is it a spare or a special size?', text: "Autonagar mechanics often bring a broken nipple with no part number. Send it with the vehicle or pump model, and we will measure the thread." },
+      { num: '03', title: 'Could the line flood?', text: 'Low-lying sheds and basements near the river and canals can flood. Stainless and well-sealed threads recover far better than bare mild steel. Flush and dry lines afterwards.' }
     ],
     materialTitle: 'SS 304, MS, Brass or SS 316 for Vijayawada Uses',
     materialSubtitle: 'Matching alloy to commercial, institutional and mechanical demands',
@@ -336,33 +274,20 @@ export const andhraPradeshData = {
     conditionsTitle: "What Vijayawada's Heat, Floods and Building Boom Demand",
     conditionsSubtitle: 'Five realities of a delta trade city',
     conditions: [
-      { title: 'Extreme summer heat', text: 'Temperatures above 44 degrees bake sealants and loosen joints. Use sealants rated for the temperature.' },
+      { title: 'Extreme summer heat', text: "Late May heat meets humid delta air here. Sweating cold lines and hot roofs sit side by side, so insulate cold joints and shade hot ones." },
       { title: 'River and canal floods', text: 'The Krishna and Budameru have flooded low-lying areas, most recently in 2024. Stainless and sealed threads recover better. Flush and dry after a flood.' },
       { title: 'A trade-led market', text: 'Dealers and workshops want assortments, quick answers and reliable reorders.' },
       { title: 'Capital-region construction', text: "Amaravati's builders fit out on tight schedules. Send full lists early." },
-      { title: 'A long haul from Ahmedabad', text: 'Vijayawada is among our longer routes. Send complete lists and dates so we can consolidate dispatch.' }
+      { title: 'A long haul from Ahmedabad', text: "Vijayawada is a rail and road junction, so transport is frequent. The delay is usually in the list, not the truck. Send full sizes the first time." }
     ],
     fittingTipsTitle: 'Fitting Nipples in Workshops, Plant Rooms and Flood-Prone Lines',
     fittingTipsSubtitle: 'Habits that save callbacks',
     fittingTips: [
-      'Use the right sealant. PTFE tape suits many cold-water joints. Hot-water and steam joints need a sealant rated for the temperature.',
-      'Hold the nipple by its hex while tightening the fitting.',
-      'Don\'t over-tighten. Cast fittings crack and stainless can gall.',
-      'Use anti-seize on stainless threads you will reopen.',
-      'Flush and dry lines after a flood, and replace any rust-affected mild-steel nipples.',
-      'Pressure-test before closing walls and ceilings.',
-      'Label thread types on mixed BSPT and NPT lines.'
     ],
     customTitle: 'Special Nipples Made From Your Sample',
     customSubtitle: "When the part you've always used can't be found",
     customDetails: [
-      'Replacement nipples for older workshop and plant equipment, made from a worn sample.',
-      'Mixed-thread nipples, with BSPT on one end and NPT on the other.',
-      'Extra-long barrel nipples for deep tank and heater connections.',
-      'Heavy-wall nipples for steam lines.',
-      'Pilot batches before a larger order.'
     ],
-    completeLineText: 'We also supply SS and MS couplings, flanges, pipes and tubes, sheets and plates, perforated sheets, and laser cutting, fabrication and powder coating. One enquiry for the whole job.',
     industries: [
       { name: 'Autonagar Repair & Spare Workshops', desc: 'Commercial vehicle repair, hydraulic power packs, compressor drops and custom fabrication.' },
       { name: 'Gannavaram & Mangalagiri Plants', desc: 'Agro-processing, FMCG packaging, precision engineering and light industrial utilities.' },
@@ -373,30 +298,13 @@ export const andhraPradeshData = {
       { name: 'Governorpet & One Town Stockists', desc: 'Wholesale dealers and hardware stockists supplying plumbing and industrial fittings.' }
     ],
     whySunrise: [
-      'Assortments and full-list quotes for dealers and contractors.',
-      'Sample-based custom machining.',
-      'Stainless, brass and MS nipples from one supplier.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest advice on grade for flood-prone and hidden lines.',
-      'Honest lead times on a long haul.'
+      'Honest advice on grade for flood-prone and hidden lines.'
     ],
-    deliverySteps: [
-      'Send your size list, drawing or sample, with quantity and delivery date.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack.',
-      'Dispatched by road freight via Pune, Solapur and Hyderabad.'
-    ],
+    route: 'Dispatched by road freight via Pune, Solapur and Hyderabad.',
     faqs: [
-      { q: 'Can you copy an old nipple from a sample?', a: 'Yes, from a worn sample or measured sketch with thread pitch and length.' },
-      { q: 'Can you quote a full size list for a hospital or tower?', a: 'Yes. Send the list with quantities for one consolidated quote.' },
-      { q: 'Will stainless survive a flood better than mild steel?', a: 'Generally yes, with well-sealed threads. Flush and dry the line afterwards.' },
       { q: 'Which nipple for Autonagar workshops?', a: 'MS for dry air lines, stainless or brass where water and coolant are involved.' },
-      { q: 'Do you supply dealers in Vijayawada?', a: 'Yes. Send your top sizes and volumes for dealer wholesale discounts.' },
-      { q: 'Can you supply assorted packs?', a: 'Yes, custom dealer assortment packs can be boxed and labeled by size.' },
       { q: 'Can you make mixed-thread nipples?', a: 'Yes, as custom parts turned on our CNC machines.' },
-      { q: 'Do you supply Schedule 80 nipples for steam?', a: 'Yes, Schedule 80 nipples are stocked in SS 304 and 316.' },
-      { q: 'Do you deliver to Gannavaram, Mangalagiri and Amaravati?', a: 'Yes. We deliver across the Vijayawada–Guntur region.' },
-      { q: 'What is your minimum order?', a: 'Contact us for direct factory order quantities and wholesale lot sizes.' }
+      { q: 'Do you deliver to Gannavaram, Mangalagiri and Amaravati?', a: 'Yes. We deliver across the Vijayawada–Guntur region.' }
     ],
     ctaHeadline: 'Vijayawada, Autonagar, Gannavaram, Ibrahimpatnam, Amaravati: Send Your Size List or Sample',
     ctaSub: "We'll come back with a clear quote.",
@@ -408,6 +316,7 @@ export const andhraPradeshData = {
   },
 
   guntur: {
+    bulk: bulk.guntur,
     slug: 'guntur',
     name: 'Guntur',
     stateName: 'Andhra Pradesh',
@@ -438,7 +347,6 @@ export const andhraPradeshData = {
     ],
     rangeTitle: 'The SS Nipples Guntur Buyers Order',
     rangeSubtitle: 'Matched to boilers, redrying plants, cold stores and spinning mills',
-    snapshotTitle: 'What We Typically Recommend for Guntur Uses',
     snapshotTable: [
       { app: 'Tobacco-redrying boilers and steam lines', grade: 'SS 304, Sch 80', wall: 'Sch 80', type: 'Barrel, hex', thread: 'BSPT', note: 'High-temperature sealant; confirm duty' },
       { app: 'Redrying-plant humidification and dryer utilities', grade: 'SS 304 / MS', wall: 'Sch 40', type: 'Hex, close', thread: 'BSPT', note: 'Heat, steam and leaf dust' },
@@ -451,13 +359,11 @@ export const andhraPradeshData = {
       { app: 'Older-machine spares', grade: 'Custom', wall: 'Sch 40 / 80', type: 'Machined to sample', thread: 'BSPT / NPT', note: 'Match thread and length' }
     ],
     snapshotNote: "Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer's specification.",
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for spice, tobacco and mill buyers',
     questions: [
       { num: '01', title: 'Is it steam, humidified air or refrigerant?', text: 'Steam lines need a heavier wall and a high-temperature sealant. Humidification lines run damp, so stainless or brass outlast mild steel. Ammonia lines follow your refrigeration designer\'s specification, and we supply to it.' },
       { num: '02', title: 'What season is it?', text: 'Chilli, tobacco and cotton each have a peak. A steam failure in the rush is expensive. Order spares before the season begins.' },
-      { num: '03', title: 'Is it a spare for an older machine?', text: "Many plants run decades-old equipment. Send the worn nipple or a measured sketch with thread pitch and length, and we'll machine a match." },
-      { num: '04', title: 'Are you buying for resale?', text: 'Dealers should send top sizes and monthly volumes so we can quote assortments.' }
+      { num: '03', title: 'Is it a spare for an older machine?', text: "Threshing and redrying lines may be imported and decades old. Note the maker and year, and send the worn nipple for gauging." }
     ],
     materialTitle: 'SS 304, MS, Brass or SS 316 for Guntur Uses',
     materialSubtitle: 'Thermal stability and dust resistance metallurgy comparison',
@@ -472,7 +378,7 @@ export const andhraPradeshData = {
     conditionsSubtitle: 'Five realities of a chilli and tobacco district',
     conditions: [
       { title: 'Season-driven rushes', text: 'Chilli, tobacco and cotton each peak at their own time of year. A failed fitting in the rush is costly.' },
-      { title: 'Extreme summer heat', text: 'Temperatures above 44 degrees bake sealants and loosen joints. Use sealants rated for the temperature.' },
+      { title: 'Extreme summer heat', text: "Redrying plants and spice grinders add heat to a 44-degree afternoon. Put a temperature rating on the sealant line of your order." },
       { title: 'Dust and lint', text: 'Chilli dust, leaf dust and cotton lint clog threads and air lines. Clean threads before assembly, and fit filters.' },
       { title: 'Boilers on long shifts', text: 'Redrying and rice-mill boilers run hard. Daily heat cycles loosen threaded joints over time.' },
       { title: 'Cyclone-season humidity', text: 'Coastal Andhra\'s cyclone season brings heavy rain and humidity to the district. Seal threads, and check lines afterwards.' }
@@ -480,24 +386,11 @@ export const andhraPradeshData = {
     fittingTipsTitle: 'Fitting Nipples on Boilers, Dryers and Cold Stores',
     fittingTipsSubtitle: 'Habits for maintenance teams',
     fittingTips: [
-      'Use a high-temperature sealant on steam lines, and anti-seize on stainless threads.',
-      'Use only the materials your refrigeration designer allows on ammonia lines.',
-      'Don\'t over-tighten. Heat adds stress to tapered threads.',
-      'Clean threads before assembly, especially in dusty chilli and leaf areas.',
-      'Allow for expansion with supports or flexible sections.',
-      'Re-check tightness after the first heat cycles and at season start.',
-      'Keep a small spares kit of the sizes that fail most.'
     ],
     customTitle: "Special Nipples for Guntur's Older Machines",
     customSubtitle: "When the maker's spare no longer exists",
     customDetails: [
-      'Replacement nipples for older boilers, dryers and cleaning machines, made from a worn sample.',
-      'Heavy-wall nipples for steam lines.',
-      'Mixed-thread nipples, with BSPT on one end and NPT on the other, for imported equipment.',
-      'Extra-long barrel nipples for deep tank and boiler connections.',
-      'Spares-kit assortments of the sizes that fail first.'
     ],
-    completeLineText: 'We also supply SS and MS couplings, flanges, pipes and tubes, sheets and plates, perforated sheets for dryers and sieves, expanded mesh for machine guards, and laser cutting, fabrication and powder coating. One enquiry for the whole repair list.',
     industries: [
       { name: 'Chilli Cleaning & Cold Storage', desc: 'Steam sterilisation, grinding line dust control, wash-downs and cold store facilities.' },
       { name: 'Tobacco Threshing & Redrying', desc: 'Green leaf threshing, high-pressure steam boiler lines, humidification circuits.' },
@@ -508,30 +401,12 @@ export const andhraPradeshData = {
       { name: 'Regional Hardware Stockists', desc: 'Wholesale suppliers serving Guntur, Prakasam and Palnadu districts.' }
     ],
     whySunrise: [
-      'Steam-rated and food-adjacent stainless from one supplier.',
-      'Plain talk on ammonia and material limits.',
-      'Sample-based custom machining.',
-      'Dealer assortments and reliable reorders.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest lead times on a long haul.'
     ],
-    deliverySteps: [
-      'Send your size list, drawing or sample.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack.',
-      'Dispatched by road freight via Pune, Solapur and Hyderabad.'
-    ],
+    route: 'Dispatched by road freight via Pune, Solapur and Hyderabad.',
     faqs: [
-      { q: 'Which nipple for tobacco-redrying boilers?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
-      { q: 'Can I use brass nipples on ammonia chilli cold-store lines?', a: 'No. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer\'s specification.' },
       { q: 'Which nipple for humidification lines in spinning mills?', a: 'SS 304 or brass, which resist rust better than mild steel in damp air.' },
       { q: 'Does chilli or leaf dust damage threads?', a: 'It clogs them and wears them. Clean before fitting, and store spares sealed.' },
-      { q: 'Can you copy an old boiler nipple from a sample?', a: 'Yes, from a worn sample or measured sketch.' },
-      { q: 'Can you deliver before the season starts?', a: 'Tell us the date and list, and we\'ll say honestly whether we can meet it.' },
-      { q: 'Do you supply dealers in Guntur?', a: 'Yes. Send your top sizes and volumes for dealer wholesale discounts.' },
-      { q: 'Do you deliver to Tenali, Narasaraopet and Ponnur?', a: 'Yes. We deliver across Guntur district.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, full matching fittings and flanges are available.' },
-      { q: 'What is your minimum order?', a: 'Contact us for MOQ and quotation based on your size list.' }
+      { q: 'Do you deliver to Tenali, Narasaraopet and Ponnur?', a: 'Yes. We deliver across Guntur district.' }
     ],
     ctaHeadline: 'Guntur, Tenali, Narasaraopet, Ponnur, Chilakaluripet: Send Your Sample or Size List',
     ctaSub: "We'll tell you whether we can match it, and what it'll cost.",
@@ -543,6 +418,7 @@ export const andhraPradeshData = {
   },
 
   'rajahmundry-kakinada': {
+    bulk: bulk['rajahmundry-kakinada'],
     slug: 'rajahmundry-kakinada',
     name: 'Rajahmundry–Kakinada',
     stateName: 'Andhra Pradesh',
@@ -568,13 +444,12 @@ export const andhraPradeshData = {
     whyTitle: 'Fertiliser, Gas, Ports, Prawns and Paper on One Delta',
     whySubtitle: 'Why this delta buys nipples for ammonia, brine and monsoon',
     whyParagraphs: [
-      "Kakinada's industrial heart is its fertiliser and chemical complex. Large plants make urea, ammonia and complex fertilisers, and a coastal port system moves the raw materials and the product. The Kakinada SEZ adds pharma, chemical and engineering projects, and gas from the Krishna–Godavari basin supports power, fertiliser feedstock and city supplies. The same coast is India's aquaculture capital: shrimp farms, hatcheries, feed mills, processing plants, ice plants and cold stores line the delta, and seafood exporters ship from Kakinada's port.",
+      "Kakinada's industrial heart is its fertiliser and chemical complex. Large plants make complex fertilisers, and a coastal port system moves the raw materials and the product. The Kakinada SEZ adds pharma, chemical and engineering projects, and gas from the Krishna–Godavari basin supports power and city supplies. The same coast is one of India's main aquaculture belts: shrimp farms, hatcheries, feed mills, processing plants, ice plants and cold stores line the delta, and seafood exporters ship from Kakinada's port.",
       "Rajahmundry and its neighbours run a different set of plants. A large paper mill on the Godavari consumes steam, water and process chemicals in volume. Rice mills and oil-palm crushing units process the delta's crops. Peddapuram, Samalkot and Mandapeta add engineering, sugar and agro-units. And every twelve years the Godavari Pushkaralu brings tens of millions of pilgrims to Rajahmundry's ghats, the next expected in 2027, which is already driving hotel, water-supply and infrastructure work.",
       "The delta is salt-laden, humid and cyclone-exposed, and its refrigeration is mostly ammonia."
     ],
     rangeTitle: 'The SS Nipples Rajahmundry–Kakinada Buyers Order',
     rangeSubtitle: 'Matched to fertiliser, gas, port, aqua and paper-mill lines',
-    snapshotTitle: 'What We Typically Recommend for This Delta',
     snapshotTable: [
       { app: 'Fertiliser-plant water, steam and instrument lines', grade: 'SS 304 / 316', wall: 'Sch 40 / 80', type: 'Hex, close', thread: 'BSPT / NPT', note: 'See ammonia note below' },
       { app: 'Port-side and outdoor coastal piping', grade: 'SS 316 / 316L', wall: 'Sch 40 / 80', type: 'Hex, barrel', thread: 'BSPT', note: 'Salt air and monsoon' },
@@ -586,12 +461,11 @@ export const andhraPradeshData = {
       { app: 'Hotel and pilgrim-facility plumbing', grade: 'SS 304', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT', note: 'Hidden joints' }
     ],
     snapshotNote: "Ammonia refrigeration and fertiliser-plant ammonia lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your process designer's specification. Typical selections only. Pressure class, temperature and code compliance are set by your design engineer.",
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for fertiliser, seafood and paper-mill buyers',
     questions: [
       { num: '01', title: 'Is it an ammonia or gas line?', text: 'Never use brass or copper alloys on ammonia. Gas and ammonia systems follow your process designer\'s specification, and we supply to it.' },
       { num: '02', title: 'Is it outdoors or in salty air?', text: 'Anything outdoors on the Kakinada coast faces salt, humidity and monsoon. Choose 316 or 316L. Standard 304 can stain and pit within a season.' },
-      { num: '03', title: "What's in the line?", text: "Brine, steam, process chemicals and wash-down each call for a particular grade. Name the fluid, concentration and temperature, and we'll say honestly if a duty needs more than we supply." },
+      { num: '03', title: "What's in the line?", text: "Gas, brine, paper-mill liquor and river water need separate answers. Tell us which one and how hot it gets." },
       { num: '04', title: 'When is the shutdown or event?', text: "Fertiliser overhauls and the Pushkaralu run to fixed dates. Send the list early, and we'll say honestly what we can meet." }
     ],
     materialTitle: "SS 316L, 316, 304, Brass or MS in the Delta's Salt Air",
@@ -607,35 +481,22 @@ export const andhraPradeshData = {
     conditionsTitle: 'What Salt, Brine and Cyclone Seasons Do to Metal',
     conditionsSubtitle: 'Five realities of the Godavari coast',
     conditions: [
-      { title: 'Chloride pitting', text: 'Salt air and brine attack the protective film on stainless. 304 can stain and pit. 316 and 316L resist this far better.' },
-      { title: 'Cyclone season', text: 'Storms can bring wind, salt and flooding between October and December. Secure lines, and check threads after a storm.' },
-      { title: 'Wash-down and brine in seafood plants', text: 'Constant cleaning stresses every joint. Choose smooth finishes and corrosion-resistant grades.' },
+      { title: 'Chloride pitting', text: "Shrimp brine dries to salt on the outside of the fitting. Rinse with fresh water at the end of each shift, even on 316." },
+      { title: 'Cyclone season', text: "The Godavari mouth has taken many storms, including the 1996 Konaseema cyclone. Fix small lines firmly and keep spare caps ready for broken branches." },
+      { title: 'Wash-down and brine in seafood plants', text: "Peeling and grading halls are hosed down several times a day. A smooth 316 hose nipple with a good clamp lasts longer than a cheap barb." },
       { title: 'Ammonia everywhere', text: 'Fertiliser plants, ice plants and cold stores all use ammonia. Check every line against your designer\'s specification.' },
       { title: 'Event and shutdown deadlines', text: 'Overhauls and the Pushkaralu run to fixed dates. Missing small parts delay work.' }
     ],
     fittingTipsTitle: 'Fitting Stainless Nipples on the Delta',
     fittingTipsSubtitle: 'Habits that extend life in salt air and wet',
     fittingTips: [
-      "Seal every thread fully with a suitable tape or paste, so salt water can't creep in.",
-      'Use only the materials your designer allows on ammonia and gas lines.',
-      "Use anti-seize on stainless threads you'll open for inspection.",
-      "Don't over-tighten. Stainless can gall, and damaged threads trap salt.",
-      'Keep carbon-steel tools away from stainless surfaces.',
-      'Rinse and dry exposed joints after installation if salt spray is likely.',
-      'Inspect on a schedule for rust streaks, weeping and salt crust.'
     ],
     customTitle: 'Special Nipples for Godavari Plants and Contractors',
     customSubtitle: 'When imported equipment brings its own thread',
     customDetails: [
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported plant and cold-chain equipment.',
-      'Replacement nipples for older plant equipment, made from a worn sample.',
-      'Heavy-wall nipples for steam lines.',
-      'Extra-long barrel nipples for deep tank and pump connections.',
-      'Turnaround kits of the sizes you use most.'
     ],
-    completeLineText: "We also supply SS couplings, SS flanges, seamless, welded and EFW pipes and tubes, sheets and plates, perforated sheets for drainage and screens, and powder coating and PVD coating for parts that can't be stainless. One enquiry covers the whole job.",
     industries: [
-      { name: 'Fertiliser & Chemical Complexes', desc: 'Urea, ammonia synthesis loops, process steam and cooling circuits at Kakinada.' },
+      { name: 'Fertiliser & Chemical Complexes', desc: 'Complex-fertiliser plants, process steam and cooling circuits at Kakinada.' },
       { name: 'KG Basin Gas-Handling & Terminals', desc: 'Offshore gas receipt terminals, deep-water port utilities, petrochemical handling.' },
       { name: 'Shrimp Processing & Hatcheries', desc: 'Seawater filtration, brine washing lines, pellet conditioning extruders.' },
       { name: 'Seafood Export Cold Chains', desc: 'IQF freezers, flake ice plants and refrigerated cold storage facilities.' },
@@ -644,30 +505,12 @@ export const andhraPradeshData = {
       { name: 'Godavari Pushkaralu Infrastructure', desc: 'Hotels, municipal water schemes, and pilgrim facilitation piping.' }
     ],
     whySunrise: [
-      "Grade advice, not just a price. We'll tell you when 316L is worth it.",
-      '316, 316L and 304 nipples from one supplier.',
-      'Plain talk on ammonia and gas material limits.',
-      'Custom machining for imported equipment threads.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest lead times on a long haul.'
     ],
-    deliverySteps: [
-      'Send your specification, size list or sample, with the environment, fluid and the date you need the parts.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack for wet, coastal conditions.',
-      'Dispatched by road freight via Hyderabad and the coastal highway.'
-    ],
+    route: 'Dispatched by road freight via Hyderabad and the coastal highway.',
     faqs: [
-      { q: 'Can I use brass nipples on ammonia lines?', a: 'No. Brass and copper alloys are not suitable for ammonia. Follow your process designer\'s specification.' },
-      { q: 'Is 304 stainless good enough on the Kakinada coast?', a: 'Indoors and sheltered, yes. Outdoors or in salty air, use 316 or 316L.' },
       { q: 'Which nipple for shrimp-processing and brine lines?', a: 'SS 316 or 304 depending on brine exposure and cleaning chemicals. Tell us the duty.' },
-      { q: 'Which nipple for paper-mill steam lines?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
-      { q: 'Can you deliver before our shutdown or the Pushkaralu?', a: 'Tell us the date and list, and we\'ll say honestly whether we can meet it.' },
       { q: 'Can you pack for monsoon and cyclone-season delivery?', a: 'Yes. We use heavy water-barrier packaging and protected thread caps.' },
-      { q: 'Can you make mixed-thread nipples for imported equipment?', a: 'Yes, turned to drawing or sample on CNC machines.' },
-      { q: 'Do you deliver to Samalkot, Peddapuram and Amalapuram?', a: 'Yes. We deliver across the Godavari districts.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, complete matching piping products from one manufacturer.' },
-      { q: 'What is your minimum order?', a: 'Contact us with your bill of quantities for direct pricing.' }
+      { q: 'Do you deliver to Samalkot, Peddapuram and Amalapuram?', a: 'Yes. We deliver across the Godavari districts.' }
     ],
     ctaHeadline: 'Rajahmundry, Kakinada, Samalkot, Peddapuram, Amalapuram: Tell Us the Environment',
     ctaSub: "We'll tell you which grade it needs.",
@@ -679,6 +522,7 @@ export const andhraPradeshData = {
   },
 
   'nellore-krishnapatnam': {
+    bulk: bulk['nellore-krishnapatnam'],
     slug: 'nellore-krishnapatnam',
     name: 'Nellore–Krishnapatnam',
     stateName: 'Andhra Pradesh',
@@ -710,7 +554,6 @@ export const andhraPradeshData = {
     ],
     rangeTitle: 'The SS Nipples Nellore–Krishnapatnam Buyers Order',
     rangeSubtitle: 'Matched to port, power, aqua and rice-mill lines',
-    snapshotTitle: 'What We Typically Recommend for This Coast',
     snapshotTable: [
       { app: 'Port-side and outdoor piping', grade: 'SS 316 / 316L', wall: 'Sch 40 / 80', type: 'Hex, barrel', thread: 'BSPT / NPT', note: 'Salt air, spray and cyclones' },
       { app: 'Power-plant seawater-cooling and instrument lines', grade: 'SS 316L', wall: 'Sch 40 / 80', type: 'Hex, close', thread: 'BSPT / NPT', note: 'Chloride resistance; confirm fluid' },
@@ -722,13 +565,12 @@ export const andhraPradeshData = {
       { app: 'Naidupeta and Gudur plant utilities', grade: 'SS 304 / MS', wall: 'Sch 40', type: 'Hex, close', thread: 'BSPT', note: 'Cooling water and air' }
     ],
     snapshotNote: "Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer's specification. Typical selections only. Pressure class, temperature and code compliance are set by your design engineer.",
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for port, power, aqua and mill buyers',
     questions: [
       { num: '01', title: 'Is it outdoors or touching seawater?', text: 'Port and seawater lines face salt, brine and wind-borne spray. Choose 316 or 316L. For permanently immersed or hot seawater service, ask your engineer whether a higher alloy is needed.' },
       { num: '02', title: 'Is it in ash or coal dust?', text: 'Ash slurry is abrasive and wears fittings from inside. Choose a sturdy wall and inspect on a schedule.' },
       { num: '03', title: 'Is it a refrigeration line?', text: 'Ice plants and cold stores often use ammonia. Never use brass or copper alloys on ammonia. Follow your refrigeration designer\'s specification.' },
-      { num: '04', title: 'When is the shutdown or project date?', text: "Parts must be on site before the window opens. Send the full list and date, and we'll say honestly what we can meet." }
+      { num: '04', title: 'When is the shutdown or project date?', text: "Coastal power stations plan outages around the grid, and hatcheries plan around the crop. Give us the date that cannot move." }
     ],
     materialTitle: "SS 316L, 316, 304, Brass or MS in Nellore's Salt Air",
     materialSubtitle: 'Seawater corrosion and abrasive slurry material selection',
@@ -743,33 +585,20 @@ export const andhraPradeshData = {
     conditionsTitle: 'What Salt, Cyclones and Ash Do to Metal',
     conditionsSubtitle: 'Five realities of the Nellore coast',
     conditions: [
-      { title: 'Chloride pitting', text: 'Salt air and seawater attack the protective film on stainless. 304 can stain and pit. 316 and 316L resist this far better.' },
-      { title: 'Cyclone season', text: 'Storms between October and December bring wind, salt and flooding, and this coast has been hit before. Secure lines, and check threads after a storm.' },
+      { title: 'Chloride pitting', text: "Intake screens, hatcheries and port cranes all stand in sea air. If a joint is wet and salty by turns, 304 is a short-term answer." },
+      { title: 'Cyclone season', text: "Storms often arrive with the northeast rains in November. Drain and cap lines that are not in use, so that salt water does not sit in them." },
       { title: 'Abrasive ash and coal dust', text: 'Power-plant dust and slurry wear fittings. Wipe clean before assembly, and inspect often.' },
       { title: 'Aqua-farm wash-down and aeration', text: 'Brine and constant water use stress every joint. Choose smooth finishes and corrosion-resistant grades.' },
-      { title: 'Very long supply lines', text: 'Nellore is far from Ahmedabad. Send complete lists and dates so we can consolidate dispatch.' }
+      { title: 'Very long supply lines', text: "Chennai is much nearer than Ahmedabad for a one-off part. Use us for planned lots, special threads and full project lists." }
     ],
     fittingTipsTitle: 'Fitting Stainless Nipples on the Nellore Coast',
     fittingTipsSubtitle: 'Habits that extend life in salt, ash and wet',
     fittingTips: [
-      "Seal every thread fully with a suitable tape or paste, so salt water can't creep in.",
-      'Use a high-temperature sealant on steam lines, and anti-seize on stainless threads.',
-      "Don't over-tighten. Stainless can gall, and damaged threads trap salt.",
-      'Keep carbon-steel tools away from stainless surfaces.',
-      'Use only the materials your designer allows on ammonia lines.',
-      'Rinse and dry exposed joints after installation if salt spray is likely.',
-      'Inspect on a schedule for rust streaks, weeping and salt crust.'
     ],
     customTitle: 'Special Nipples for Nellore Plants and Contractors',
     customSubtitle: 'When imported equipment brings its own thread',
     customDetails: [
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported plant and cold-chain equipment.',
-      'Replacement nipples for older plant equipment, made from a worn sample.',
-      'Heavy-wall nipples for steam lines.',
-      'Extra-long barrel nipples for deep tank and pump connections.',
-      'Overhaul kits of the sizes you use most.'
     ],
-    completeLineText: "We also supply SS couplings, SS flanges, seamless, welded and EFW pipes and tubes, sheets and plates, perforated sheets for drainage and screens, and powder coating and PVD coating for parts that can't be stainless. One enquiry covers the whole job.",
     industries: [
       { name: 'Krishnapatnam Port & Logistics', desc: 'Container berths, coal handling cranes, bulk conveyors and marine utility hookups.' },
       { name: 'Thermal Power Plants (Muthukur)', desc: 'Seawater intake, boiler feedwater, turbine steam lines, ash slurry disposal.' },
@@ -780,30 +609,12 @@ export const andhraPradeshData = {
       { name: 'South Coastal Hardware Stockists', desc: 'Distributors and engineering stockists across Nellore, Tirupati and Prakasam.' }
     ],
     whySunrise: [
-      "Grade advice, not just a price. We'll tell you when 316L is worth it.",
-      '316, 316L and 304 nipples from one supplier.',
-      'Plain talk on ammonia and material limits.',
-      'Custom machining for imported equipment threads.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest lead times on a very long haul.'
     ],
-    deliverySteps: [
-      'Send your specification, size list or sample, with the environment, fluid and the date you need the parts.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack for wet, coastal conditions.',
-      'Dispatched by road freight via Hyderabad or Bengaluru and the national-highway corridor.'
-    ],
+    route: 'Dispatched by road freight via Hyderabad or Bengaluru and the national-highway corridor.',
     faqs: [
-      { q: 'Is 304 stainless good enough near Krishnapatnam?', a: 'Sheltered indoors, yes. Outdoors or in salty air, use 316 or 316L.' },
       { q: 'Which nipple for seawater-cooling lines?', a: 'SS 316L as a starting point. For permanently immersed or hot seawater service, ask your engineer whether a higher alloy is needed.' },
-      { q: 'Can I use brass nipples on ammonia ice-plant lines?', a: 'No. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer\'s specification.' },
-      { q: 'Do nipples wear in ash lines?', a: 'Yes. Ash slurry is abrasive. Inspect and replace on a schedule.' },
-      { q: 'Can you supply Schedule 80 nipples for steam?', a: 'Yes. Schedule 80 nipples in SS 304 and SS 316 are standard production items.' },
       { q: 'Can you pack for cyclone-season delivery?', a: 'Yes. Moisture-barrier wrapping and sealed boxes prevent water damage.' },
-      { q: 'Can you make mixed-thread nipples for imported equipment?', a: 'Yes, CNC machined to drawings or physical samples.' },
-      { q: 'Do you deliver to Naidupeta, Gudur and Kavali?', a: 'Yes. We deliver across Nellore district.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, full piping products supplied in one shipment.' },
-      { q: 'What is your minimum order?', a: 'Contact us for factory quote and MOQ details.' }
+      { q: 'Do you deliver to Naidupeta, Gudur and Kavali?', a: 'Yes. We deliver across Nellore district.' }
     ],
     ctaHeadline: 'Nellore, Krishnapatnam, Naidupeta, Gudur, Kavali: Tell Us the Environment',
     ctaSub: "We'll tell you which grade it needs.",
@@ -815,6 +626,7 @@ export const andhraPradeshData = {
   },
 
   'tirupati-sri-city': {
+    bulk: bulk['tirupati-sri-city'],
     slug: 'tirupati-sri-city',
     name: 'Tirupati–Sri City',
     stateName: 'Andhra Pradesh',
@@ -846,7 +658,6 @@ export const andhraPradeshData = {
     ],
     rangeTitle: 'The SS Nipples Tirupati–Sri City Buyers Order',
     rangeSubtitle: 'Matched to kitchens, hospitals, factories and pulp lines',
-    snapshotTitle: 'What We Typically Recommend for This District',
     snapshotTable: [
       { app: 'Temple and pilgrim-kitchen steam and hot-water lines', grade: 'SS 304, Sch 80', wall: 'Sch 80', type: 'Barrel, hex', thread: 'BSPT', note: 'High-temperature sealant; confirm duty' },
       { app: 'Dish-washing and wash-down points', grade: 'SS 304', wall: 'Sch 40', type: 'Hose, hex', thread: 'BSPT', note: 'Daily, heavy use' },
@@ -859,12 +670,11 @@ export const andhraPradeshData = {
       { app: 'Imported equipment', grade: 'Custom threads', wall: 'Sch 40 / 80', type: 'Machined to drawing', thread: 'NPT / Metric', note: 'Send photo or part number' }
     ],
     snapshotNote: 'Typical selections only. Confirm duty conditions and thread specifications with your project engineers.',
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for kitchen, factory and pulp-line buyers',
     questions: [
       { num: '01', title: 'How heavy is the daily use?', text: 'Pilgrim kitchens run steam and hot water for many hours, every day. Choose a heavier wall for steam, stainless for hidden joints and clean threads for fittings that open often.' },
       { num: '02', title: 'Do you have the full size list?', text: "New factories and hospital wings buy dozens of sizes at once. Send the list from your piping drawing, and we'll quote it as one order and one dispatch." },
-      { num: '03', title: 'What does the imported equipment need?', text: 'Production lines imported for new plants often use NPT or other threads, while site pipework is BSPT. They don\'t interchange. Send a photo or part number.' },
+      { num: '03', title: 'What does the imported equipment need?', text: "Japanese, Korean and European machines stand side by side in Sri City. Expect metric, NPT and BSPP ports, and list them by machine." },
       { num: '04', title: 'When is the peak or the commissioning date?', text: "Pilgrim peaks, the mango season and plant start-ups run to dates. Tell us yours, and we'll plan backward from it." }
     ],
     materialTitle: 'SS 304, SS 316, MS or Brass for Tirupati–Sri City Uses',
@@ -883,29 +693,17 @@ export const andhraPradeshData = {
       { title: 'Constant wet work', text: 'Kitchens and dish-washing lines run all day. Fittings that open and close often need clean threads and anti-seize.' },
       { title: 'Commissioning deadlines', text: 'New factories have fixed start dates and little slack. Send complete lists early.' },
       { title: 'Mango season', text: 'Fruit-pulp units run hard from the start of the season. A steam failure then is costly. Order spares before it begins.' },
-      { title: 'A long haul from Ahmedabad', text: 'Tirupati is among our longer routes. Send complete lists and dates so we can consolidate dispatch.' }
+      { title: 'A long haul from Ahmedabad', text: "Temple-town roads fill up on festival days. Give a delivery window that avoids Brahmotsavam, and name one person who can receive the goods." }
     ],
     fittingTipsTitle: 'Fitting Nipples in Kitchens, Plant Rooms and New Factories',
     fittingTipsSubtitle: 'Habits that save callbacks',
     fittingTips: [
-      'Use a high-temperature sealant on steam lines, and a food-safe compound on food-adjacent lines.',
-      'Use anti-seize on stainless threads you open for cleaning.',
-      'Don\'t over-tighten. Heat adds stress, and stainless can gall.',
-      'Wipe off machining oil before commissioning clean utilities, and flush.',
-      'Pressure-test every loop before it goes live and before closing walls.',
-      'Check every thread type against the equipment before bulk assembly.',
-      'Label thread types on mixed BSPT and NPT lines.'
+      'Check every thread type against the equipment before bulk assembly.'
     ],
     customTitle: "Special Nipples for Sri City's Imported Machines",
     customSubtitle: 'When the machine arrived with its own thread',
     customDetails: [
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported production and process equipment.',
-      'Matched sets for identical production lines.',
-      'Replacement nipples for older kitchen and plant equipment, made from a worn sample.',
-      'Extra-long barrel nipples for deep tank and jacket connections.',
-      'Pilot batches before a plant is commissioned.'
     ],
-    completeLineText: 'We also supply SS couplings, SS flanges, seamless, welded and EFW pipes and tubes, sheets and plates for tanks and covers, perforated sheets, and laser cutting, fabrication and powder coating. A new project can place one enquiry for the whole utility package.',
     industries: [
       { name: 'Temple Kitchens & Canteens', desc: 'Prasadam preparation, massive steam kettles, boiling lines, dish-wash stations.' },
       { name: 'Hotels, Lodges & Hospitals', desc: 'Central hot water circuits, medical plant rooms, institutional building services.' },
@@ -916,30 +714,13 @@ export const andhraPradeshData = {
       { name: 'Tirupati & Chittoor Dealers', desc: 'Hardware stockists supplying temple trusts, builders and industrial plants.' }
     ],
     whySunrise: [
-      'Full-list quotes for new plants and hospital projects.',
-      'Steam-rated and food-adjacent stainless from one supplier.',
-      'Custom machining for imported equipment.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest advice, including when a sanitary fitting is the right answer, not a nipple.',
-      'Honest lead times on a long haul.'
+      'Full-list quotes for new plants and hospital projects.'
     ],
-    deliverySteps: [
-      'Send your size list, drawing or sample, with quantity and the date you need the parts.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack.',
-      'Dispatched by road freight via Pune and Bengaluru, then on to Chittoor and Tirupati.'
-    ],
+    route: 'Dispatched by road freight via Pune and Bengaluru, then on to Chittoor and Tirupati.',
     faqs: [
-      { q: 'Which nipple for pilgrim-kitchen steam lines?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
       { q: 'Why stainless for hotel and hospital plumbing?', a: 'Hidden joints are costly to reach. Stainless lasts longer and stays clean.' },
       { q: 'Can you make nipples for imported production lines at Sri City?', a: 'Yes, from a drawing or sample.' },
-      { q: 'Can you quote a full size list for a new plant or hospital wing?', a: 'Yes. Send the list for one quote.' },
-      { q: 'Which nipple for mango-pulp steam lines?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
-      { q: 'Can you deliver before the pilgrim season or our commissioning date?', a: 'Tell us the date and list, and we\'ll say honestly whether we can meet it.' },
-      { q: 'Do you supply dealers in Tirupati?', a: 'Yes. Send your top sizes and volumes for dealer pricing.' },
-      { q: 'Do you deliver to Renigunta, Tada and Chittoor?', a: 'Yes. We deliver across Tirupati and Chittoor districts.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, full utility piping packages from one source.' },
-      { q: 'What is your minimum order?', a: 'Contact us for order quantity details and direct quotes.' }
+      { q: 'Do you deliver to Renigunta, Tada and Chittoor?', a: 'Yes. We deliver across Tirupati and Chittoor districts.' }
     ],
     ctaHeadline: 'Tirupati, Renigunta, Sri City, Tada, Chittoor: Send Your Size List',
     ctaSub: "Tell us your date, and we'll plan backward from it.",
@@ -951,6 +732,7 @@ export const andhraPradeshData = {
   },
 
   kurnool: {
+    bulk: bulk.kurnool,
     slug: 'kurnool',
     name: 'Kurnool',
     stateName: 'Andhra Pradesh',
@@ -976,12 +758,11 @@ export const andhraPradeshData = {
     whyTitle: 'Sun, Wind, Limestone and Cotton in a Dry District',
     whySubtitle: 'Why Kurnool buys nipples for heat, dust and water that must not leak',
     whyParagraphs: [
-      "Kurnool's economy has three engines. The first is renewable energy. A very large ultra-mega solar park and wind farms across the district generate power at scale, and plant operators run cooling, cleaning-water and transformer systems for them, with maintenance contractors in Orvakal and Panyam. The second is minerals and cement. The Kurnool–Nandyal limestone belt feeds cement plants, with crushers, kilns, grinding mills and packing lines that run on compressed air and cooling water. The third is agriculture. Cotton feeds ginning and spinning mills at Kurnool, Adoni and Yemmiganur, groundnut feeds oil mills, and rice, chilli and onion trading and processing fill the market towns. Nandyal is also a trading and tobacco centre. The Orvakal industrial hub, with its planned airport, is attracting new factories.",
+      "Kurnool's economy has three engines. The first is renewable energy. A very large ultra-mega solar park and wind farms across the district generate power at scale, and plant operators run cooling, cleaning-water and transformer systems for them, with maintenance contractors in Orvakal and Panyam. The second is minerals and cement. The Kurnool–Nandyal limestone belt feeds cement plants, with crushers, kilns, grinding mills and packing lines that run on compressed air and cooling water. The third is agriculture. Cotton feeds ginning and spinning mills at Kurnool, Adoni and Yemmiganur, groundnut feeds oil mills, and rice, chilli and onion trading and processing fill the market towns. Nandyal is also a trading and tobacco centre. The Orvakal industrial hub, with an airport open since 2021, is attracting new factories.",
       "Water is scarce here, and the Tungabhadra's occasional floods are a reminder of the opposite risk. Plants that depend on borewells and tanker water want fittings that don't weep."
     ],
     rangeTitle: 'The Nipples Kurnool Buyers Order',
     rangeSubtitle: 'Matched to solar-park water, cement-plant air, mills and agro-processing',
-    snapshotTitle: 'What We Typically Recommend for Kurnool Uses',
     snapshotTable: [
       { app: 'Solar-park module-cleaning water and utilities', grade: 'SS 304 / brass', wall: 'Sch 40', type: 'Hex, hose', thread: 'BSPT', note: 'Dust, heat and hard water' },
       { app: 'Transformer and substation cooling', grade: 'SS 304', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT', note: 'Heat' },
@@ -994,13 +775,11 @@ export const andhraPradeshData = {
       { app: 'Older-machine spares', grade: 'Custom', wall: 'Sch 40 / 80', type: 'Machined to sample', thread: 'BSPT / NPT', note: 'Match thread and length' }
     ],
     snapshotNote: 'Typical selections only. Confirm duty conditions and pressure ratings with your plant engineer.',
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for energy, cement and mill buyers',
     questions: [
       { num: '01', title: 'Is water scarce at your site?', text: "Solar parks and plants here often run on borewells and tanker water. A weeping fitting wastes what you've paid to bring in. Choose stainless for lines that stay wet, and fit them carefully." },
       { num: '02', title: 'How much dust?', text: 'Cement dust, cotton lint and desert dust get into threads. Clean threads before fitting, and fit filters and drains in air lines.' },
-      { num: '03', title: 'Is it steam, hot oil or hot water?', text: 'Steam lines need a heavier wall and a high-temperature sealant. Send the figures, and ask your engineer to confirm what a threaded joint may carry.' },
-      { num: '04', title: 'Are you buying for resale?', text: 'Dealers should send top sizes and monthly volumes so we can quote assortments.' }
+      { num: '03', title: 'Is it steam, hot oil or hot water?', text: "Groundnut-oil mills need steam and hot oil together, while solar sites need plain water. Say which, because the grades differ." }
     ],
     materialTitle: 'SS 304, MS, Brass or SS 316 for Kurnool Uses',
     materialSubtitle: 'Hard water scale and desert heat resistance comparison',
@@ -1014,33 +793,22 @@ export const andhraPradeshData = {
     conditionsTitle: "What Kurnool's Heat, Dust and Droughts Demand",
     conditionsSubtitle: 'Five realities of a dry, sun-baked district',
     conditions: [
-      { title: 'Heat above 44 degrees', text: 'Summer heat expands pipework and bakes sealants. Use sealants rated for the temperature and re-check joints after hot spells.' },
+      { title: 'Heat above 44 degrees', text: "Bare rock and solar fields around Orvakal get fiercely hot. Black pipe on the ground can run far above air temperature, so allow for movement." },
       { title: 'Scarce water', text: 'Plants treat water as an input to manage. Leaks cost money and capacity.' },
-      { title: 'Fine dust', text: 'Cement, cotton and desert dust clog threads and air lines. Clean before assembly, and fit filters.' },
+      { title: 'Fine dust', text: "Cement dust sets when it meets water, and cotton lint clogs air drops. Fit drains and filters before you blame the nipple." },
       { title: 'Occasional floods', text: 'The Tungabhadra and the Hundri can flood low-lying areas. Stainless and sealed threads recover better. Flush and dry afterwards.' },
-      { title: 'A long haul from Ahmedabad', text: 'Kurnool is far from Ahmedabad. Send complete lists and dates so we can consolidate dispatch.' }
+      { title: 'A long haul from Ahmedabad', text: "Solar and cement sites lie well outside the city. Add the site pin, contact and unloading help to the order to avoid a second trip." }
     ],
     fittingTipsTitle: 'Fitting Nipples in Heat, Dust and Dry Plants',
     fittingTipsSubtitle: 'Habits for maintenance teams',
     fittingTips: [
-      'Use a high-temperature sealant on steam lines, and anti-seize on stainless threads.',
-      'Don\'t over-tighten. Heat adds stress to tapered threads.',
-      'Clean threads before every assembly, especially in dusty areas.',
       'Fit filters and drain points in compressed-air lines.',
-      'Leak-hunt water and air lines regularly. Small leaks add up.',
-      'Allow for expansion with supports or flexible sections.',
-      'Label thread types on mixed BSPT and NPT lines.'
+      'Leak-hunt water and air lines regularly. Small leaks add up.'
     ],
     customTitle: "Special Nipples for Kurnool's Plants and Older Machines",
     customSubtitle: "When the maker's spare no longer exists",
     customDetails: [
-      'Replacement nipples for older mill, kiln and gin machinery, made from a worn sample.',
-      'Heavy-wall nipples for steam and hydraulic lines.',
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported equipment.',
-      'Extra-long barrel nipples for deep tank connections.',
-      'Spares-kit assortments of the sizes that fail first.'
     ],
-    completeLineText: 'We also supply SS and MS couplings, flanges, pipes and tubes, sheets and plates, perforated sheets, and laser cutting, fabrication and powder coating. One enquiry for the whole job.',
     industries: [
       { name: 'Ultra-Mega Solar & Wind Projects', desc: 'Solar panel wash water loops, inverter transformer cooling, substation utilities.' },
       { name: 'Kurnool–Nandyal Cement Plants', desc: 'Kiln shell cooling water, crusher compressed air, bagging machine pneumatics.' },
@@ -1051,30 +819,12 @@ export const andhraPradeshData = {
       { name: 'Rayalaseema Regional Dealers', desc: 'Hardware stockists supplying Kurnool, Nandyal, and north Karnataka borders.' }
     ],
     whySunrise: [
-      'Rugged MS, stainless and brass nipples from one supplier.',
-      'Straight pricing and honest grade advice.',
-      'Sample-based custom machining.',
-      'Dealer assortments and reliable reorders.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest lead times on a long haul.'
     ],
-    deliverySteps: [
-      'Send your size list, drawing or sample.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack.',
-      'Dispatched by road freight via Pune, Solapur and Hyderabad.'
-    ],
+    route: 'Dispatched by road freight via Pune, Solapur and Hyderabad.',
     faqs: [
       { q: 'Which nipple for solar-park cleaning-water lines?', a: 'SS 304 or brass, with sealed threads. Hard water and heat call for care.' },
-      { q: 'Which nipple for cement-plant compressed air?', a: 'MS or brass for dry lines, with filters and drains. Stainless lasts longer where condensate collects.' },
-      { q: 'Which nipple for groundnut-oil and rice-mill steam lines?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
-      { q: 'Can you copy an old nipple from a sample?', a: 'Yes, from a worn sample or measured sketch.' },
-      { q: 'Does dust damage threads?', a: 'Fine dust wears them and causes leaks. Clean before fitting, and store spares sealed.' },
       { q: 'Do you supply dealers in Kurnool?', a: 'Yes. Send your top sizes and volumes for dealer wholesale discounts.' },
-      { q: 'Do you deliver to Orvakal, Nandyal and Adoni?', a: 'Yes. We deliver across Kurnool and Nandyal districts.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, full matching fittings and flanges from stock.' },
-      { q: 'Can you make mixed-thread nipples?', a: 'Yes, as custom parts turned to drawing.' },
-      { q: 'What is your minimum order?', a: 'Contact us with your bill of quantities for direct quotations.' }
+      { q: 'Do you deliver to Orvakal, Nandyal and Adoni?', a: 'Yes. We deliver across Kurnool and Nandyal districts.' }
     ],
     ctaHeadline: 'Kurnool, Orvakal, Nandyal, Panyam, Adoni: Send Your Sample or Size List',
     ctaSub: "We'll tell you whether we can match it, and what it'll cost.",
@@ -1086,6 +836,7 @@ export const andhraPradeshData = {
   },
 
   'anantapur-hindupur': {
+    bulk: bulk['anantapur-hindupur'],
     slug: 'anantapur-hindupur',
     name: 'Anantapur–Hindupur',
     stateName: 'Andhra Pradesh',
@@ -1117,7 +868,6 @@ export const andhraPradeshData = {
     ],
     rangeTitle: 'The SS Nipples Anantapur–Hindupur Buyers Order',
     rangeSubtitle: 'Matched to the car-plant chain, mills, dye houses and wind-and-solar sites',
-    snapshotTitle: 'What We Typically Recommend for This District',
     snapshotTable: [
       { app: 'Car-plant paint-shop DM water and pretreatment', grade: 'SS 304 / 316', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT / NPT', note: 'Avoid rust contamination' },
       { app: 'Press-shop and assembly compressed air', grade: 'SS 304 or brass', wall: 'Sch 40', type: 'Barrel, hex', thread: 'BSPT', note: 'Stainless resists condensate' },
@@ -1130,7 +880,6 @@ export const andhraPradeshData = {
       { app: 'Wind and solar-site utilities', grade: 'SS 304 / brass', wall: 'Sch 40', type: 'Hex, hose', thread: 'BSPT', note: 'Heat, dust and hard water' }
     ],
     snapshotNote: 'Typical selections only. Confirm duty conditions and tolerance grades with your engineering department.',
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for car-plant suppliers, mills and dye houses',
     questions: [
       { num: '01', title: 'Which revision is the drawing?', text: 'Auto buyers work with revision-controlled drawings. Send the revision with your request, so we machine to the right one.' },
@@ -1152,31 +901,22 @@ export const andhraPradeshData = {
     conditions: [
       { title: 'Water scarcity', text: "One of India's driest districts treats every litre as an asset. Recycling systems have many joints, and a leak costs more than the fitting." },
       { title: 'Batch-to-batch consistency', text: "Tier-1 suppliers answer to a carmaker's audits. Batch twelve has to match batch one." },
-      { title: 'Heat above 43 degrees', text: 'Summer heat bakes sealants and loosens joints. Use sealants rated for the temperature.' },
+      { title: 'Heat above 43 degrees', text: "This plateau is among India's driest areas. Rubber washers harden and tape shrinks, so keep a yearly date for replacing seals." },
       { title: 'Dye-house chemistry', text: 'Silk dyeing and finishing use salt and chemicals. Match the grade to the liquor.' },
-      { title: 'A long haul from Ahmedabad', text: 'Anantapur is among our longer routes. Send complete lists and dates so we can consolidate dispatch.' }
+      { title: 'A long haul from Ahmedabad', text: "Plants near Penukonda are closer to Bengaluru than to most Andhra cities. Loads bound for both places can be planned together." }
     ],
     fittingTipsTitle: 'Fitting Nipples on Air, Coolant, Dye and Recycled-Water Lines',
     fittingTipsSubtitle: 'Habits that cut leaks and rework',
     fittingTips: [
-      'Fit drain points at low spots in compressed-air lines.',
-      'Use sealant suited to the fluid. PTFE tape works for air and water, but check compatibility for oils, coolants and chemicals.',
-      'Use anti-seize on stainless threads that will be opened again.',
-      'Don\'t over-tighten. Tapered threads seal by wedging, and stainless can gall.',
       'Leak-hunt recycled-water lines regularly.',
-      'Support long drops. Vibration from compressors and machines loosens joints.',
-      'Label thread types on mixed BSPT and NPT lines.'
+      'Support long drops. Vibration from compressors and machines loosens joints.'
     ],
     customTitle: 'Special Nipples for Penukonda Suppliers and Local Mills',
     customSubtitle: "When a standard part isn't standard enough",
     customDetails: [
-      'Extra-short close nipples for compact automation cells.',
-      'Mixed-thread nipples, with BSPT on one end and NPT on the other, for imported equipment.',
       'Specific hex sizes for fixed tooling.',
-      'Replacement nipples for older mill and foundry equipment, made from a worn sample.',
       'Prototype and repeat batches to a revision-controlled drawing.'
     ],
-    completeLineText: 'We also supply CNC brass and aluminium parts, laser-cut brackets, sheet-metal fabrication, powder coating, SS couplings and flanges, and seamless, welded and EFW pipes. One supplier for the nipple and the parts around it.',
     industries: [
       { name: 'Penukonda Carmaker & Tier-1/2', desc: 'Body shop welding coolant, paint shop pretreatment loops, assembly air drops, powertrain rigs.' },
       { name: 'Hindupur Spinning & Foundries', desc: 'Yarn conditioning steam, humidification headers, cupola furnace cooling circuits.' },
@@ -1187,30 +927,14 @@ export const andhraPradeshData = {
       { name: 'Regional Building Contractors', desc: 'Piping, plumbing, hospital facilities and urban infrastructure expansion.' }
     ],
     whySunrise: [
-      'Consistent threads and dimensions.',
-      'Stainless, MS and brass nipples from one supplier.',
-      'Custom machining to revision-controlled drawings.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest advice on grade for dye and recycled-water lines.',
-      'Honest lead times on a long haul.'
+      'Honest advice on grade for dye and recycled-water lines.'
     ],
-    deliverySteps: [
-      'Send your drawing or size list with revision and quantity.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine the nipples, then inspect them.',
-      'Dispatched by road freight via Pune and Bengaluru, or via Hyderabad, along the national highway.'
-    ],
+    route: 'Dispatched by road freight via Pune and Bengaluru, or via Hyderabad, along the national highway.',
     faqs: [
-      { q: 'Do you supply the same nipple every month?', a: 'Yes. Send annual quantity and rhythm for scheduled dispatch.' },
-      { q: 'Do you machine to revision-controlled drawings?', a: 'Yes. Send the revision with your request.' },
       { q: 'Which nipple for paint-shop DM water?', a: 'SS 304 or 316 depending on the chemistry, to avoid rust contamination.' },
       { q: 'Which grade for silk-dyeing lines?', a: 'SS 316 where salt and chemicals are present.' },
       { q: 'Which nipple for recycled-water lines?', a: 'SS 304, or 316 where chlorides are high. Fit carefully, and leak-hunt regularly.' },
-      { q: 'Can you make mixed-thread nipples?', a: 'Yes, as custom parts turned to drawing.' },
-      { q: 'Can you copy an old nipple from a sample?', a: 'Yes, from a physical sample or dimension sketch.' },
-      { q: 'Do you deliver to Penukonda, Dharmavaram and Tadipatri?', a: 'Yes. We deliver across the Anantapur and Sri Sathya Sai districts.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, comprehensive piping components from one supplier.' },
-      { q: 'What is your minimum order?', a: 'Contact us for sample runs and production batches.' }
+      { q: 'Do you deliver to Penukonda, Dharmavaram and Tadipatri?', a: 'Yes. We deliver across the Anantapur and Sri Sathya Sai districts.' }
     ],
     ctaHeadline: 'Anantapur, Penukonda, Hindupur, Dharmavaram, Tadipatri: What Size Do You Need?',
     ctaSub: "Send the drawing and we'll tell you how we'd make it.",
@@ -1222,6 +946,7 @@ export const andhraPradeshData = {
   },
 
   'eluru-bhimavaram': {
+    bulk: bulk['eluru-bhimavaram'],
     slug: 'eluru-bhimavaram',
     name: 'Eluru–Bhimavaram',
     stateName: 'Andhra Pradesh',
@@ -1234,7 +959,7 @@ export const andhraPradeshData = {
     tagline: "Stainless Steel Nipples for India's Aquaculture Heartland",
     subHeading: 'SS 304 and 316 hex, barrel, close and reducing nipples, with MS and brass for dry lines, supplied from Ahmedabad to Eluru, Bhimavaram, Palakollu, Narsapuram, Tanuku, Tadepalligudem, Kovvur and Nidadavole.',
     heroParagraphs: [
-      "West Godavari and the Eluru district are where India grows much of its shrimp and fish. Brackish ponds spread across the delta, hatcheries breed seed, feed mills grind and extrude the pellets that fed them, processing plants peel, grade and freeze the harvest, and ice plants and cold stores keep the chain cold. Bhimavaram and Palakollu are the trade centres. Eluru, the district town, adds rice mills and a famous carpet-weaving tradition, and Tanuku and Tadepalligudem host sugar and allied chemical units. The whole area is flat, humid, canal-fed and prone to cyclones.",
+      "West Godavari and the Eluru district are where India grows much of its shrimp and fish. Brackish ponds spread across the delta, hatcheries breed seed, feed mills grind and extrude the pellets that feed them, processing plants peel, grade and freeze the harvest, and ice plants and cold stores keep the chain cold. Bhimavaram and Palakollu are the trade centres. Eluru, the district town, adds rice mills and a famous carpet-weaving tradition, and Tanuku and Tadepalligudem host sugar and allied chemical units. The whole area is flat, humid, canal-fed and prone to cyclones.",
       "Salt, brine, ammonia and steam all meet here. Sunrise Industries makes and stocks stainless steel nipples in Ahmedabad and ships them to Eluru and Bhimavaram buyers. We recommend 316 where brine and chlorides rule, 304 where they don't, and we're plain about ammonia and the long road."
     ],
     trustTitle: 'A Certified Supplier for the Aqua Delta',
@@ -1253,7 +978,6 @@ export const andhraPradeshData = {
     ],
     rangeTitle: 'The SS Nipples Eluru–Bhimavaram Buyers Order',
     rangeSubtitle: 'Matched to hatcheries, feed mills, processing plants and rice mills',
-    snapshotTitle: 'What We Typically Recommend for This Delta',
     snapshotTable: [
       { app: 'Hatchery seawater, filtration and dosing lines', grade: 'SS 316 / 316L', wall: 'Sch 40 / 80', type: 'Hex, close', thread: 'BSPT / NPT', note: 'Chlorides and chemicals' },
       { app: 'Aeration and pond-pump connections', grade: 'SS 304 / brass', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT', note: 'Humidity; check brackish exposure' },
@@ -1266,13 +990,11 @@ export const andhraPradeshData = {
       { app: 'Carpet-unit dyeing and finishing', grade: 'SS 304 / 316', wall: 'Sch 40', type: 'Hex, barrel', thread: 'BSPT', note: 'Salt and heat in liquor' }
     ],
     snapshotNote: "Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer's specification.",
-    questionsTitle: 'Four Questions Before You Order',
     questionsSubtitle: 'Written for aqua, feed-mill and processing buyers',
     questions: [
       { num: '01', title: 'Is there brine or seawater in the line?', text: 'Hatchery and processing lines carry chlorides that attack 304 over time. Use 316 or 316L, and seal threads fully. For clean freshwater and steam, 304 is enough.' },
       { num: '02', title: 'Is it an ammonia line?', text: "Never use brass or copper alloys on ammonia. Follow your refrigeration designer's specification, and we'll supply to it." },
-      { num: '03', title: 'Is it steam, and at what pressure?', text: 'Feed-mill conditioning, rice-mill parboiling and sugar-mill lines need a heavier wall and a high-temperature sealant. Send the figures, and ask your engineer to confirm what a threaded joint may carry.' },
-      { num: '04', title: 'Are you buying for resale?', text: "Dealers who restock the delta's farms and plants should send top sizes and monthly volumes so we can quote assortments." }
+      { num: '03', title: 'Is it steam, and at what pressure?', text: "Pellet conditioners in feed mills take steady steam for long runs. Give the boiler pressure and the hours per day." }
     ],
     materialTitle: 'SS 316L, 316, 304, Brass or MS in the Aqua Delta',
     materialSubtitle: 'Chloride attack and ammonia compatibility in flat coastal wetlands',
@@ -1287,8 +1009,8 @@ export const andhraPradeshData = {
     conditionsTitle: 'What Brackish Air, Brine and Flat Wet Land Do to Metal',
     conditionsSubtitle: 'Five realities of the Godavari–Krishna delta',
     conditions: [
-      { title: 'Chloride attack', text: 'Brackish air and brine attack the protective film on stainless. 304 can stain and pit. 316 and 316L resist this far better.' },
-      { title: 'Cyclone season', text: 'Storms between October and December bring wind, salt and flooding. Secure lines, and check threads after a storm.' },
+      { title: 'Chloride attack', text: "Pond water swings between fresh and brackish over a crop. Choose the grade for the saltiest month, not for the day you test it." },
+      { title: 'Cyclone season', text: "Flat delta land drains slowly after a storm. Aerator and pump joints may stand in water for days, so use sealed stainless and spare unions." },
       { title: 'Constant wet and humid work', text: 'Processing plants and hatcheries wash down and run water all day. Choose smooth finishes and corrosion-resistant grades.' },
       { title: 'Ammonia refrigeration', text: 'Ice plants and cold stores use it widely. Check every line against your designer\'s specification.' },
       { title: 'Season and harvest peaks', text: 'Shrimp harvests, rice milling and crushing each run to a calendar. A failed fitting in the rush is costly. Order spares early.' }
@@ -1296,24 +1018,11 @@ export const andhraPradeshData = {
     fittingTipsTitle: 'Fitting Stainless Nipples on Hatchery, Feed-Mill and Processing Lines',
     fittingTipsSubtitle: 'Habits that extend life in brine and wet',
     fittingTips: [
-      "Seal every thread fully with a suitable tape or paste, so brine can't creep in.",
-      'Use only the materials your designer allows on ammonia lines.',
-      'Use a high-temperature sealant on steam lines, and anti-seize on stainless threads.',
-      "Don't over-tighten. Stainless can gall, and damaged threads trap salt.",
-      'Keep carbon-steel tools away from stainless surfaces.',
-      'Rinse and dry exposed joints after installation if salt spray is likely.',
-      'Inspect on a schedule for rust streaks, weeping and salt crust.'
     ],
     customTitle: 'Special Nipples for Aqua Plants and Older Mills',
     customSubtitle: 'When imported equipment brings its own thread',
     customDetails: [
-      'Mixed-thread nipples, with NPT on one end and BSPT on the other, for imported freezers, extruders and filtration equipment.',
-      'Replacement nipples for older mill and plant equipment, made from a worn sample.',
-      'Heavy-wall nipples for steam lines.',
-      'Extra-long barrel nipples for deep tank and pump connections.',
-      'Spares-kit assortments of the sizes that fail first.'
     ],
-    completeLineText: "We also supply SS couplings, SS flanges, seamless, welded and EFW pipes and tubes, sheets and plates, perforated sheets for drainage and screens, and powder coating and PVD coating for parts that can't be stainless. One enquiry covers the whole job.",
     industries: [
       { name: 'Shrimp & Fish Hatcheries', desc: 'UV sterilization headers, sand filtration piping, seawater dosing skids across coastal belt.' },
       { name: 'Aqua-Feed Mills (Bhimavaram)', desc: 'Steam conditioners, extruder dies, pneumatic transfer air headers, cooling cyclones.' },
@@ -1324,30 +1033,14 @@ export const andhraPradeshData = {
       { name: 'Delta Hardware & Farm Stockists', desc: 'Supplying aquaculture farmers and regional agro-industrial maintenance teams.' }
     ],
     whySunrise: [
-      'Grade advice for brine, steam and freshwater.',
-      '316, 316L and 304 nipples from one supplier.',
-      'Plain talk on ammonia and material limits.',
-      'Dealer assortments and reliable reorders.',
-      'ISO 9001:2015 certified quality system.',
-      'Honest lead times on a long haul.'
+      'Grade advice for brine, steam and freshwater.'
     ],
-    deliverySteps: [
-      'Send your size list, drawing or sample, with the fluid and environment.',
-      'Get a quote with price, availability and timeline.',
-      'We supply or machine, then inspect and pack for wet, coastal conditions.',
-      'Dispatched by road freight via Pune, Solapur, Hyderabad and Vijayawada.'
-    ],
+    route: 'Dispatched by road freight via Pune, Solapur, Hyderabad and Vijayawada.',
     faqs: [
       { q: 'Which nipple for hatchery seawater and dosing lines?', a: 'SS 316 or 316L, with sealed threads. Tell us the chemical and concentration.' },
       { q: 'Which nipple for shrimp-processing wash-down lines?', a: 'SS 316 or 304 depending on brine exposure and cleaning chemicals. Tell us the duty.' },
-      { q: 'Can I use brass nipples on ammonia ice-plant lines?', a: 'No. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer\'s specification.' },
-      { q: 'Which nipple for aqua-feed-mill steam lines?', a: 'SS 304 in a heavier wall, with a high-temperature sealant.' },
       { q: 'Is 304 stainless good enough in brackish air?', a: 'For sheltered freshwater and steam lines, yes. For brine and outdoor coastal lines, use 316 or 316L.' },
-      { q: 'Can you copy an old nipple from a sample?', a: 'Yes, from a physical sample or sketch.' },
-      { q: 'Do you supply dealers in Bhimavaram and Eluru?', a: 'Yes. Send your top sizes and volumes for dealer pricing.' },
-      { q: 'Do you deliver to Palakollu, Tanuku and Narsapuram?', a: 'Yes. We deliver across the West Godavari and Eluru districts.' },
-      { q: 'Do you also supply couplings and flanges?', a: 'Yes, complete piping packages from one source.' },
-      { q: 'What is your minimum order?', a: 'Contact us for direct quotes and custom runs.' }
+      { q: 'Do you deliver to Palakollu, Tanuku and Narsapuram?', a: 'Yes. We deliver across the West Godavari and Eluru districts.' }
     ],
     ctaHeadline: 'Eluru, Bhimavaram, Palakollu, Tanuku, Narsapuram: Tell Us What\'s in the Line',
     ctaSub: "We'll tell you which grade it needs.",

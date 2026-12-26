@@ -163,7 +163,7 @@ export default function AboutUs() {
             <h2>What We're Here to Do</h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem', maxWidth: '900px', margin: '0 auto' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '2rem', maxWidth: '900px', margin: '0 auto' }}>
             <div style={{ background: 'var(--light-bg)', padding: '2.5rem', borderRadius: '4px', borderLeft: '4px solid var(--primary-accent)' }}>
               <h3 style={{ fontSize: '1.35rem', marginBottom: '1rem', color: 'var(--text-dark)' }}>Our Mission</h3>
               <p style={{ lineHeight: '1.7', color: 'var(--text-primary)' }}>
@@ -275,7 +275,7 @@ export default function AboutUs() {
             <h2>Come and See Where It's Made</h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '2rem', alignItems: 'center' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '2rem', alignItems: 'center' }}>
             <div>
               <h3 style={{ fontSize: '1.25rem', marginBottom: '1rem', color: 'var(--text-dark)' }}>Ahmedabad Manufacturing Facility</h3>
               <p style={{ lineHeight: '1.8', marginBottom: '1.5rem', color: 'var(--text-primary)' }}>

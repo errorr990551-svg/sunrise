@@ -162,6 +162,14 @@ export default function Navbar() {
               Market Area
             </Link>
             
+            <Link
+              to="/bulk-orders"
+              className={`nav-link ${location.pathname === '/bulk-orders' ? 'active' : ''}`}
+              onClick={closeMenus}
+            >
+              Bulk Orders
+            </Link>
+
             <Link to="/product-category/ss-nipples#size-chart" className="nav-link" onClick={closeMenus}>
               Size Chart
             </Link>

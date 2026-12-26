@@ -104,7 +104,7 @@ save('llms.txt', `# Sunrise Industries
 
 ## Main pages
 
-${inSection((path) => ['/', '/products', '/about-us', '/contact-us', '/market-area'].includes(path))}
+${inSection((path) => ['/', '/products', '/bulk-orders', '/about-us', '/contact-us', '/market-area'].includes(path))}
 
 ## Product categories, with size, weight and thread charts
 
