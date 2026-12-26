@@ -141,7 +141,7 @@ export const telanganaData = {
     questions: [
       { num: '01', title: 'Can you bring or send the old part?', text: "If you can, do. We'll match thread and length from the sample, and often confirm the size quickly." },
       { num: '02', title: "What's in the line?", text: "Steam and hot water suit 304 in a heavier wall. Reactor, solvent and effluent lines usually need 316 or 316L. Name the fluid and temperature, and we'll tell you honestly what holds up." },
-      { num: '03', title: 'Is it a one-off or a repeat?', text: "One-offs can come from stock. Repeat buyers should share annual quantity so we can hold material." }
+      { num: '03', title: 'Is it a one-off or a repeat?', text: "One-offs can come from stock. Repeat buyers should share the annual quantity and ask about call-off deliveries." }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Steam, hot water, cooling water, general utility', bad: 'Chloride-rich or chemical lines' },
@@ -624,7 +624,7 @@ export const telanganaData = {
       { num: '01', title: 'Does the line touch food or spice?', text: 'Utility lines around turmeric and rice processing should be clean stainless with smooth threads. Avoid painted, galvanised or plated fittings that can flake into the product area.' },
       { num: '02', title: 'Is it steam, and at what pressure?', text: 'Steam lines need a heavier wall and a high-temperature sealant. Sugar-mill lines run at higher pressure than rice-mill lines. Send the figures, and ask your engineer to confirm what a threaded joint may carry.' },
       { num: '03', title: 'How often is it opened for cleaning?', text: "Fittings that open every shift need clean threads and anti-seize. Stainless can gall if it's run dry." },
-      { num: '04', title: 'Is it a spare for an older mill?', text: "Boilers and polishers bought second-hand rarely come with drawings. Send the worn nipple, and we will return a sketch for you to approve." }
+      { num: '04', title: 'Is it a spare for an older mill?', text: "Boilers and polishers bought second-hand rarely come with drawings. Send the worn nipple, and agree the measurements in writing before the lot is made." }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Steam, hot water, wash-down, food-adjacent utilities', bad: 'Chloride-rich cleaning lines' },

@@ -263,7 +263,7 @@ export const odishaData = {
       { num: '01', title: 'What are the temperature and pressure?', text: "Blast-furnace cooling, coke-oven steam and roll hydraulics are three different jobs. Attach the pressure to each equipment number." },
       { num: '02', title: 'How much dust, heat and vibration?', text: 'Furnace-side and mine areas are hot, dusty and shaky. Clean threads before fitting, use anti-seize on stainless and support long runs.' },
       { num: '03', title: 'When does the shutdown start?', text: "Vendors should send the plant's repair schedule with the order copy. It tells us which bags must land first." },
-      { num: '04', title: 'Is it a vendor drawing or an old-machine spare?', text: "A plant drawing number helps us repeat the part next year. If there is none, we make a sketch from your sample and send it for approval." }
+      { num: '04', title: 'Is it a vendor drawing or an old-machine spare?', text: "A plant drawing number helps us repeat the part next year. If there is none, send a sample and agree the measurements in writing first." }
     ],
     materialTitle: 'MS, SS 304, SS 316 or Brass in Steel Country',
     materialSubtitle: 'Metallurgy selection for high-temperature blast furnaces and crushing plants',
@@ -369,7 +369,7 @@ export const odishaData = {
     questions: [
       { num: '01', title: 'Is it a recirculating cooling-water line?', text: 'Cooling loops concentrate minerals as water evaporates, and scale builds up in fittings. Stainless resists corrosion better than steel and can be descaled. Choose it for lines that stay wet.' },
       { num: '02', title: 'What are the temperature and pressure?', text: "Rectifier cooling is cool but critical, and captive boilers are hot. Put both on the list with their figures." },
-      { num: '03', title: 'When does the shutdown start?', text: "Smelters cannot stop pots easily, so work happens in short slots. Tell us the slot length, and we will pack a kit for each one." }
+      { num: '03', title: 'When does the shutdown start?', text: "Smelters cannot stop pots easily, so work happens in short slots. Give the slot length and list the parts for each one separately." }
     ],
     materialTitle: 'MS, SS 304, SS 316 or Brass in Jharsuguda\'s Heat',
     materialSubtitle: 'Corrosion resistance breakdown for 45°C ambient thermal expansion',

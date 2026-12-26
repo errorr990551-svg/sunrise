@@ -340,7 +340,7 @@ export const westBengalData = {
     questions: [
       { num: '01', title: 'What are the temperature and pressure?', text: "List hot-strip cooling, boiler small-bore and hydraulic lines on three separate sheets. Your engineer can then approve the wall for each group at once." },
       { num: '02', title: 'How much dust, heat and vibration?', text: 'Furnace-side areas are hot, dusty and shaky. Clean threads before fitting, use anti-seize on stainless and support long runs.' },
-      { num: '03', title: 'When does the overhaul start?', text: "Tell us if the date is approved or only expected. We can hold a price for a planned stop and cut material when it is confirmed." },
+      { num: '03', title: 'When does the overhaul start?', text: "Tell us if the date is approved or only expected. Ask how long the quote stays valid, so that it covers the planned stop." },
       { num: '04', title: 'Is it a spare for old equipment?', text: "The older alloy-steel and rolling machines have outlived many suppliers. A worn nipple plus a photo of its position is enough to begin." }
     ],
     materialTable: [

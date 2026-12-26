@@ -46,7 +46,7 @@ export const madhyaPradeshData = {
     questions: [
       { num: '01', title: 'Is it steam, hot water or thermic fluid?', text: "Fryers at Sanwer Road often use thermic oil above steam temperature. Mark those lines in red on the list so they get their own wall and paste." },
       { num: '02', title: 'Does it touch food?', text: 'Utility lines around food and dairy plants should be clean stainless with smooth threads, and a food-safe sealant where needed. Product-contact piping usually uses sanitary fittings, and nipples serve the utility side.' },
-      { num: '03', title: 'How many identical joints?', text: 'Towers and campuses use the same nipple hundreds of times. Consistency matters most. Send the quantity, and we will plan a single batch.' }
+      { num: '03', title: 'How many identical joints?', text: 'Towers and campuses use the same nipple hundreds of times. Consistency matters most. Send the full quantity, and ask for it to be made as a single batch.' }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Steam, hot water, wash-down, chilled water, general utility', bad: 'Chlorine-based sanitiser or chemical lines' },
@@ -720,7 +720,7 @@ export const madhyaPradeshData = {
     questions: [
       { num: '01', title: 'How dusty is the line?', text: 'Cement and lime dust is extremely fine and works into threads and seals. Fit filters and drain points in air lines, clean threads before assembly and store spares sealed.' },
       { num: '02', title: 'Is it air, cooling water or steam?', text: 'Dry air suits MS or brass. Cooling water and steam suit stainless. Condensate rusts mild steel in air lines that run damp.' },
-      { num: '03', title: 'When is the kiln shutdown?', text: "Cement groups fix kiln stops for the year. Share the calendar for all your units at once, and we can plan one production run." },
+      { num: '03', title: 'When is the kiln shutdown?', text: "Cement groups fix kiln stops for the year. Share the calendar for all your units at once, so their lists can be quoted together." },
       { num: '04', title: 'Is it a spare for old equipment?', text: "Lime hydrators and old crushers at Katni often need shorter or thicker nipples than the catalogue. A worn sample gives us the length and wall." }
     ],
     materialTable: [
@@ -816,7 +816,7 @@ export const madhyaPradeshData = {
     snapshotNote: 'Typical selections only. Confirm duty conditions and pressure ratings with your plant engineer.',
     questionsSubtitle: 'Written for food, spice, rail and cement buyers',
     questions: [
-      { num: '01', title: 'Is it steam, hot water or thermic fluid?', text: "A sev fryer, a spice steriliser and a wash tank may stand in one shed. Tell us which nipple serves which, and we will mark the bags." },
+      { num: '01', title: 'Is it steam, hot water or thermic fluid?', text: "A sev fryer, a spice steriliser and a wash tank may stand in one shed. List the nipples by line, and ask for the bags to be marked the same way." },
       { num: '02', title: 'Does it touch food or spice?', text: 'Utility lines near food and spice should be clean stainless with smooth threads. Product-contact piping usually uses sanitary fittings, and nipples serve the utility side.' },
       { num: '03', title: 'Is it urgent?', text: "Because we're close, small urgent orders are realistic. Tell us the size, thread and grade, and we'll say what we can supply from stock." }
     ],

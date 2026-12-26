@@ -69,7 +69,7 @@ export const andhraPradeshData = {
       { title: 'Cyclone season', text: "Hudhud struck the city in October 2014 and cut power and water for days. Plan outdoor spares as part of the cyclone checklist." },
       { title: 'Heavy monsoon', text: 'Rain falls for months, and outdoor pipework stays wet. Seal threads fully, and inspect after the monsoon.' },
       { title: 'Turnaround deadlines', text: "Steel, refinery and port contractors draw on the same stockists. When two stops overlap, common sizes disappear from local shelves first." },
-      { title: 'A long haul from Ahmedabad', text: "Your goods cross the country from Gujarat to the Bay of Bengal. Send lists by project phase and let us load each phase as one shipment." }
+      { title: 'A long haul from Ahmedabad', text: "Your goods cross the country from Gujarat to the Bay of Bengal. Send lists by project phase and ask for each phase as one shipment." }
     ],
     fittingTipsTitle: 'Fitting Stainless Nipples on the Vizag Coast',
     fittingTipsSubtitle: 'Habits that extend life in salt air',
