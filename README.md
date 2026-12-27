@@ -40,6 +40,12 @@ cd frontend && npm run build
 ```
 Build output is saved to `frontend/dist/`.
 
+### 4. Tell Bing What Changed (after each deploy)
+```bash
+cd frontend && npm run indexnow
+```
+Reads the live site, finds the pages whose words changed since the last run and sends them to Bing through IndexNow. Commit `frontend/scripts/indexnow-sent.json` afterwards. The 32-character `.txt` file in `frontend/public/` is the IndexNow key. It is public on purpose and must stay on the site.
+
 ---
 
 ## Features
