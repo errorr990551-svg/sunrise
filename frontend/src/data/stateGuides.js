@@ -1,4 +1,4 @@
-// Short introduction and FAQs for each state page.
+// Title, description and introduction for each state page. Tables, calendar and FAQs are in stateDetails.js.
 export const stateGuides = {
   'tamil-nadu': {
     title: 'SS Nipple Supplier in Tamil Nadu | Sunrise Industries',
@@ -65,10 +65,3 @@ export const stateGuides = {
     ]
   }
 };
-
-export const stateFaqs = (stateName, cityNames) => [
-  { q: `Do you deliver SS nipples in ${stateName}?`, a: `Yes. We make and stock nipples in Ahmedabad and send them by road to ${cityNames.slice(0, 4).join(', ')} and other towns in ${stateName}. Send your pin code and we will confirm the delivery time.` },
-  { q: `Where are orders for ${stateName} dispatched from?`, a: `From our works in Rakhiyal, Ahmedabad. Nipples for ${stateName} are made, checked and packed there, so you deal with the manufacturer directly.` },
-  { q: 'Can I get a material test certificate?', a: 'Yes. Ask for it with your enquiry, because the certificate has to match the batch you receive.' },
-  { q: 'Can I order mixed sizes and types?', a: 'Yes. Send one list with the type, size, length, grade, thread and quantity for each item, and we will quote it together.' }
-];

@@ -25,7 +25,7 @@ export const pages = [
   ...states.flatMap((state) => {
     const data = [`src/data/${camel(state.slug)}Data.js`];
     return [
-      { path: `/${state.slug}`, module: 'src/pages/StatePage.jsx', data: [...data, 'src/data/stateGuides.js'] },
+      { path: `/${state.slug}`, module: 'src/pages/StatePage.jsx', data: ['src/data/stateGuides.js', 'src/data/stateDetails.js'] },
       ...state.cities.map((city) => ({ path: `/${state.slug}/${city.slug}`, module: 'src/pages/CityDetail.jsx', data: [...data, `src/data/bulk/${state.slug}.js`] }))
     ];
   })

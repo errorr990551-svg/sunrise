@@ -273,7 +273,7 @@ export const maharashtraData = {
     ],
     industries: [
       { name: 'Wineries & Breweries', desc: 'Glycol chilling, steam, and wash-down utilities across Nashik and Dindori.' },
-      { name: 'Dairy & Food Processing', desc: 'CIP lines, hot water, and wash-down points for dairy and agro units.' },
+      { name: 'Dairy & Food Processing', desc: 'Hot water, air and wash-down points for dairy and agro units.' },
       { name: 'Engineering & Auto Components', desc: 'Ambad, Satpur and Sinnar MIDC coolant and compressed-air lines.' },
       { name: 'Electrical & Switchgear', desc: 'Cooling and utility lines for electrical equipment manufacturers.' },
       { name: 'Hotels & Pilgrim Facilities', desc: 'Plumbing, hot-water loops, and RO plant piping around Panchavati.' },
@@ -353,7 +353,7 @@ export const maharashtraData = {
       { mat: 'Brass', good: 'Pneumatics, low-pressure air and domestic water', bad: 'Steam with alkali, ammonia' },
       { mat: 'Mild steel', good: 'Dry painted utility lines', bad: 'Wet lines, steam or anything hygienic' }
     ],
-    materialRule: 'Where water is recycled multiple times through evaporative cooling towers, mineral concentration rises. Upgrading from 304 to 316 prevents micro-pitting under scale deposits.',
+    materialRule: 'Where water is recycled multiple times through evaporative cooling towers, mineral concentration rises. Moving from 304 to 316 lowers the risk of pitting under scale.',
     conditionsTitle: "What Marathwada's Heat and Water Stress Do to Pipework",
     conditionsSubtitle: 'Five realities of a dry, fast-growing industrial city',
     conditions: [
@@ -549,7 +549,7 @@ export const maharashtraData = {
       { mat: 'Mild steel', good: 'Dry hydraulic and compressed-air lines', bad: 'Wet, flood-prone or hygienic lines' },
       { mat: 'Brass', good: 'Pneumatics, moulding machine air', bad: 'Steam, ammonia, strong chemicals' }
     ],
-    materialRule: 'In flood-prone industrial estates along the Panchganga, stainless nipples with sealed threads survive immersion and clean up without rusting, saving full repiping after monsoons.',
+    materialRule: 'In flood-prone industrial estates along the Panchganga, stainless nipples can usually be cleaned and sealed again after a flood, while mild steel ones often have to be replaced.',
     conditionsTitle: "What Kolhapur's Industries Put Pipework Through",
     conditionsSubtitle: 'Five realities of foundry, sugar and flood country',
     conditions: [
@@ -650,7 +650,7 @@ export const maharashtraData = {
       { mat: 'SS 304', good: 'Utility water, steam, chilled water, building services', bad: 'Chloride-rich or aggressive chemical lines' },
       { mat: 'Brass', good: 'Dry compressed air', bad: 'Ammonia, acids, solvents' }
     ],
-    materialRule: 'For batch reactors undergoing repeated solvent flushes and steam cycles, low-carbon SS 316L is standard practice to prevent intergranular stress corrosion cracking.',
+    materialRule: 'For batch reactors undergoing repeated solvent flushes and steam cycles, low-carbon SS 316L is the usual choice, because it resists rust beside the welds. It does not stop cracking from hot chlorides.',
     conditionsTitle: 'What the Thane–Kalyan Chemical Belt Demands',
     conditionsSubtitle: 'Five realities of batch chemistry and a crowded city',
     conditions: [
@@ -744,7 +744,7 @@ export const maharashtraData = {
       { mat: 'SS 304', good: 'Chilled water, data centre loops, food, building services', bad: 'Salt air, chloride-rich outdoor lines' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure air', bad: 'Ammonia, strong chemicals, coastal outdoors' }
     ],
-    materialRule: 'For skid builders exporting through JNPT, using SS 316 with NPT threads ensures compliance with international European and North American engineering standards.',
+    materialRule: 'For skids exported through JNPT, take the grade and thread from the buyer\'s specification. North American buyers usually want NPT, while many European buyers want BSP.',
     conditionsTitle: 'What Navi Mumbai’s Mix of Industries Needs',
     conditionsSubtitle: 'Five realities of a planned city beside the sea',
     conditions: [
@@ -833,7 +833,7 @@ export const maharashtraData = {
       { app: 'Sugar-mill steam lines', grade: 'SS 304 (Sch 80)', type: 'Barrel, hex', thread: 'BSPT', note: 'Crushing-season duty' },
       { app: 'Older loom and boiler spares', grade: 'Custom', type: 'Machined to sample', thread: 'As sample', note: 'Match thread and length' }
     ],
-    snapshotNote: 'Salt-bearing dye liquors cause rapid pitting in standard steel and 304 stainless. SS 316/316L is essential for dyeing vessels and chemical feed lines.',
+    snapshotNote: 'Salt-bearing dye liquors cause rapid pitting in standard steel and 304 stainless. SS 316 or 316L is the usual choice for dyeing vessels and chemical feed lines.',
     questions: [
       { num: '01', title: 'Is it steam, hot water or dye liquor?', text: "Terry-towel dyeing uses all three in one shed. List them apart: Sch 80 for steam, 304 for hot water and 316 for salted liquor." },
       { num: '02', title: 'How old is the textile machine?', text: 'Many Solapur units run long-serving looms and finishing machines whose spares are hard to find. Send the worn nipple or a sketch for custom machining.' },
@@ -939,7 +939,7 @@ export const maharashtraData = {
       { mat: 'SS 304', good: 'Clean utility, steam, cooling water indoors', bad: 'Chloride-rich or outdoor chemical lines' },
       { mat: 'Brass', good: 'Dry indoor compressed air', bad: 'Ammonia, acids, solvents, coastal air' }
     ],
-    materialRule: 'With Tarapur situated directly on the Arabian Sea coast, standard 304 outdoors suffers rapid tea-staining and crevice attack. SS 316L ensures trouble-free service across monsoons.',
+    materialRule: 'With Tarapur situated directly on the Arabian Sea coast, standard 304 outdoors suffers rapid tea-staining and crevice attack. SS 316L lasts much longer there, if salt is washed off now and then.',
     conditionsTitle: 'What the Tarapur Coast Does to Pipework',
     conditionsSubtitle: 'Five realities of a chemical estate beside the sea',
     conditions: [

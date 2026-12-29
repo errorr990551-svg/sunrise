@@ -5,15 +5,29 @@ import FaqAccordion from '../components/FaqAccordion';
 import QuoteSection from '../components/QuoteSection';
 import Seo from '../components/Seo';
 import { faqSchema } from '../seo/schema';
+import LinkTable from '../components/LinkTable';
 
 const crumbs = [{ name: 'About Us', path: '/about-us' }];
 
 const aboutFaqs = [
-  { q: 'When was Sunrise Industries established?', a: 'In 2010, in Ahmedabad, Gujarat, India.' },
-  { q: 'What is your main product?', a: 'Stainless steel nipples, alongside pipe fittings, flanges, industrial pipes and custom CNC precision parts.' },
-  { q: 'Are you ISO certified?', a: 'Yes, our quality management system is certified to ISO 9001:2015.' },
-  { q: 'Do you export?', a: 'Yes, we regularly export to 5+ countries with full documentation and export-grade packing.' },
-  { q: 'Can I visit the facility?', a: 'Yes. Contact us via phone or email to arrange a technical visit to our Ahmedabad manufacturing facility.' }
+  { q: 'Is Sunrise Industries a manufacturer or a trader?', a: 'A manufacturer. Nipples are cut, threaded and checked at our works on Rakhiyal Road, Ahmedabad. We also hold stock of pipe, tube, sheet and fittings, so one order can cover both.' },
+  { q: 'When was the company started?', a: 'In 2010, in Ahmedabad. Our team brings 25+ years of combined experience in this trade.' },
+  { q: 'Are you ISO certified?', a: 'Yes. Our quality system is certified to ISO 9001:2015. Ask for a copy of the certificate with your vendor registration form.' },
+  { q: 'Which countries do you export to?', a: 'We export to 5+ countries, with documents and export packing. Write to exports@sunrise.industries with your port and thread standard.' },
+  { q: 'Can I visit before placing a large order?', a: 'Yes. Call first to fix a time. Bring your drawing or the fitting that the nipple has to match.' }
+];
+
+const facts = [
+  ['Company', 'Sunrise Industries, Ahmedabad, Gujarat, India'],
+  ['Started', '2010'],
+  ['Main product', 'Stainless steel pipe nipples, 1/8" to 4" NB'],
+  ['Also makes and supplies', 'MS and brass nipples, couplings, flanges, tubes, sheets, brass parts and CNC parts'],
+  ['Grades', 'SS 304, 304L, 316, 316L, mild steel, brass'],
+  ['Threads', 'BSPT, BSPP and NPT'],
+  ['Production', '10+ lines for CNC turning and threading'],
+  ['Quality system', 'ISO 9001:2015'],
+  ['Papers on request', 'EN 10204 3.1 certificate, NABL lab report, dimensional report'],
+  ['Markets', 'All Indian states and 5+ export countries']
 ];
 
 export default function AboutUs() {
@@ -44,63 +58,35 @@ export default function AboutUs() {
           <div className="section-header">
             <span className="tagline-badge">Our Origins</span>
             <h2>We Started With a Small Part and Built a Business Around It</h2>
-            <p className="section-subhead">Why a nipple manufacturer cares so much about getting details right</p>
+            <p className="section-subhead">Why a nipple maker cares so much about small details</p>
           </div>
-          <div style={{ maxWidth: '850px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.8' }}>
-            <p>
-              Sunrise Industries began in 2010 as a modest operation in Ahmedabad. From early on, our focus was the stainless steel nipple: a short, simple-looking fitting that does a very demanding job. When it's right, nobody notices. When it's wrong, a line leaks, a plant stops and somebody gets a phone call.
-            </p>
-            <p style={{ marginTop: '1rem' }}>
-              That reality shaped how we work. We learned to check threads, grades and lengths carefully, because a nipple that's a fraction off or the wrong material is worse than no nipple at all. As customers came back, they started asking for more: couplings and flanges to go with the nipples, then pipes and tubes, then custom machined parts. We grew to meet those needs without losing the discipline that nipples taught us.
-            </p>
-            <p style={{ marginTop: '1rem', fontWeight: 600, color: 'var(--text-dark)' }}>
-              Today we run 10+ production lines, hold stainless steel, mild steel and brass in stock, and supply buyers across India and overseas.
-            </p>
+          <div className="prose">
+            <p>Sunrise Industries began in 2010 as a small workshop in Ahmedabad. The first product was the stainless steel nipple. When it is right, nobody notices it. When it is wrong, a line leaks, a plant stops and somebody gets a phone call.</p>
+            <p>That taught us to check three things before anything else: the thread, the grade and the length. A nipple that is a little too short, or made of the wrong steel, is worse than no nipple at all.</p>
+            <p>Buyers then asked for the parts on either side of the nipple. First came couplings and flanges, then tubes and sheets, then parts machined to a drawing. Today we run 10+ production lines and hold stainless steel, mild steel and brass in stock.</p>
           </div>
         </div>
       </section>
 
-      {/* Section 3: By the numbers */}
-      <section className="trust-strip">
+      {/* Section 3: Company facts */}
+      <section className="section section-light" id="company-facts">
         <div className="container">
-          <h2 className="trust-title">Sunrise at a Glance</h2>
-          <div className="stats-grid">
-            <div className="stat-card">
-              <div className="stat-number">2010</div>
-              <div className="stat-label">Year Established</div>
-              <div className="stat-sublabel">Founded in Ahmedabad</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">25+</div>
-              <div className="stat-label">Years Experience</div>
-              <div className="stat-sublabel">Combined industrial expertise</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">10+</div>
-              <div className="stat-label">Production Lines</div>
-              <div className="stat-sublabel">Advanced CNC &amp; threading</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">5+</div>
-              <div className="stat-label">Export Markets</div>
-              <div className="stat-sublabel">International deliveries</div>
-            </div>
-            <div className="stat-card">
-              <div className="stat-number">ISO</div>
-              <div className="stat-label">9001:2015</div>
-              <div className="stat-sublabel">Certified QMS system</div>
-            </div>
+          <div className="section-header">
+            <span className="tagline-badge">Company Facts</span>
+            <h2>Sunrise at a Glance</h2>
+            <p className="section-subhead">The details buyers ask for first</p>
           </div>
+          <LinkTable label="Company facts" columns={['Detail', 'Answer']} rows={facts} />
         </div>
       </section>
 
       {/* Section 4: What we do */}
-      <section className="section section-light">
+      <section className="section">
         <div className="container">
           <div className="section-header">
             <span className="tagline-badge">Capabilities</span>
             <h2>From a Single Nipple to a Full Production Run</h2>
-            <p className="section-subhead">Our core product and everything that grew around it</p>
+            <p className="section-subhead">Our main product and what grew around it</p>
           </div>
 
           <div className="cards-grid">
@@ -115,7 +101,7 @@ export default function AboutUs() {
             <div className="feature-card">
               <h3 className="feature-card-title">Fittings &amp; Flanges</h3>
               <p className="feature-card-desc">
-                SS couplings, flanges and investment-cast pipe fittings engineered for high pressure joints.
+                Couplings up to Class 6000, flanges in Class 150 to 600, and investment-cast elbows, tees and unions.
               </p>
               <Link to="/product-category/ss-flanges" className="feature-card-btn">View SS flanges &rarr;</Link>
             </div>
@@ -155,32 +141,6 @@ export default function AboutUs() {
         </div>
       </section>
 
-      {/* Section 5: Mission and vision */}
-      <section className="section">
-        <div className="container">
-          <div className="section-header">
-            <span className="tagline-badge">Purpose &amp; Direction</span>
-            <h2>What We're Here to Do</h2>
-          </div>
-
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 280px), 1fr))', gap: '2rem', maxWidth: '900px', margin: '0 auto' }}>
-            <div style={{ background: 'var(--light-bg)', padding: '2.5rem', borderRadius: '4px', borderLeft: '4px solid var(--primary-accent)' }}>
-              <h3 style={{ fontSize: '1.35rem', marginBottom: '1rem', color: 'var(--text-dark)' }}>Our Mission</h3>
-              <p style={{ lineHeight: '1.7', color: 'var(--text-primary)' }}>
-                To supply nipples and fittings that fit right the first time and last in service, with honest advice and reliable delivery.
-              </p>
-            </div>
-
-            <div style={{ background: 'var(--light-bg)', padding: '2.5rem', borderRadius: '4px', borderLeft: '4px solid var(--primary-accent)' }}>
-              <h3 style={{ fontSize: '1.35rem', marginBottom: '1rem', color: 'var(--text-dark)' }}>Our Vision</h3>
-              <p style={{ lineHeight: '1.7', color: 'var(--text-primary)' }}>
-                To be the first name industrial buyers think of for stainless steel nipples and fittings, in India and across our export markets.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Section 6: How we work */}
       <section className="section section-light">
         <div className="container">
@@ -191,13 +151,13 @@ export default function AboutUs() {
           </div>
 
           <ol className="steps-list">
-            <li><strong>Material selection:</strong> We choose the right grade and wall thickness from stock, or source it to your exact chemical and mechanical requirement.</li>
-            <li><strong>Cutting and machining:</strong> Pipe stock is cut to length, then threaded and CNC machined to the required type and size dimensions.</li>
-            <li><strong>Inspection:</strong> Threads are checked with calibrated ring/plug gauges, dimensions measured, and surface finishes verified before leaving the floor.</li>
-            <li><strong>Packing and dispatch:</strong> Parts are packed with protective thread sleeves to prevent transport damage and shipped domestically or exported.</li>
+            <li><strong>Material:</strong> Pipe or hex bar is picked by grade and wall. Each lot of SS 304 and SS 316 is tested by spectrometer, because the two look the same.</li>
+            <li><strong>Cutting and threading:</strong> Pipe is cut to length, or hex bar is turned, and the thread is cut on a CNC lathe.</li>
+            <li><strong>Inspection:</strong> Each batch is checked with ring and plug gauges. Length and finish are checked too.</li>
+            <li><strong>Packing:</strong> Threads get a cap or sleeve, since one dent on the first thread can spoil a joint. Then the goods go by road, or in export packing by sea.</li>
           </ol>
           <p style={{ marginTop: '2rem', textAlign: 'center', color: 'var(--text-muted)', fontSize: '1rem' }}>
-            Because material, machining and finishing sit under one roof, there are fewer handoffs where something can go wrong.
+            Material, machining and finishing are in one place, so there are fewer hand-overs where something can go wrong.
           </p>
         </div>
       </section>
@@ -207,13 +167,12 @@ export default function AboutUs() {
         <div className="container">
           <div className="section-header">
             <span className="tagline-badge">Quality Assurance</span>
-            <h2>Quality You Can Point To</h2>
-            <p className="section-subhead">An ISO 9001:2015 system behind every batch</p>
+            <h2>What ISO 9001 Means for Your Order</h2>
+            <p className="section-subhead">Records that lead back from the box to the bar</p>
           </div>
-          <div style={{ maxWidth: '850px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.8' }}>
-            <p>
-              Our quality management system is certified to ISO 9001:2015. In practice, that means documented procedures, defined inspection points and records we can trace back when a customer asks a question. For buyers who need material documentation, we can discuss and furnish chemical and mechanical test certificates with your order.
-            </p>
+          <div className="prose">
+            <p>Our quality system is certified to ISO 9001:2015. In daily work that means written steps, fixed inspection points and records for each batch. If you have a question about a part months later, the batch can be traced.</p>
+            <p>ISO 9001 covers how we work. It does not certify the metal in your box. For that, ask for an EN 10204 3.1 certificate with the enquiry, or a NABL lab report if your project needs one. Our <Link to="/bulk-orders">bulk order guide</Link> explains which paper proves what.</p>
           </div>
         </div>
       </section>
@@ -222,30 +181,26 @@ export default function AboutUs() {
       <section className="section section-light">
         <div className="container">
           <div className="section-header">
-            <span className="tagline-badge">Principles</span>
-            <h2>What We Stand For</h2>
+            <span className="tagline-badge">Working With Us</span>
+            <h2>What Buyers Can Expect</h2>
           </div>
 
-          <div className="conditions-grid" style={{ maxWidth: '1000px', margin: '0 auto' }}>
+          <div className="conditions-grid">
             <div className="condition-item">
-              <h3>Precision</h3>
-              <p>Threads and dimensions have to match. We measure with calibrated gauges instead of assuming.</p>
+              <h3>You talk to the maker</h3>
+              <p>There is no trader in between. A question about a thread goes to the shop that cuts it.</p>
             </div>
             <div className="condition-item">
-              <h3>Honesty</h3>
-              <p>If 304 won't last in your application and 316 will, we'll say so, even when 304 is the cheaper sale.</p>
+              <h3>The cheaper grade, if it is enough</h3>
+              <p>We say so when SS 304 will do. We also say so when it will not last and SS 316 will.</p>
             </div>
             <div className="condition-item">
-              <h3>Responsiveness</h3>
-              <p>Clear technical questions, quick quotes and no vague answers.</p>
+              <h3>Questions before cutting</h3>
+              <p>If a thread, wall or length is missing from your list, we ask. Guessing is how good metal turns into scrap.</p>
             </div>
             <div className="condition-item">
-              <h3>Reliability</h3>
-              <p>Orders arrive when promised, packed properly, with all paperwork in order.</p>
-            </div>
-            <div className="condition-item">
-              <h3>Continuous Improvement</h3>
-              <p>We keep upgrading machines and methods, so complex parts become routine.</p>
+              <h3>Small and large orders</h3>
+              <p>A maintenance store can buy a short list. An OEM can place repeat runs to one drawing.</p>
             </div>
           </div>
         </div>
@@ -259,9 +214,12 @@ export default function AboutUs() {
             <h2>Who We Supply</h2>
             <p className="section-subhead">Industrial buyers across sectors, in India and overseas</p>
           </div>
-          <div style={{ maxWidth: '850px', margin: '0 auto', fontSize: '1.05rem', lineHeight: '1.8' }}>
+          <div className="prose">
             <p>
-              We supply manufacturers, OEMs, fabricators, dealers and exporters across water treatment, chemical and process plants, food and dairy, pharma utilities, oil and gas, marine, textile, automotive, power and building services. Our exports reach 5+ countries across multiple continents.
+              Plants buy from us for maintenance and shutdowns. OEMs and skid builders buy one size again and again. Contractors send floor-wise lists for towers and hospitals, and dealers take boxed stock sizes.
+            </p>
+            <p>
+              They work in water treatment, chemicals, food and dairy, pharma utilities, oil and gas, textiles, vehicles, power and building services. See the <Link to="/market-area">80 cities we supply</Link> for local advice.
             </p>
           </div>
         </div>

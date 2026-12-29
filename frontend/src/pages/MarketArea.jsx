@@ -8,6 +8,27 @@ import { states } from '../data/locations';
 
 const crumbs = [{ name: 'Market Area', path: '/market-area' }];
 
+// Main buyers in each state and the grade they usually start with
+const summaries = {
+  'tamil-nadu': 'Pumps, vehicles, textiles and boilers. SS 304 inland, SS 316 on the coast and in dye houses.',
+  maharashtra: 'Chemicals, machines, sugar and tall buildings. SS 316L along the Tarapur to Taloja belt, Schedule 80 for sugar mills.',
+  karnataka: 'Workshops, aerospace, steel and cement. SS 304 for most lines, SS 316 in Mangaluru.',
+  telangana: 'Bulk drugs, data centres, rice mills and power. SS 316L for reactors, SS 304 for chilled water.',
+  'west-bengal': 'Foundries, steel, tea, jute and docks. Schedule 80 for steam, SS 316L at Haldia.',
+  'madhya-pradesh': 'Food plants, vehicles, cement and coal power. SS 304 for most lines, on short road legs from Gujarat.',
+  'andhra-pradesh': 'Ports, shrimp, pharma and spinning. SS 316 near salt water, SS 304 inland.',
+  odisha: 'Steel, aluminium, mines and a refinery. Heavy walls first, then SS 316 at the ports.'
+};
+
+const deliveryNotes = [
+  ['Compare prices on one basis', 'An ex-works price leaves out freight. A price "FOR your city" includes it. Ask every supplier for the same one.'],
+  ['Give the pin code and the gate', 'Say whether a large truck can reach you. Old market streets often take only small vehicles during the day.'],
+  ['Put your GSTIN on the order', 'Goods sent from Gujarat to another state are billed with IGST. Your GST number must be on the invoice for you to claim the credit.'],
+  ['Expect an e-way bill', 'It is normally needed when the goods in one invoice are worth more than Rs 50,000. The number should reach you with the dispatch details.'],
+  ['Count before you sign', 'Check the number of cartons against the transport receipt. Write any damage on it while the driver is still there.'],
+  ['Order by weight', 'Small parcels cost the most per kilo. Joining two months of needs often saves more than a lower unit price.']
+];
+
 export default function MarketArea() {
   const [searchTerm, setSearchTerm] = useState('');
 
@@ -44,13 +65,13 @@ export default function MarketArea() {
           <Breadcrumbs items={crumbs} />
 
           <div className="market-title-wrap">
-            <span className="tagline-badge">Domestic &amp; Regional Supply</span>
+            <span className="tagline-badge">8 states, 80 cities</span>
             <h1 className="market-page-title">
               SS Nipple Supplier in 80 Cities Across India
             </h1>
             <div className="market-title-underline"></div>
             <p className="market-page-desc">
-              Supplying stainless steel nipples, couplings, flanges, and precision CNC components manufactured in Ahmedabad across key manufacturing clusters with complete MTC 3.1 certification and fast dispatch.
+              Orders for Indian buyers leave our Ahmedabad works by road. Open your state for a buying calendar, or your city for the grades, walls and threads that local plants use.
             </p>
           </div>
 
@@ -74,8 +95,8 @@ export default function MarketArea() {
           {filteredData.map((group) => (
             <div key={group.slug} className="market-state-block">
               <div className="market-state-header">
-                <span className="tagline-badge" style={{ margin: 0 }}>Active Industrial Corridor</span>
-                <h2 className="market-state-title" style={{ marginTop: '0.35rem' }}><Link to={`/${group.slug}`}>{group.name}</Link></h2>
+                <h2 className="market-state-title"><Link to={`/${group.slug}`}>{group.name}</Link></h2>
+                <p className="market-state-summary">{summaries[group.slug]}</p>
               </div>
 
               <div className="market-city-grid">
@@ -99,6 +120,15 @@ export default function MarketArea() {
               <p style={{ marginTop: '0.5rem' }}>Try searching another city or clear the search input.</p>
             </div>
           )}
+        </div>
+      </section>
+
+      <section className="section section-light">
+        <div className="container">
+          <h2>Buying from Ahmedabad when your plant is in another state</h2>
+          <dl className="note-grid">
+            {deliveryNotes.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}
+          </dl>
         </div>
       </section>
 

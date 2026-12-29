@@ -249,7 +249,7 @@ export const karnatakaData = {
       { mat: 'SS 316', good: 'Dosing and harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: 'Heavy-wall MS serves dry hydraulic and workshop air lines reliably. For foundry cooling water and agro steam, SS 304 prevents rust and scaling.',
+    materialRule: 'Heavy-wall MS serves dry hydraulic and workshop air lines reliably. For foundry cooling water and agro steam, choose SS 304, because MS rusts quickly there.',
     conditionsTitle: "What Hubballi–Dharwad's Industry and Trade Need",
     conditionsSubtitle: 'Five realities of a vendor and distribution hub',
     conditions: [
@@ -447,7 +447,7 @@ export const karnatakaData = {
       { mat: 'Brass', good: 'Dry indoor air lines', bad: 'Outdoor coastal air, ammonia, chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, outdoor or coastal' }
     ],
-    materialRule: 'On the Mangaluru coast, salt air pits SS 304 within a season outdoors. Specify SS 316 or 316L for all outdoor, marine and process lines.',
+    materialRule: 'On the Mangaluru coast, salt air can stain and pit SS 304 within a season outdoors. Specify SS 316 or 316L for all outdoor, marine and process lines.',
     conditionsTitle: 'What Salt, Monsoon and Humidity Do to Metal',
     conditionsSubtitle: 'Five realities of the Mangaluru coast',
     conditions: [
@@ -563,7 +563,7 @@ export const karnatakaData = {
     ],
     industries: [
       { name: 'Vasanthanarasapura Township Plants', desc: 'New engineering, electronics, and automotive manufacturing lines.' },
-      { name: 'Food-Park & Agro Processors', desc: 'Integrated food parks, clean steam lines, and wash-down points.' },
+      { name: 'Food-Park & Agro Processors', desc: 'Steam, hot water and wash-down points in the food park.' },
       { name: 'Aerospace & Defence (Gubbi)', desc: 'Helicopter facility suppliers, precision jigs, and tooling utilities.' },
       { name: 'Coconut & Copra Units (Tiptur)', desc: 'Desiccated coconut, copra drying, and oil extraction steam pipework.' },
       { name: 'Auto-Component Ancillaries', desc: 'Tier suppliers feeding the Bengaluru manufacturing corridor.' },
@@ -733,7 +733,7 @@ export const karnatakaData = {
       { mat: 'Mild steel', good: 'Dry air and utility lines', bad: 'Wet, steam or hygienic service' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: 'Boilers and parboilers run continuous shifts. Heavy-wall SS 304 prevents scaling and corrosion, keeping plants running through peak harvest.',
+    materialRule: 'Boilers and parboilers run continuous shifts. Heavy-wall SS 304 does not rust and still has enough wall left under the thread for steam.',
     conditionsTitle: "What Davanagere's Mills and Boilers Demand",
     conditionsSubtitle: 'Five realities of an agro-processing hub',
     conditions: [
@@ -917,7 +917,7 @@ export const karnatakaData = {
       { mat: 'Brass', good: 'Pneumatics, low-pressure air and water', bad: 'Steam with alkali, ammonia' },
       { mat: 'Mild steel', good: 'Dry painted air and coolant lines', bad: 'Wet, hygienic or hidden lines' }
     ],
-    materialRule: 'In Narasapura electronics cooling and Srinivaspur mango pulp plants, clean burr-free SS 304 ensures zero contamination and reliable sealing across hundreds of joints.',
+    materialRule: 'In Narasapura electronics cooling and Srinivaspur mango pulp plants, use SS 304 with clean, deburred threads on the utility lines. Where pulp flows, use hygienic unions and not threads.',
     conditionsTitle: "What Kolar's New Factories and Food Units Need",
     conditionsSubtitle: 'Five realities of an industrial district on the rise',
     conditions: [
@@ -935,7 +935,7 @@ export const karnatakaData = {
       { name: 'Electronics Assembly (Narasapura)', desc: 'Chilled-water loops, cleanroom utility drops, and cooling circuits.' },
       { name: 'Two-Wheeler & Auto OEMs', desc: 'Vemagal and Narasapura assembly fixtures, paint-shop water, and air lines.' },
       { name: 'Mango-Pulp & Juice Units (Srinivaspur)', desc: 'Hot-fill lines, clean steam headers, and hygienic wash-down points.' },
-      { name: 'Dairy & Food Processing', desc: 'Kolar milk union processing facilities, clean CIP lines, and hot water.' },
+      { name: 'Dairy & Food Processing', desc: 'Hot water, air and wash-down lines around milk and food plants.' },
       { name: 'Tomato Processing & Agro-Logistics', desc: 'Wash lines, grading equipment utilities, and cold chain.' },
       { name: 'KGF Mining Services & Fabrication', desc: 'Engineering workshops, pump fittings, and utility pipework.' }
     ],

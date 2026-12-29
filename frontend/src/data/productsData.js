@@ -23,9 +23,9 @@ export const productsData = {
       'Custom lengths made on request'
     ],
     descriptionParagraphs: [
-      'An SS barrel nipple is a short length of stainless steel pipe threaded on both ends with an unthreaded section in the middle. It joins two female-threaded fittings, extends a pipe run, or connects valves, gauges and tanks.',
-      'Sunrise Industries makes barrel nipples from seamless and welded stainless steel pipe at our Ahmedabad facility. Threads are cut cleanly for a tight, leak-free fit, and the plain centre gives room for a wrench grip. Stainless steel resists corrosion, so these nipples last in wet, chemical and food-grade lines where carbon steel would fail.',
-      'We stock common sizes and lengths and machine custom lengths, schedules and thread types to your drawing. Every order ships with export-standard packing, and we supply to 5+ countries.'
+      'An SS barrel nipple is a piece of stainless pipe with a male thread at both ends and a plain part in the middle. Drawings often call it a TBE nipple, for "threaded both ends". It carries a joint through a wall, a tank jacket or insulation, and leaves room for a pipe wrench.',
+      'Wall thickness is the choice that matters most, because the thread is cut into it. A 1/2" Schedule 40 nipple has a 2.77 mm wall, and only about 1.3 mm is left under an NPT thread. Schedule 80 leaves about 2.3 mm. That is why steam, pressure and vibration usually mean Schedule 80.',
+      'We make barrel nipples from seamless and welded stainless pipe at our Ahmedabad works, in stock lengths and in lengths cut to your list.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -40,31 +40,31 @@ export const productsData = {
     applications: [
       'Water and wastewater lines',
       'Chemical and process plants',
-      'Food, dairy and beverage processing',
-      'Pharmaceutical piping',
+      'Food plant water, air and wash-down lines',
+      'Pharma plant utility lines',
       'Oil and gas instrumentation lines',
       'Marine and shipbuilding'
     ],
     faqs: [
       {
-        q: 'What is an SS barrel nipple?',
-        a: 'An SS barrel nipple is a stainless steel pipe piece threaded at both ends with a plain centre section. It connects two female-threaded fittings or extends a pipe run.'
+        q: 'How do I work out the length I need?',
+        a: 'Measure the gap between the two fittings and add what screws in at each end. On 1" NPT that is about 17 mm per end, so a 66 mm gap needs a 100 mm nipple.'
       },
       {
         q: 'What is the difference between a barrel nipple and a close nipple?',
-        a: 'A barrel nipple has an unthreaded centre section, which gives a longer joint and room for a wrench. A close nipple is threaded along its full length, giving the shortest possible joint.'
+        a: 'A close nipple is all thread, so the fittings almost touch. A barrel nipple keeps a plain part in the middle, so it can be gripped and removed without damage.'
       },
       {
-        q: 'Should I choose SS 304 or SS 316?',
-        a: 'SS 304 suits water, air and food-grade lines. SS 316 contains molybdenum, so it resists chlorides and chemicals better. Choose 316 for marine, chemical and pharmaceutical use.'
+        q: 'Can I cut a barrel nipple shorter on site?',
+        a: 'It is possible, but stainless hardens as it is cut and a hand die often tears the thread. Ordering the right length is quicker and safer.'
       },
       {
-        q: 'Do you make custom lengths and threads?',
-        a: 'Yes. We make barrel nipples to your drawing or sample in any length, schedule, and BSP or NPT thread.'
+        q: 'Seamless or welded pipe?',
+        a: 'Welded pipe is fine for water, air and general use. Choose seamless when the pressure is high or the project specification asks for it.'
       },
       {
         q: 'Do you export SS barrel nipples?',
-        a: 'Yes. We supply stock sizes in small lots and export to 5+ countries with export-standard packing.'
+        a: 'Yes, to 5+ countries, with threads protected and export-standard packing. Tell us if your country needs NPT or BSP.'
       }
     ],
     relatedSlugs: ['ss-close-nipple', 'ss-hex-nipple', 'ss-reducing-nipple', 'ss-threaded-pipe-nipple'],
@@ -95,9 +95,9 @@ export const productsData = {
       'Equal and reducing versions'
     ],
     descriptionParagraphs: [
-      'An SS hex nipple is a threaded fitting with a hexagonal centre section that connects two female-threaded pipes or fittings. The hex lets you tighten it with a standard spanner, so it works where a pipe wrench cannot reach.',
-      'Sunrise Industries machines hex nipples from stainless steel hex bar on CNC lathes. This gives consistent threads, accurate dimensions and a clean finish. The compact body suits instrumentation lines, compressed air, pumps and tight piping layouts.',
-      'Available in SS 304 and 316, in BSP and NPT threads, in equal and reducing forms, and in custom sizes to your drawing.'
+      'An SS hex nipple is machined from one solid piece of stainless hex bar, with a male thread on each side of the hex. A normal spanner turns it, so it goes where a pipe wrench cannot swing: behind panels, on valve banks and on pump ports.',
+      'The bore is drilled, so you can choose it. A small bore leaves a thick wall for pressure. A large bore lets more flow through. If the drawing does not give a bore, the machine shop has to pick one, so add it to the order when flow or pressure matters.',
+      'Check the bar grade too. SS 303 bar cuts faster than 304 and is often used for turned parts, but its added sulphur makes it rust sooner. We machine hex nipples in SS 304 and 316. Ask for the material certificate with the order.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 316' },
@@ -112,30 +112,30 @@ export const productsData = {
       'Instrumentation and gauge connections',
       'Compressed air and hydraulic lines',
       'Pumps and valves',
-      'Food and beverage equipment',
+      'Food plant utility connections',
       'Chemical processing',
       'Marine fittings'
     ],
     faqs: [
       {
-        q: 'What is an SS hex nipple?',
-        a: 'An SS hex nipple is a stainless steel fitting with a hexagonal centre and male threads on both ends. It joins two female-threaded fittings and is tightened with a spanner.'
+        q: 'What pressure can an SS hex nipple take?',
+        a: 'There is no single figure. It depends on the size, bore, thread, grade and temperature. Send the working pressure, test pressure and fluid with your enquiry.'
       },
       {
-        q: 'Why choose a hex nipple over a barrel nipple?',
-        a: 'The hex centre takes a spanner, so you can tighten it in confined spaces where a pipe wrench won\'t fit. It is also machined from bar, which gives tighter dimensional accuracy.'
+        q: 'How long is an SS hex nipple?',
+        a: 'It is the hex plus one thread on each side. No standard fixes the total, so a 1/2" nipple from two makers can differ by a few millimetres. If it goes into rigid pipework, give the overall length.'
       },
       {
-        q: 'Are BSP and NPT threads interchangeable?',
-        a: 'No. BSP uses a 55° thread form and NPT uses 60°, so they should not be mixed. Tell us the thread standard your existing fittings use and we will match it.'
+        q: 'Why did my stainless hex nipple seize in the port?',
+        a: 'Stainless threads can weld themselves together when they are run in dry and fast. This is called galling. Clean the threads, use anti-seize paste and turn slowly, by hand at first.'
       },
       {
-        q: 'Do you make reducing hex nipples?',
-        a: 'Yes. Equal and reducing hex nipples are both available. See our SS Hex Reducing Nipple page for reducing sizes.'
+        q: 'Can one end be BSPT and the other NPT?',
+        a: 'Yes. It is a common way to join an imported pump to Indian pipework. Have the NPT end marked, because the two ends look alike.'
       },
       {
-        q: 'Can I order custom sizes?',
-        a: 'Yes. We machine hex nipples to your drawing, including custom lengths, thread combinations and finishes.'
+        q: 'Hex nipple or barrel nipple: which is cheaper?',
+        a: 'In small sizes they are often close. In larger sizes the hex nipple uses much more solid bar, so a barrel nipple cut from pipe usually costs less.'
       }
     ],
     relatedSlugs: ['ss-hex-reducing-nipple', 'ss-barrel-nipple', 'ss-close-nipple', 'ss-316-nipple'],
@@ -184,8 +184,8 @@ export const productsData = {
       'Boilers and heat exchangers',
       'Pump and tank connections',
       'Water treatment plants',
-      'Chemical and pharmaceutical lines',
-      'Food processing equipment'
+      'Chemical dosing and sampling lines',
+      'Packing and filling machines (air and water side)'
     ],
     faqs: [
       {
@@ -237,9 +237,9 @@ export const productsData = {
       'SCH 40 and SCH 80 available'
     ],
     descriptionParagraphs: [
-      'An SS reducing nipple is a stainless steel nipple with a larger thread on one end and a smaller thread on the other. It connects two female-threaded fittings of different sizes, so you can step a pipeline up or down without adding a separate reducer.',
-      'Sunrise Industries makes reducing nipples from stainless steel pipe at our Ahmedabad facility. Both ends are threaded to the same standard, and the body is machined for a clean, leak-tight joint. Using one reducing nipple in place of a nipple and a bushing cuts the number of joints, and so the number of possible leak points.',
-      'We supply standard size combinations from stock and make custom combinations, lengths and thread types to your drawing.'
+      'An SS reducing nipple has a large male thread at one end and a smaller one at the other. It takes a line down to a pump, a valve or a gauge in one piece. A plain nipple with a bush does the same job with one more joint to leak.',
+      'The larger end sets the pressure limit. In the same schedule, a bigger pipe has less wall for its diameter than a small one. So check the rating at the large end, even if the narrow end looks weaker.',
+      'We make them from stainless pipe in SCH 40 and SCH 80, with common combinations from 1/4" x 1/8" up to 4" x 3". Other pairs are made to your drawing.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -256,29 +256,29 @@ export const productsData = {
       'Instrumentation and gauge tapping',
       'Process and chemical piping',
       'Water treatment systems',
-      'Food, dairy and beverage lines',
+      'Dairy and food plant service lines',
       'Compressed air and hydraulic systems'
     ],
     faqs: [
       {
-        q: 'What is an SS reducing nipple?',
-        a: 'An SS reducing nipple is a stainless steel nipple with different thread sizes on each end. It connects two female fittings of different sizes in one piece.'
+        q: 'What is the difference between a reducing nipple, a bush and a swage nipple?',
+        a: 'A reducing nipple has two male threads. A bush has a male thread outside and a female thread inside, so it sits in a port. A swage nipple is longer, with a smooth taper, and often has a weld end.'
       },
       {
-        q: 'How do I specify a reducing nipple size?',
-        a: 'State the larger size first, then the smaller one, for example 1" x 1/2". Also give the thread type (BSP or NPT), grade and overall length.'
+        q: 'How do I write the size?',
+        a: 'Put the larger end first: 1" x 1/2". Then add the thread, the wall, the overall length and the grade.'
       },
       {
-        q: 'What is the difference between a reducing nipple and a hex reducing nipple?',
-        a: 'A reducing nipple has a round body made from pipe. A hex reducing nipple has a hexagonal centre made from bar for spanner tightening. Both reduce line size.'
+        q: 'How big a step can I take in one piece?',
+        a: 'One or two sizes is comfortable. A larger step makes the fluid run much faster in the small end. See the flow speed chart on this page.'
       },
       {
-        q: 'Can a reducing nipple replace a reducer and nipple together?',
-        a: 'In many layouts, yes. One reducing nipple does the job of a nipple plus a bushing, with fewer joints and fewer leak points. Check that the length fits your layout.'
+        q: 'Can I use one on a pump suction line?',
+        a: 'On a horizontal suction line, an eccentric reducer with the flat side up is better, because a reducing nipple can trap air at the top. On vertical lines and pump outlets it is fine.'
       },
       {
-        q: 'Do you make custom size combinations?',
-        a: 'Yes. Send a drawing or size list and we will make the combination, length and thread type you need.'
+        q: 'Can the two ends have different threads?',
+        a: 'Yes, for example 1" BSPT x 1/2" NPT. Name the thread for each end, never one thread for the whole part.'
       }
     ],
     relatedSlugs: ['ss-hex-reducing-nipple', 'ss-barrel-nipple', 'ss-close-nipple', 'ss-threaded-pipe-nipple'],
@@ -309,9 +309,9 @@ export const productsData = {
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'An SS hex reducing nipple combines a hexagonal centre with two different thread sizes. It connects female-threaded fittings of different sizes and tightens with a spanner, which makes it ideal for compact installations.',
-      'Sunrise Industries machines hex reducing nipples from stainless steel hex bar on CNC lathes. Machining from solid bar gives a stronger body, accurate thread alignment and a smooth finish. The short, rigid form suits instrumentation, pumps, valves and compressed air equipment where a longer pipe-based reducing nipple won\'t fit.',
-      'Available in SS 304 and 316, in BSP and NPT threads, and in custom size combinations.'
+      'An SS hex reducing nipple steps from one thread size to another across a hex. It is the short, strong way to fit a 1/4" gauge to a 1/2" valve, or a small air line to a larger header, using one spanner.',
+      'The larger thread sets the hex, and the smaller thread sets the flow. A 1/2" x 1/4" nipple needs a hex wide enough for the 1/2" side, but its bore can be no larger than the 1/4" side allows. For flow that matters, look at the small end first.',
+      'We machine them from solid SS 304 and 316 hex bar in BSP and NPT, from 1/4" x 1/8" to 2" x 1-1/2".'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 316' },
@@ -326,30 +326,30 @@ export const productsData = {
       'Gauge, sensor and transmitter connections',
       'Pump and valve assemblies',
       'Compressed air and hydraulic lines',
-      'Food and beverage equipment',
+      'Water and air side of food machines',
       'Chemical dosing and process lines',
       'Marine and offshore fittings'
     ],
     faqs: [
       {
-        q: 'What is an SS hex reducing nipple?',
-        a: 'It is a stainless steel nipple with a hex centre and two different thread sizes. It joins two fittings of different sizes and is tightened with a spanner.'
+        q: 'How do I order a hex reducing nipple?',
+        a: 'Larger size first, then the smaller, then the thread at each end: 1/2" BSPT x 1/4" NPT, SS 316, 100 pcs. Add the hex size if space is tight.'
       },
       {
-        q: 'When should I use a hex reducing nipple instead of a reducing nipple?',
-        a: 'Use the hex version when space is tight or you need spanner tightening. Use the pipe-based reducing nipple when you need a longer body or a lower-cost fitting.'
+        q: 'Hex reducing nipple or reducing bush?',
+        a: 'The bush disappears into the port and takes less space. The nipple stands out from the port and connects two female threads. Look at both ends you have to join.'
       },
       {
-        q: 'Is it made from bar or pipe?',
-        a: 'It is machined from solid SS hex bar, which gives a strong, dimensionally accurate body with consistent thread alignment.'
+        q: 'Can the small end break off?',
+        a: 'It can if a heavy gauge hangs from it and the line shakes. Support the gauge, or keep the small end at 1/2" and reduce later.'
       },
       {
-        q: 'Which grade is better for chemical use?',
-        a: 'SS 316 is the better choice, as its molybdenum content resists chlorides and many chemicals. SS 304 is fine for water, air and general use.'
+        q: 'Is it better than a pipe-based reducing nipple?',
+        a: 'It is shorter and takes a spanner. The pipe-based type is longer and usually costs less in large sizes. Above 2", choose the pipe-based one.'
       },
       {
-        q: 'Can I get a size that is not on your list?',
-        a: 'Yes. We machine hex reducing nipples to custom size combinations and thread types from your drawing.'
+        q: 'Which grade suits dosing pumps?',
+        a: 'SS 316 for most chlorine and salt solutions. Strong bleach and hydrochloric acid need plastic or special alloys, so check the chemical first.'
       }
     ],
     relatedSlugs: ['ss-reducing-nipple', 'ss-hex-nipple', 'ss-close-nipple', 'ss-barrel-nipple'],
@@ -380,9 +380,9 @@ export const productsData = {
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'An SS threaded pipe nipple is a length of stainless steel pipe with male threads cut at one or both ends. It connects pipes, valves and equipment in threaded pipelines and is the most widely used nipple type in industrial piping.',
-      'Sunrise Industries cuts and threads pipe nipples from seamless and welded stainless steel pipe in schedules from SCH 10 to SCH 160. Seamless pipe suits high-pressure and critical lines, while welded pipe is a cost-effective choice for general service. Each nipple is threaded to BSP or NPT, deburred and checked before dispatch.',
-      'Standard lengths ship from stock. Custom lengths, thread lengths and schedules are made on request.'
+      'An SS threaded pipe nipple is cut from stainless pipe and threaded at one or both ends. Two short codes save long emails: TBE means threaded both ends, and TOE means threaded one end.',
+      'ASTM A733 gives the usual lengths. After the close nipple they rise by half an inch up to 6 inches, then by one inch up to 12. Anything else is a cut length, which is normal, but it is made to order.',
+      'We cut them from seamless and welded pipe, up to Schedule 160. Schedule 40 covers most water and air lines. Move to Schedule 80 for steam, pressure and shaking lines, because the thread takes away part of the wall.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -398,30 +398,30 @@ export const productsData = {
       'Industrial process piping',
       'Water supply and treatment',
       'Oil, gas and petrochemical plants',
-      'Food and beverage plants',
+      'Food plant steam, water and air',
       'Boilers, heat exchangers and pressure vessels',
       'Marine and shipbuilding'
     ],
     faqs: [
       {
-        q: 'What is an SS threaded pipe nipple?',
-        a: 'It is a short length of stainless steel pipe with male threads at one or both ends. It connects threaded pipes, fittings and equipment.'
+        q: 'Is welded pipe weaker than seamless?',
+        a: 'Piping codes count welded pipe at roughly 80 to 85% of seamless strength unless the seam is fully X-rayed. On ordinary water and air lines that margin does not matter.'
       },
       {
-        q: 'Seamless or welded: which should I buy?',
-        a: 'Seamless nipples are stronger and suit high-pressure or critical service. Welded nipples cost less and suit general water, air and low-pressure lines.'
+        q: 'What does SCH 160 give me?',
+        a: 'A very thick wall and a small bore. It is used on high-pressure and small instrument lines. Check that the reduced bore still gives the flow you need.'
       },
       {
-        q: 'What do SCH 40 and SCH 80 mean?',
-        a: 'Schedule refers to wall thickness. SCH 80 has a thicker wall than SCH 40 for the same pipe size, so it handles higher pressure.'
+        q: 'Can Schedule 10 pipe be threaded?',
+        a: 'No, the wall is too thin for a pipe thread. Use Schedule 10 only for ends that will be welded.'
       },
       {
-        q: 'Which standard do the threads follow?',
-        a: 'We cut threads to BSPT or BSPP (ISO 7-1, ISO 228) and NPT (ASME B1.20.1). Tell us the standard of the fittings you are joining.'
+        q: 'Which thread will I get if I only write "pipe thread"?',
+        a: 'Nobody can be sure. In India most people read it as BSP taper, and in American projects as NPT. Write BSPT, BSPP or NPT.'
       },
       {
-        q: 'What is the minimum order quantity?',
-        a: 'We supply stock sizes in small lots and also take bulk and export orders. Contact us with your size and quantity for a quote.'
+        q: 'Can I order small quantities?',
+        a: 'Yes. Stock sizes are sold in small lots, and larger and export orders are quoted from your list.'
       }
     ],
     relatedSlugs: ['ss-barrel-nipple', 'ss-close-nipple', 'ss-long-nipple', 'ss-welded-nipple'],
@@ -452,9 +452,9 @@ export const productsData = {
       'Seamless or welded pipe'
     ],
     descriptionParagraphs: [
-      'An SS long nipple is a stainless steel pipe nipple made longer than standard stock lengths, usually 6 inches and above. It bridges larger gaps between fittings, reaches through walls and tank shells, and connects equipment that sits apart.',
-      'Sunrise Industries makes long nipples from seamless and welded stainless steel pipe, with threads cut to BSP or NPT at both ends. Because length is the main specification, we cut each piece to order. We also check straightness and thread alignment so the nipple assembles without strain.',
-      'Send us the length, size, schedule and grade, and we will quote a made-to-order long nipple.'
+      'An SS long nipple runs from about 6 inches upwards. It reaches through a thick wall, a tank jacket or a boiler casing, where a stock nipple is too short and two short ones would leave a joint you cannot see.',
+      'Heat matters at this length. Stainless grows about 1.7 mm per metre for every 100°C. A 600 mm nipple on a steam line gets about 1 mm longer, so leave one side free to move.',
+      'We cut long nipples to order from seamless and welded pipe, up to 1,000 mm, and check that they are straight and that both threads line up.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -472,28 +472,28 @@ export const productsData = {
       'Heat exchanger and boiler piping',
       'Water and effluent treatment plants',
       'Chemical and process skids',
-      'Food and beverage equipment'
+      'Wash-down points in food plants'
     ],
     faqs: [
       {
-        q: 'What is an SS long nipple?',
-        a: 'An SS long nipple is a stainless steel pipe nipple longer than the standard stock length, threaded at both ends to connect fittings that sit far apart.'
+        q: 'What is the longest nipple you make?',
+        a: 'Up to 1,000 mm. For anything longer, order a cut length of pipe threaded at both ends. It does the same job.'
       },
       {
-        q: 'How long can an SS nipple be?',
-        a: 'Standard long nipples run from 6" to 24". We can make longer pieces on request, depending on the pipe size and schedule.'
+        q: 'Long nipple or two short ones with a coupling?',
+        a: 'One long piece has two joints. The other way has four. Behind a wall, or under insulation, the single piece is safer.'
       },
       {
-        q: 'What is the difference between a long nipple and a barrel nipple?',
-        a: 'A barrel nipple has a plain centre section and standard length. A long nipple is simply made longer to bridge a larger gap, and usually has a long plain section in the middle.'
+        q: 'Can I use a long nipple as a support?',
+        a: 'No. It carries fluid, not weight. Put a clamp near any valve that hangs from it.'
       },
       {
-        q: 'Does a longer nipple affect pressure rating?',
-        a: 'The pressure rating depends on pipe size, schedule and grade, not on length. Use a heavier schedule for higher pressure.'
+        q: 'Does length change the pressure rating?',
+        a: 'No. Size, wall, grade and temperature set the rating. Length only affects bending and heat movement.'
       },
       {
-        q: 'How do I order a custom-length nipple?',
-        a: 'Share the size, length, schedule, thread type and grade. We will confirm the specification and send a quote.'
+        q: 'Does the plain part need a special finish?',
+        a: 'Only if it shows or passes through a seal. For a gland or an O-ring, ask for a polished body and give the diameter you need.'
       }
     ],
     relatedSlugs: ['ss-barrel-nipple', 'ss-threaded-pipe-nipple', 'ss-welded-nipple', 'ss-hose-nipple'],
@@ -525,7 +525,7 @@ export const productsData = {
     ],
     descriptionParagraphs: [
       'An SS hose nipple is a stainless steel fitting with a male thread on one end and a ribbed, barbed hose tail on the other. The threaded end screws into a pipe, pump or tank, and the hose slides over the ribbed end and is secured with a clamp.',
-      'Sunrise Industries machines hose nipples from stainless steel bar on CNC lathes. The ribs are cut to hold the hose firmly, and the bore is kept smooth to limit flow restriction. Stainless steel keeps the fitting corrosion-free and easy to clean, so it suits water, chemical, food and pharmaceutical transfer lines.',
+      'Sunrise Industries machines hose nipples from stainless steel bar on CNC lathes. The ribs are cut to hold the hose firmly, and the bore is kept smooth to limit flow restriction. Stainless steel resists rust and is easy to wash down, so it suits water, air and many chemical transfer hoses. Where food or medicine flows through the hose, use a hygienic clamp fitting instead.',
       'Standard sizes are available from stock, with custom hose-tail sizes, thread types and lengths made to your drawing.'
     ],
     technicalSpecs: [
@@ -540,8 +540,8 @@ export const productsData = {
     applications: [
       'Water and wastewater hose connections',
       'Chemical and solvent transfer',
-      'Food, dairy and beverage processing',
-      'Pharmaceutical and cleanroom lines',
+      'Wash-down hoses in food and dairy plants',
+      'Pharma plant water and air hoses',
       'Compressed air and low-pressure gas',
       'Marine and washdown systems'
     ],
@@ -560,7 +560,7 @@ export const productsData = {
       },
       {
         q: 'Is a stainless hose nipple suitable for food use?',
-        a: 'SS 304 and 316 are widely used in food, dairy and beverage lines because they are corrosion-resistant and easy to clean. Tell us your requirement for the finish.'
+        a: 'For wash-down water, air and drain hoses, yes. For hoses that carry the product, use a hygienic hose union with a clamp or dairy thread, because a pipe thread and an open barb both trap residue.'
       },
       {
         q: 'Can you make custom hose-tail sizes?',
@@ -596,9 +596,9 @@ export const productsData = {
       'SCH 40 and SCH 80'
     ],
     descriptionParagraphs: [
-      'An SS welded nipple, also called a weld-end nipple, is a stainless steel pipe nipple with a male thread on one end and a plain or bevelled end for welding. The weld end is fixed permanently to a pipe, tank or vessel, and the threaded end gives a removable connection for valves, gauges or hoses.',
-      'Sunrise Industries makes weld-end nipples from stainless steel pipe in standard and heavy schedules. Weld ends are cut square or bevelled to your requirement, and threads are cut to BSP or NPT. Using the same grade as the parent pipe or vessel keeps corrosion resistance consistent across the weld.',
-      'Custom lengths, bevel angles and thread types are available on request.'
+      'An SS welded nipple has a male thread at one end and a plain end for welding. Drawings call it a TOE nipple, for "threaded one end". It is welded to a tank, header or pipe, and the thread takes a valve, a gauge or a hose.',
+      'The plain end is cut square or bevelled. Walls up to about 3 mm are often butt welded square. Thicker walls are bevelled so the weld reaches the root, and 37.5° is the common angle. Tell us if the nipple sits on the shell or passes through it, because that changes the length.',
+      'Give the thread some distance from the heat. A longer nipple keeps the thread cooler, and gives the welder room to work.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -615,29 +615,29 @@ export const productsData = {
       'Instrument and sample points on pipelines',
       'Boiler and heat exchanger connections',
       'Chemical and process skids',
-      'Food and beverage tanks',
+      'Water and cleaning-chemical tanks',
       'Marine and shipbuilding'
     ],
     faqs: [
       {
-        q: 'What is an SS welded nipple?',
-        a: 'It is a stainless steel nipple threaded on one end with a plain or bevelled end for welding. It gives a permanent weld joint on one side and a removable threaded connection on the other.'
+        q: 'Weld-end nipple or half coupling on a tank?',
+        a: 'A nipple gives a male outlet, so a valve screws straight on. A half coupling gives a female outlet that sits close to the wall, so it is harder to knock. Pick the one that matches your valve.'
       },
       {
-        q: 'What is the difference between a welded nipple and a threaded pipe nipple?',
-        a: 'A threaded pipe nipple is threaded at one or both ends for screwed joints. A welded nipple has a weld end, so it is fixed permanently to a pipe or vessel by welding.'
+        q: 'Which filler wire is used?',
+        a: 'Commonly ER308L for 304 and 304L, and ER316L for 316 and 316L. Your weld procedure has the final word.'
       },
       {
-        q: 'Which grade should I use to weld onto my tank or pipe?',
-        a: 'Match the nipple grade to the parent material, for example SS 304 nipple on SS 304 pipe. For welded 304 or 316 in corrosive service, the low-carbon 304L and 316L grades reduce the risk of weld-zone corrosion.'
+        q: 'Is a welded nipple made from welded pipe?',
+        a: 'Not always. The name describes the end that you weld. The nipple itself can be cut from seamless or welded pipe, so state which one you want.'
+      },
+      {
+        q: 'Can a TBE nipple be cut in half to make two?',
+        a: 'Yes, two weld-end nipples can be cut from one barrel nipple. Check that each half is long enough to keep the thread away from the weld heat.'
       },
       {
         q: 'Do you bevel the weld end?',
-        a: 'Yes. We supply plain-end or bevelled weld ends, and can machine the bevel angle to your welding procedure.'
-      },
-      {
-        q: 'Can you supply custom sizes and lengths?',
-        a: 'Yes. Send the size, length, schedule, thread type and weld-end detail for a quote.'
+        a: 'Yes. Plain or bevelled ends are both supplied, and the angle can follow your weld procedure.'
       }
     ],
     relatedSlugs: ['ss-threaded-pipe-nipple', 'ss-long-nipple', 'ss-barrel-nipple', 'ss-316-nipple'],
@@ -660,17 +660,17 @@ export const productsData = {
     title: 'SS 316 Nipple Manufacturer | Sunrise Industries',
     metaDescription: 'SS 316 and 316L nipples with high chloride and chemical resistance. Barrel, hex, close and reducing types. Made in Ahmedabad. Get a quote.',
     primaryKeywords: 'SS 316 nipple, stainless steel 316 nipple, SS 316L nipple, 316 pipe nipple manufacturer, SS 316 nipple Ahmedabad',
-    heroSubheading: 'Molybdenum-bearing SS 316 and 316L nipples for chemical, marine and pharmaceutical service.',
+    heroSubheading: 'Molybdenum-bearing SS 316 and 316L nipples for chemical, marine and pharma utility lines.',
     keyFeatures: [
       'Molybdenum content for chloride resistance',
-      'Suits marine, chemical and pharma lines',
+      'Suits marine, chemical and pharma utility lines',
       'Barrel, hex, close and reducing types',
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'SS 316 nipples are made from austenitic stainless steel containing about 2 to 3% molybdenum, which gives much better resistance to chlorides, acids and pitting than SS 304. This makes SS 316 the standard grade for saltwater, chemical processing and pharmaceutical piping.',
-      'Sunrise Industries supplies all common nipple types in SS 316 and low-carbon 316L: barrel, hex, close, reducing, hose and weld-end. SS 316L has lower carbon, which reduces corrosion risk in welded joints. Every nipple is threaded to BSP or NPT, and we can supply mill test certificates with the material on request.',
-      'If you are choosing between grades, 316 costs more than 304, so use it where chlorides, chemicals or cleanliness demands justify the difference.'
+      'SS 316 nipples hold 2 to 3% molybdenum, which SS 304 does not have. Engineers compare grades with a pitting number (PREN). SS 304 scores about 19, SS 316 about 25 and duplex 2205 about 35. A higher number means more salt before the metal pits.',
+      'That makes 316 the right nipple for salt air, chlorine dosing, dye houses, brine and many process chemicals. It is not proof against everything. Still or hot seawater, hydrochloric acid and strong bleach can attack it too.',
+      'We make barrel, hex, close, reducing, hose and weld-end nipples in 316 and 316L, with BSP or NPT threads. The mill test certificate is available on request, and on a 316 order it is worth asking for every time.'
     ],
     technicalSpecs: [
       { parameter: 'Grades', details: 'SS 316, SS 316L' },
@@ -685,31 +685,31 @@ export const productsData = {
     applications: [
       'Marine, offshore and coastal installations',
       'Chemical and petrochemical plants',
-      'Pharmaceutical and biotech piping',
-      'Food and beverage processing with salts or acids',
+      'Pharmaceutical and biotech plant utilities',
+      'Salt, brine and pickle plants (utility side)',
       'Desalination and water treatment',
       'Pulp, paper and textile plants'
     ],
     faqs: [
       {
-        q: 'What is an SS 316 nipple?',
-        a: 'An SS 316 nipple is a threaded pipe fitting made from 316 stainless steel, which contains molybdenum for better resistance to chlorides and chemicals.'
+        q: 'Is SS 316 the same as 1.4401, 1.4404 or A4?',
+        a: '1.4401 is the European number for 316 and 1.4404 is 316L. A4 is the name used for bolts of the same family. The American numbers are S31600 and S31603.'
       },
       {
-        q: 'What is the difference between SS 304 and SS 316 nipples?',
-        a: 'SS 316 contains molybdenum and resists chlorides, acids and pitting far better than SS 304. SS 304 is cheaper and works well in water, air and general service.'
+        q: 'Can I put SS 316 nipples into SS 304 fittings?',
+        a: 'Yes, they are close enough not to harm each other. The 304 fitting will still pit first, so change both on a salty line.'
       },
       {
-        q: 'When should I choose SS 316L?',
-        a: 'Choose 316L for welded assemblies in corrosive service. Its lower carbon content reduces carbide formation at the weld, which protects against corrosion near the joint.'
+        q: 'Can SS 316 nipples be used in seawater?',
+        a: 'Above the water and in salt spray, yes, if they are rinsed. For pipes that hold still or warm seawater, ask your engineer about duplex or other alloys.'
       },
       {
-        q: 'Is SS 316 worth the extra cost?',
-        a: 'Yes in chloride, marine, chemical and pharmaceutical service, where 304 can pit or corrode. For plain water and air lines, SS 304 is usually enough.'
+        q: 'When is SS 316 a waste of money?',
+        a: 'On clean town water, plant air and dry indoor lines away from the coast. SS 304 lasts well there.'
       },
       {
-        q: 'Do you provide test certificates?',
-        a: 'Yes. We can supply mill test certificates for SS 316 and 316L material on request.'
+        q: 'Do you give a certificate that shows molybdenum?',
+        a: 'Yes, a mill test certificate is available on request. Look for 2 to 3% molybdenum and match the heat number to the goods.'
       }
     ],
     relatedSlugs: ['ss-304-nipple', 'ss-hex-nipple', 'ss-barrel-nipple', 'ss-reducing-nipple'],
@@ -730,9 +730,9 @@ export const productsData = {
     name: 'SS 304 Nipple',
     h1: 'SS 304 Nipple Manufacturer in Ahmedabad',
     title: 'SS 304 Nipple Manufacturer | Sunrise Industries',
-    metaDescription: 'SS 304 and 304L nipples for water, air and food-grade lines. Barrel, hex, close and reducing types, BSP and NPT. Get a quote from Sunrise.',
+    metaDescription: 'SS 304 and 304L nipples for water, steam and plant air. Barrel, hex, close and reducing types, BSP and NPT. Get a quote from Sunrise.',
     primaryKeywords: 'SS 304 nipple, stainless steel 304 nipple, SS 304L nipple, 304 pipe nipple manufacturer, SS 304 nipple Ahmedabad',
-    heroSubheading: 'General-purpose SS 304 and 304L nipples for water, air, food and light chemical service.',
+    heroSubheading: 'General-purpose SS 304 and 304L nipples for water, steam, air and light chemical service.',
     keyFeatures: [
       'Most widely used stainless nipple grade',
       'Good corrosion resistance at lower cost',
@@ -740,9 +740,9 @@ export const productsData = {
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'SS 304 nipples are made from austenitic stainless steel containing roughly 18% chromium and 8% nickel. This chemistry gives good corrosion resistance, easy fabrication and a clean finish, and it is the most widely specified stainless grade for general piping.',
-      'Sunrise Industries supplies all common nipple types in SS 304 and low-carbon 304L: barrel, hex, close, reducing, hose and weld-end. They suit water, air, steam condensate, food and beverage lines, and mild chemical service. For marine or high-chloride environments, SS 316 is the better choice.',
-      'All nipples are threaded to BSP or NPT and checked before dispatch. Stock sizes ship quickly, and custom lengths and sizes are made to your drawing.'
+      'SS 304 nipples are the everyday choice for water, steam, plant air and light chemicals. The steel holds about 18% chromium and 8% nickel. The chromium forms a thin skin that heals itself when scratched, and that skin is what keeps rust away.',
+      'Salt is its weak point. A common guide for cold water is up to about 200 mg of chloride per litre for 304, and up to about 1,000 mg for 316. Many borewells pass the first figure, so test the water before you choose 304 for a borewell line.',
+      'We supply barrel, hex, close, reducing, hose and weld-end types in 304 and 304L, threaded to BSP or NPT. Threaded nipples suit the water, air and wash-down side of a food plant. Where food or milk flows through the pipe, use hygienic fittings.'
     ],
     technicalSpecs: [
       { parameter: 'Grades', details: 'SS 304, SS 304L' },
@@ -757,31 +757,31 @@ export const productsData = {
     applications: [
       'Water supply and distribution',
       'Compressed air and gas lines',
-      'Food, dairy and beverage processing',
+      'Hot and cold water in food and dairy plants',
       'Kitchen, restaurant and hospitality equipment',
       'Boilers and HVAC systems',
       'General industrial piping'
     ],
     faqs: [
       {
-        q: 'What is an SS 304 nipple?',
-        a: 'An SS 304 nipple is a threaded pipe fitting made from 304 stainless steel, the most common general-purpose grade, known for good corrosion resistance and low cost.'
+        q: 'Is SS 304 the same as 18/8 or 1.4301?',
+        a: 'Yes, in practice. 18/8 is the old trade name, 1.4301 is the European number, S30400 is the American number and SUS304 is the Japanese name.'
       },
       {
-        q: 'What is the difference between SS 304 and SS 304L?',
-        a: '304L has lower carbon content, which improves weld corrosion resistance. Use 304L for welded assemblies and 304 for standard threaded use.'
+        q: 'Do I need 304L for a threaded nipple?',
+        a: 'No. The low carbon in 304L only helps when the part is welded. If one end will be welded to a tank or header, order 304L.'
       },
       {
-        q: 'Can SS 304 nipples be used outdoors or near the sea?',
-        a: 'SS 304 resists normal weather, but chlorides and salt spray can cause pitting. For coastal and marine use, choose SS 316.'
+        q: 'Are SS 304 nipples food grade?',
+        a: 'The metal is widely used in food plants. A thread is the problem, because it traps residue. Use these nipples for water, air and cleaning points, not for lines that carry the product.'
       },
       {
-        q: 'Is SS 304 food grade?',
-        a: 'SS 304 is widely used in food, dairy and beverage equipment because it is corrosion-resistant and easy to clean. Confirm your specific compliance requirement before ordering.'
+        q: 'Can SS 304 nipples be used on hot water and steam?',
+        a: 'Yes, both are normal uses. Be careful under wet insulation on hot pipes, where salts build up and can crack 304.'
       },
       {
-        q: 'What sizes and types do you stock?',
-        a: 'We stock common sizes in barrel, hex, close and reducing types, and make custom sizes and lengths to your drawing.'
+        q: 'Why is my new 304 nipple showing brown spots?',
+        a: 'Usually it is iron from a steel brush, a grinder or a shared rack, not the nipple itself. Clean it with a stainless cleaner. If the spots return, have the grade tested.'
       }
     ],
     relatedSlugs: ['ss-316-nipple', 'ss-barrel-nipple', 'ss-hex-nipple', 'ss-close-nipple'],
@@ -812,9 +812,9 @@ export const productsData = {
       'SS 304 and 316, 1/8" to 4"'
     ],
     descriptionParagraphs: [
-      'An SS BSP nipple is a stainless steel nipple threaded to the British Standard Pipe (BSP) standard, which uses a 55° Whitworth thread form. BSP is the common pipe thread in India, the UK, Europe, Australia and much of Asia, so most Indian pumps, valves and plumbing fittings use it.',
-      'BSP comes in two forms. BSPT (also called R) is tapered and seals on the thread itself, usually with PTFE tape. BSPP (also called G) is parallel and seals with a washer or O-ring at the face. Sunrise Industries cuts both on all common nipple types, with BSPT to ISO 7-1 and BSPP to ISO 228-1.',
-      'The most common mistake is mixing thread standards. Tell us the thread on your existing fitting and we will match it, or send a sample and we will identify it.'
+      'BSP is the pipe thread used across India, the UK, Europe and much of Asia. It has a 55° shape and comes in two kinds, and most ordering mistakes come from not saying which.',
+      'The letters on a drawing tell you. R is a taper male thread. Rc is a taper female and Rp is a parallel female, and both seal against R with tape or paste. G is a parallel thread that does not seal by itself. It needs a washer or an O-ring at the face.',
+      'We cut BSPT to ISO 7-1 and BSPP to ISO 228-1 on barrel, hex, close, reducing and hose nipples, in SS 304 and 316.'
     ],
     technicalSpecs: [
       { parameter: 'Thread standard', details: 'BSPT (ISO 7-1, BS EN 10226), BSPP (ISO 228-1)' },
@@ -830,30 +830,30 @@ export const productsData = {
       'Indian and European pumps and valves',
       'Water supply and plumbing',
       'Process and chemical piping',
-      'Food and beverage equipment',
+      'Service lines in food and bottling plants',
       'Pneumatic and hydraulic systems',
       'Export orders for UK, Europe and Asia'
     ],
     faqs: [
       {
-        q: 'What is an SS BSP nipple?',
-        a: 'An SS BSP nipple is a stainless steel nipple with British Standard Pipe threads, which have a 55° Whitworth profile and are widely used in India and Europe.'
+        q: 'How do I know whether my port is G or Rc?',
+        a: 'Look at the face of the port. A smooth, flat face or a groove for a ring means G. A rough or curved face with a thread that narrows inside means Rc.'
       },
       {
-        q: 'What is the difference between BSPT and BSPP?',
-        a: 'BSPT is tapered and seals on the threads. BSPP is parallel and seals with a washer or O-ring. They are not interchangeable in a sealed joint, though a male BSPT can often screw into a female BSPP.'
+        q: 'Why does a 1/2" BSP thread measure 21 mm?',
+        a: 'The size names the old bore of the pipe, not the thread. The outside of a 1/2" BSP thread is 20.96 mm. Give the BSP name, not the measured figure.'
       },
       {
-        q: 'Can BSP and NPT threads be mixed?',
-        a: 'No. BSP uses a 55° thread angle and NPT uses 60°. Some sizes look similar but the threads do not mate cleanly, which causes leaks and thread damage.'
+        q: 'What do A and B mean after G 1/2?',
+        a: 'They are tolerance classes for parallel male threads. A is the closer fit and B is looser. If the drawing gives no letter, ask your designer.'
       },
       {
-        q: 'How can I tell if my fitting is BSP?',
-        a: 'Check the thread angle, pitch and whether it tapers. If you are unsure, send us a sample or a photo with the pipe size and we will identify it.'
+        q: 'Is BSP the same as a German Whitworth pipe thread?',
+        a: 'Yes, in practice. Older German drawings call the parallel thread DIN 259, which matches G. The taper one is DIN 2999, which matches R and Rp.'
       },
       {
-        q: 'Which BSP type should I order?',
-        a: 'Order BSPT when the joint seals on the thread with tape or sealant. Order BSPP when the joint seals at a face with a washer or O-ring.'
+        q: 'Can BSP and NPT be joined with more tape?',
+        a: 'No. The angles differ, 55° against 60°, so the tape hides a poor contact and fails later. Use an adaptor nipple.'
       }
     ],
     relatedSlugs: ['ss-npt-nipple', 'ss-barrel-nipple', 'ss-hex-nipple', 'ss-316-nipple'],
@@ -884,9 +884,9 @@ export const productsData = {
       'SS 304 and 316, 1/8" to 4"'
     ],
     descriptionParagraphs: [
-      'An SS NPT nipple is a stainless steel nipple threaded to the National Pipe Taper (NPT) standard, defined in ASME B1.20.1. NPT uses a 60° thread form with a 1:16 taper, and seals when the tapered threads wedge together, usually with PTFE tape or thread sealant.',
-      'NPT is the standard pipe thread in the USA and Canada and is widely used in oil, gas and process plants across the Middle East and Americas. It is also common on imported equipment in Indian plants. Sunrise Industries cuts NPT threads on all common nipple types and supplies them for export with proper packing.',
-      'Because NPT and BSP threads look alike but do not mate, always confirm the standard before ordering. Send a sample or drawing and we will match it.'
+      'NPT is the American taper pipe thread, defined in ASME B1.20.1. The flanks meet at 60° and the thread narrows by 1 in 16, so the joint wedges tight as it turns. You need it for American, Canadian and most oil and gas equipment.',
+      'Counting threads is the quickest check. NPT has 27 threads per inch at 1/8", 18 at 1/4" and 3/8", 14 at 1/2" and 3/4", 11.5 from 1" to 2", and 8 above that. BSP shares only the 14. So a 1/2" nipple needs an angle gauge, while a 1" nipple gives itself away by the count.',
+      'A 1/2" NPT joint goes in about four and a half turns by hand, then two or three more with a wrench. If it bottoms out sooner or later than that, stop and measure.'
     ],
     technicalSpecs: [
       { parameter: 'Thread standard', details: 'NPT (ASME B1.20.1)' },
@@ -909,24 +909,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS NPT nipple?',
-        a: 'An SS NPT nipple is a stainless steel nipple with National Pipe Taper threads, the standard American pipe thread defined in ASME B1.20.1.'
-      },
-      {
-        q: 'What is the difference between NPT and BSP threads?',
-        a: 'NPT has a 60° thread angle and BSP has a 55° angle. Their pitches also differ in some sizes. They look similar but do not seal properly together.'
-      },
-      {
         q: 'What is the difference between NPT and NPTF?',
-        a: 'NPT seals with tape or sealant. NPTF (dryseal, ASME B1.20.3) has tighter tolerances so threads seal on their own. Tell us if your application needs NPTF.'
+        a: 'NPT needs tape or paste to seal the small gap at the thread tips. NPTF (ASME B1.20.3) is made to crush that gap closed, so it can seal dry. Order NPTF only if the drawing says so.'
       },
       {
-        q: 'Where is NPT used?',
-        a: 'NPT is standard in the USA and Canada, and is common in oil and gas and imported industrial equipment across the Middle East and elsewhere.'
+        q: 'What is NPS thread?',
+        a: 'It is a straight American thread with the same pitch as NPT. Lamp parts and some hose ends use it. A straight thread does not wedge tight, so do not use it as an NPT joint.'
       },
       {
-        q: 'Do you export NPT nipples?',
-        a: 'Yes. We make NPT nipples in stock sizes and custom lengths and ship to 5+ countries with export-standard packing.'
+        q: 'How do I put tape on an NPT nipple?',
+        a: 'Wrap two or three turns in the direction the nipple screws in, and leave the first thread bare. On stainless, tape or paste also helps stop seizing.'
+      },
+      {
+        q: 'Can a 1/2" NPT nipple go into a BSP port?',
+        a: 'It may start, because both have 14 threads per inch. The angles differ, so it leaks or damages the port. Use an adaptor nipple with NPT at one end and BSP at the other.'
+      },
+      {
+        q: 'Do Indian plants use NPT?',
+        a: 'Yes, mostly on imported machines, instruments and refinery work. Water and air lines in the same plant are often BSP, so keep the two stocks apart.'
       }
     ],
     relatedSlugs: ['ss-bsp-nipple', 'ss-barrel-nipple', 'ss-hex-nipple', 'ss-316-nipple'],
@@ -957,9 +957,9 @@ export const productsData = {
       'SCH 40 and SCH 80'
     ],
     descriptionParagraphs: [
-      'An MS barrel nipple is a short mild steel pipe threaded on both ends with a plain section in the middle. It joins two female-threaded fittings or extends a threaded pipe run, and it is one of the most widely used low-cost nipples in general piping.',
-      'Sunrise Industries makes MS barrel nipples from carbon steel pipe in standard and heavy schedules. Black finish suits dry service such as air, oil, gas and fire lines. Galvanised finish adds a zinc coating for better rust protection in water and outdoor lines. Threads are cut cleanly to BSP or NPT and checked before dispatch.',
-      'Stock sizes ship quickly, and custom lengths and thread types are made to your drawing. For corrosive or food-grade service, see our SS Barrel Nipple.'
+      'An MS barrel nipple is a piece of mild steel pipe with a thread at both ends. It is the lowest-cost way to join two female fittings on fire, air, oil, steam and water lines, which is why contractors buy it by the carton.',
+      'Black or galvanised is the first decision. Black suits steam, oil, dry air and fire mains that will be painted. Galvanised suits cold water and outdoor lines. Neither is right for washing areas that stay wet all day.',
+      'Match the wall to the main pipe. Indian water and gas pipe to IS 1239 comes in light, medium and heavy class, while imported lines often use SCH 40 or SCH 80. We make nipples in BSP and NPT, in stock lengths or cut to your list.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel, carbon steel' },
@@ -981,24 +981,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS barrel nipple?',
-        a: 'An MS barrel nipple is a mild steel pipe piece threaded on both ends with a plain centre. It joins two female-threaded fittings.'
+        q: 'What do the colour bands on MS pipe mean?',
+        a: 'IS 1239 pipe is marked yellow for light, blue for medium and red for heavy class. Read the band on your main line and order the nipple in the same class.'
       },
       {
-        q: 'What is the difference between a black and a galvanised MS nipple?',
-        a: 'A black nipple has a plain oxide finish and suits dry service like air, oil and gas. A galvanised nipple has a zinc coating that resists rust, so it suits water and outdoor use.'
+        q: 'Which class do fire-fighting lines need?',
+        a: 'Read the tender. Many ask for medium or heavy class pipe with matching fittings. Light class pipe is too thin for a safe thread on a fire line.'
       },
       {
-        q: 'Should I use MS or SS nipples?',
-        a: 'MS costs much less and is strong, but it rusts in wet or corrosive conditions. Choose SS for corrosive, food-grade or marine service, and MS for general, dry or protected lines.'
+        q: 'Can GI nipples carry hot water or steam?',
+        a: 'Not a good idea. Zinc breaks down faster in hot water, above roughly 60°C. Use black steel for steam and stainless for hot water.'
       },
       {
-        q: 'Can galvanised nipples be used for hot water or steam?',
-        a: 'Galvanised coatings are intended for cold water and general use. For hot water, steam and high-temperature lines, black MS or stainless steel is usually preferred. Check your system rating.'
+        q: 'MS barrel nipple or SS barrel nipple?',
+        a: 'MS is right when the line is dry, painted or temporary. If you replace the same nipple every year or two because of rust, the stainless one is cheaper over its life.'
       },
       {
-        q: 'Do you make custom lengths?',
-        a: 'Yes. Send us a drawing or sample and we will make barrel nipples to your size, length, schedule and thread.'
+        q: 'Can I use black MS nipples for drinking water?',
+        a: 'No. They rust from inside and colour the water. Use galvanised, brass or stainless.'
       }
     ],
     relatedSlugs: ['ms-close-nipple', 'ms-hex-nipple', 'ss-barrel-nipple', 'ms-reducing-nipple'],
@@ -1029,9 +1029,9 @@ export const productsData = {
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'An MS hex nipple is a mild steel fitting with a hexagonal centre and male threads on both ends. It connects two female-threaded fittings and is tightened with a spanner, so it works in tight spaces where a pipe wrench won\'t fit.',
-      'Sunrise Industries machines MS hex nipples from steel hex bar on CNC lathes. Machining from solid bar gives a strong body, consistent threads and accurate dimensions. Zinc plating can be added to protect against rust in humid conditions.',
-      'MS hex nipples are a cost-effective choice for hydraulic, pneumatic, lubrication and machinery connections. Equal and reducing forms are available in custom sizes.'
+      'An MS hex nipple is a mild steel connector with a hex in the middle and a male thread on both sides. It is strong, cheap to make in quantity and easy to fit with a spanner. Machine builders use it on hydraulic, lubrication and air lines.',
+      'Zinc plating is the usual rust protection. A plated coat is thin, often 5 to 8 microns, so the thread still fits. Hot-dip galvanising is many times thicker and can clog a small thread, so it is rarely the right choice for a hex nipple.',
+      'We machine them from steel hex bar in 1/8" to 2", equal or reducing, black or zinc plated.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel, carbon steel' },
@@ -1052,24 +1052,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS hex nipple?',
-        a: 'An MS hex nipple is a mild steel fitting with a hexagonal centre and male threads on both ends. It joins two female-threaded fittings and is tightened with a spanner.'
+        q: 'Will it fit a BSP hydraulic hose?',
+        a: 'Check the end shape. BSP hoses usually seal on a 60° cone inside the nipple. A plain hex nipple has flat ends and will leak there, so write "60° cone seat" on the order if you need it.'
       },
       {
-        q: 'Why choose a hex nipple over a barrel nipple?',
-        a: 'The hex centre takes a spanner for easy tightening in confined spaces. It is also machined from bar for tighter accuracy.'
+        q: 'Which sealant should I use on oil lines?',
+        a: 'Thread sealing liquid or paste is safer than tape. Loose shreds of tape can travel with the oil and block a valve.'
       },
       {
-        q: 'Is zinc plating necessary?',
-        a: 'Plating is optional. Choose zinc plating for humid or outdoor use. Plain black finish suits indoor, oiled or dry systems.'
+        q: 'Can I weld an MS hex nipple?',
+        a: 'A plain black one, usually yes. Do not weld a zinc plated one until the zinc is removed, because the fumes are harmful and the weld turns porous.'
       },
       {
-        q: 'Can MS hex nipples be used in hydraulic systems?',
-        a: 'Yes. Carbon steel is widely used in hydraulic fittings. Confirm the pressure rating, thread type and seal method for your system before ordering.'
+        q: 'MS or stainless hex nipple?',
+        a: 'MS is the value choice on oily, dry and indoor machines. In washing areas, on wet floors or near the coast, stainless saves repeated changes.'
       },
       {
-        q: 'Can I get custom sizes?',
-        a: 'Yes. We machine MS hex nipples to your drawing, including custom lengths, thread combinations and finishes.'
+        q: 'Can MS and SS nipples share one water line?',
+        a: 'It is better not to. In water the mild steel rusts faster beside stainless. On dry air or oil it makes little difference.'
       }
     ],
     relatedSlugs: ['ms-barrel-nipple', 'ms-reducing-nipple', 'ss-hex-nipple', 'ms-close-nipple'],
@@ -1244,9 +1244,9 @@ export const productsData = {
       'Custom lengths made on request'
     ],
     descriptionParagraphs: [
-      'A brass barrel nipple is a short brass tube threaded on both ends with a plain section in the middle. It joins two female-threaded fittings or extends a threaded pipe run, and it is common in plumbing, gas, air and water systems.',
-      'Sunrise Industries makes brass barrel nipples on CNC machines from brass rod and tube. Brass machines cleanly, so threads are sharp and consistent, and the material resists corrosion in water and air without coating. It also conducts heat well and does not spark, which suits fuel and gas fittings.',
-      'Stock sizes are available, and custom lengths, thread types and sizes are made to your drawing.'
+      'A brass barrel nipple is a short length of brass with a male thread at each end and a plain part between. The plain part gives a pipe wrench somewhere to grip, and it carries the joint through a wall tile, a cabinet or a layer of insulation.',
+      'Allow for the thread when you pick a length. A 1/2" NPT end has about 13.6 mm of useful thread. A 50 mm nipple therefore leaves roughly 23 mm of plain body between the two threads.',
+      'We make them from brass rod and tube on CNC machines, plain or plated. Brass does not shed rust flakes, which keeps small jets, meters and regulators clear. It gets weaker as it heats up, so use steel or stainless nipples for steam.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Brass (CW617N, IS 319 or equivalent)' },
@@ -1267,24 +1267,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is a brass barrel nipple?',
-        a: 'A brass barrel nipple is a short brass pipe piece with male threads on both ends and a plain centre. It joins two female-threaded fittings.'
+        q: 'Brass or GI nipple for a water line?',
+        a: 'GI costs less, but once the zinc has gone it rusts from inside and narrows the bore. Brass stays clear. Do not alternate the two on one line, because the GI next to brass rusts faster.'
       },
       {
-        q: 'Why use brass instead of steel?',
-        a: 'Brass resists corrosion in water and air without coating, machines to fine threads, and does not spark. Steel is stronger and cheaper, but rusts unless coated.'
+        q: 'What is DZR brass and do I need it?',
+        a: 'DZR means dezincification resistant. In some waters ordinary brass slowly loses its zinc and turns weak and porous. Ask for a DZR grade such as CW602N on warm, soft or salty water.'
       },
       {
-        q: 'Is brass suitable for drinking water?',
-        a: 'Brass is widely used in water fittings, but drinking-water use may require specific compliance, such as low-lead or dezincification-resistant grades. Tell us your requirement before ordering.'
+        q: 'Can brass barrel nipples carry drinking water?',
+        a: 'They are widely used for it. Some countries limit the lead content, so check your local rule and state it on the order before the metal is bought.'
       },
       {
-        q: 'Can brass nipples be used for gas lines?',
-        a: 'Brass is used for LPG, natural gas and fuel fittings. Always follow your local gas code and confirm pressure rating and approvals for your installation.'
+        q: 'Can I use them on LPG and natural gas?',
+        a: 'Brass is common on gas fittings. Follow your gas code for the sealant, the pressure and the approvals your installation needs.'
       },
       {
-        q: 'Do you make custom lengths and plating?',
-        a: 'Yes. We make custom lengths and thread types, and can supply nickel or chrome plating on request.'
+        q: 'Is a chrome plated nipple weaker?',
+        a: 'No, the brass underneath is the same. Grip the plain part with a strap wrench, because pipe wrench teeth cut through the plating.'
       }
     ],
     relatedSlugs: ['brass-close-nipple', 'brass-hex-nipple', 'ms-barrel-nipple', 'ss-barrel-nipple'],
@@ -1314,9 +1314,9 @@ export const productsData = {
       'BSP and NPT threads'
     ],
     descriptionParagraphs: [
-      'A brass hex nipple is a brass fitting with a hexagonal centre and male threads on both ends. It connects two female-threaded fittings and is tightened with a spanner, which suits compact layouts where a pipe wrench won\'t fit.',
-      'Sunrise Industries machines brass hex nipples from hex bar on CNC lathes. Brass cuts cleanly, so threads are sharp and dimensions are consistent from batch to batch. The compact body suits plumbing, gas regulators, pneumatic lines, gauges and instrument fittings.',
-      'Equal and reducing forms are available, with natural, nickel or chrome finishes. Custom sizes are made to your drawing.'
+      'A brass hex nipple is turned from one piece of hexagon bar. It has a male thread on each side and a hex in the middle for the spanner. You find it between a regulator and a gauge, or between an air line and a tool.',
+      'Brass cuts fast and clean, so the metal is a bigger part of the price than the machine time. That makes hex size worth a look. A 19 mm brass bar weighs 2.65 kg per metre and a 17 mm bar weighs 2.12 kg. Both can carry a 1/4" thread, so the larger hex adds a quarter more metal for no gain in the joint.',
+      'We machine equal and reducing forms on CNC lathes, plain, nickel plated or chrome plated. If the nipple will carry warm or aggressive water, ask for dezincification-resistant brass when you enquire.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Brass (CW617N, IS 319 or equivalent)' },
@@ -1337,24 +1337,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is a brass hex nipple?',
-        a: 'A brass hex nipple is a brass fitting with a hexagonal centre and male threads at both ends. It joins two female-threaded fittings and is tightened with a spanner.'
+        q: 'Which spanner fits a 1/4" brass hex nipple?',
+        a: 'Thread standards do not fix the hex, so makers differ. A 1/4" BSP thread is about 13.2 mm across, so the hex is normally 14 mm or more. Write the size you want on the order.'
       },
       {
-        q: 'Why choose a hex nipple over a barrel nipple?',
-        a: 'The hex centre takes a spanner for easy tightening in tight spaces. It is also machined from bar, so dimensions are more accurate.'
+        q: 'How tight should a brass hex nipple be?',
+        a: 'On taper threads, screw it in by hand and then turn one to two turns with a spanner. Brass stretches quietly before it strips, so stop as soon as the joint holds.'
       },
       {
-        q: 'Are brass hex nipples available in reducing sizes?',
-        a: 'Yes. We make equal and reducing hex nipples. See our Brass Reducing Nipple page for reducing options.'
+        q: 'Can I screw a brass nipple into a steel or stainless port?',
+        a: 'Yes, on air and other dry lines. In wet or salty places two different metals in contact corrode faster, so use the same metal on both sides.'
       },
       {
-        q: 'Can I order OEM or custom hex nipples?',
-        a: 'Yes. We make custom sizes, thread combinations and finishes to your drawing, in small and bulk quantities.'
+        q: 'Can it be used on oxygen lines?',
+        a: 'Not straight from the box. Oxygen parts must be free of oil, and a normal machined nipple carries traces of cutting oil. State oxygen service on the enquiry so cleaning and packing can be discussed first.'
       },
       {
-        q: 'What finishes are available?',
-        a: 'Natural brass, nickel plated and chrome plated. Tell us the finish and the environment it will be used in.'
+        q: 'Is nickel or chrome plating worth it?',
+        a: 'Nickel stops brass turning dull inside panels. Chrome is mainly for plumbing that people see. Neither makes the nipple stronger.'
       }
     ],
     relatedSlugs: ['brass-barrel-nipple', 'brass-reducing-nipple', 'ms-hex-nipple', 'ss-hex-nipple'],
@@ -1523,7 +1523,7 @@ export const productsData = {
     ],
     descriptionParagraphs: [
       'An SS slip-on flange is a stainless steel flange with a bore slightly larger than the pipe, so the pipe slides into it before welding. It is fixed with a fillet weld at the top and a second weld inside, and bolted to a matching flange to join pipes, valves or equipment.',
-      'Sunrise Industries makes slip-on flanges from forged stainless steel to ASME B16.5. They are easier to align and cheaper than weld neck flanges, which makes them a common choice for water, air, food and general process lines at low to medium pressure. For high-pressure, high-temperature or cyclic service, a weld neck flange is the better pick.',
+      'Sunrise Industries makes slip-on flanges from forged stainless steel to ASME B16.5. They are easier to align and cheaper than weld neck flanges, which makes them a common choice for water, air, steam and general process lines at low to medium pressure. For high-pressure, high-temperature or cyclic service, a weld neck flange is the better pick.',
       'Faces, classes and bore sizes are made to your specification, with dimensional inspection before dispatch.'
     ],
     technicalSpecs: [
@@ -1538,9 +1538,9 @@ export const productsData = {
     ],
     applications: [
       'Water supply and wastewater plants',
-      'Food, dairy and beverage processing',
+      'Food and dairy plant utilities',
       'Chemical and process piping',
-      'Pharmaceutical lines',
+      'Pharma plant utility headers',
       'HVAC and fire lines',
       'General industrial piping'
     ],
@@ -1611,7 +1611,7 @@ export const productsData = {
       'High-pressure steam lines',
       'Chemical and process piping',
       'Power generation and boilers',
-      'Pharmaceutical and food-grade lines',
+      'Pharma and food plant steam headers',
       'Cyclic and high-temperature service'
     ],
     faqs: [
@@ -1682,7 +1682,7 @@ export const productsData = {
       'Test and hydrotest blanks',
       'Maintenance and inspection access points',
       'Chemical and process plants',
-      'Water, food and pharmaceutical lines'
+      'Water treatment and plant utility lines'
     ],
     faqs: [
       {
@@ -1731,9 +1731,9 @@ export const productsData = {
       'Class 150 to 600, SS 304 and 316'
     ],
     descriptionParagraphs: [
-      'An SS socket weld flange has a recessed socket into which the pipe is inserted before a single fillet weld is made around the outside. The bore of the flange matches the pipe bore, so flow is smooth, and the socket helps with alignment.',
-      'Sunrise Industries makes socket weld flanges from forged stainless steel to ASME B16.5. They are used on small-bore lines, usually 2 inches and smaller, in high-pressure service such as hydraulics, steam and chemical dosing. A small gap is left at the base of the socket during welding to allow for expansion.',
-      'Custom sizes, classes and facings are available on request.'
+      'A socket weld flange has a step inside its bore. The pipe slides in, rests just short of the step, and gets one fillet weld at the back. Fit-up is quick, and no weld metal enters the bore.',
+      'It fits small pressure lines for steam, hydraulics and chemical dosing. ASME B16.5 lists socket weld flanges up to 3 inch in Class 150, 300 and 600. Most users stop at 2 inch and move to weld neck above that.',
+      'Order by schedule, not size alone. The step has to match the inside of your pipe, so a Schedule 40 flange on a Schedule 80 pipe leaves a ledge that disturbs the flow.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'ASTM A182 F304, F304L, F316, F316L' },
@@ -1750,29 +1750,29 @@ export const productsData = {
       'Hydraulic and instrument piping',
       'Chemical dosing systems',
       'Steam and condensate lines',
-      'Pharmaceutical and food-grade systems',
+      'Steam and utility lines in pharma plants',
       'Skids and packaged equipment'
     ],
     faqs: [
       {
-        q: 'What is an SS socket weld flange?',
-        a: 'It is a stainless steel flange with a socket recess for the pipe. The pipe is inserted and welded with one fillet weld around the outside.'
+        q: 'Socket weld or slip-on flange?',
+        a: 'A slip-on flange has a straight bore and needs two fillet welds, one inside and one outside. A socket weld flange needs only the outside weld and lines the pipe up by itself.'
       },
       {
-        q: 'What is the difference between socket weld and slip-on flanges?',
-        a: 'A socket weld flange has a shoulder so the pipe seats in a recess and needs one outside weld. A slip-on flange needs two fillet welds and has no internal shoulder. Socket weld suits small-bore, higher-pressure lines.'
+        q: 'Is it suitable for lines that vibrate?',
+        a: 'Better than a threaded flange, but not as good as a weld neck. The fillet weld is where cracks start, so support small pipes close to pumps.'
       },
       {
-        q: 'Why leave a gap in the socket?',
-        a: 'A small gap (about 1.5 mm) at the base of the socket allows for weld shrinkage and thermal expansion, which reduces the risk of cracking.'
+        q: 'Which gasket and bolts do I need?',
+        a: 'The same as any other B16.5 flange of that size and class. Only the pipe side is different.'
       },
       {
-        q: 'What sizes are socket weld flanges used in?',
-        a: 'They are mostly used on small-bore pipe, 2 inches and smaller, although larger sizes are available on request.'
+        q: 'Can I use it for pharma or food product lines?',
+        a: 'It is a poor choice, because liquid stays in the gap at the socket. Use hygienic unions or clamp joints for product, and keep this flange for steam and utilities.'
       },
       {
-        q: 'Are they available in 316 and 316L?',
-        a: 'Yes. We make socket weld flanges in SS 304, 304L, 316 and 316L, and can supply mill test certificates.'
+        q: 'Do you make them in 316L?',
+        a: 'Yes, in SS 304, 304L, 316 and 316L. Choose the L grades, since every one of these flanges is welded.'
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-threaded-flange', 'ss-slip-on-flange', 'ss-blind-flange'],
@@ -1887,7 +1887,7 @@ export const productsData = {
       'Stainless and alloy piping with a cost-saving backing flange',
       'Lines that are dismantled and cleaned often',
       'Pipe spools that need rotational alignment',
-      'Food, dairy and pharmaceutical lines',
+      'Lines opened often for cleaning or inspection',
       'Chemical and process piping',
       'Water and wastewater systems'
     ],
@@ -2007,9 +2007,9 @@ export const productsData = {
       'Class 150 to 600, SS 304 and 316'
     ],
     descriptionParagraphs: [
-      'An SS long weld neck flange is a stainless steel weld neck flange with a hub that is extended well beyond the standard length. The long hub works as a nozzle neck, so it can be welded directly to a vessel, reactor, column or heat exchanger shell without a separate pipe piece.',
-      'Sunrise Industries makes long weld neck flanges from forged stainless steel. Hub lengths are not fixed by a standard size, so they are made to order, and common lengths are 6, 9 and 12 inches. The longer hub moves the weld away from the flange face and cuts the number of joints, which lowers leak risk and fabrication time.',
-      'Please give the nominal size, bore, hub length, class and face type for a quote.'
+      'A long weld neck (LWN) flange is a flange and a nozzle neck in one forging. Vessel makers use it where a normal nozzle would need a flange, a piece of pipe and a weld between them. The forging removes that weld and the X-ray that goes with it.',
+      'The barrel comes in three styles. A straight LWN barrel suits lower pressure. A heavy barrel (HB) and an equal barrel (EB) are thicker, and the designer may count that extra metal as reinforcement around the hole in the shell. Send the style named on the drawing.',
+      'We make them from forged SS 304 and 316 in Class 150 to 600. Hub lengths of 6, 9 and 12 inches are common, and others are made to order.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'ASTM A182 F304, F304L, F316, F316L' },
@@ -2031,24 +2031,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS long weld neck flange?',
-        a: 'It is a weld neck flange with an extended hub that works as a nozzle neck. It is welded directly to a vessel or shell.'
+        q: 'How is the length measured?',
+        a: 'Drawings differ. Some measure from the flange face, others from the back of the flange. Mark both points on a sketch, since the mistake shows up only when the vessel is being fitted.'
       },
       {
-        q: 'How is it different from a standard weld neck flange?',
-        a: 'The hub is much longer, so there is no need for a separate pipe piece between the flange and the vessel. A standard weld neck has a short hub meant for butt welding to a pipe.'
+        q: 'Is the bore the same as the pipe bore?',
+        a: 'Often not. An LWN flange is commonly bored to the nominal size, so a 2" flange has a bore near 50.8 mm. A 2" Schedule 40 pipe measures 52.5 mm. Give the bore in millimetres.'
       },
       {
-        q: 'What hub lengths are available?',
-        a: 'Hub length is made to order. Common lengths are 6, 9 and 12 inches, and other lengths can be made to your drawing.'
+        q: 'Does ASME B16.5 cover long weld neck flanges?',
+        a: 'It covers the flange part: outside diameter, bolt holes, thickness and face. The barrel is set by the vessel design, so send the drawing.'
       },
       {
-        q: 'Is it covered by ASME B16.5?',
-        a: 'ASME B16.5 covers the flange dimensions, but the hub length of a long weld neck flange is set by the manufacturer or purchaser, so give us your drawing or specification.'
+        q: 'Is it cheaper than a pipe nozzle?',
+        a: 'The flange costs more. You save a weld, its inspection and some shop time. It pays best on thick walls, high pressure and small nozzles.'
       },
       {
-        q: 'What details do I need to give for a quote?',
-        a: 'Send the nominal size, bore or schedule, hub length, pressure class, face type and grade. A drawing helps.'
+        q: 'Can the barrel end be shaped to the shell?',
+        a: 'Tell us at the enquiry stage. Many shops order it square and long, then trim it to the curve themselves.'
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-slip-on-flange', 'ss-reducing-flange', 'ss-blind-flange'],
@@ -2096,7 +2096,7 @@ export const productsData = {
       'Heat exchanger and vessel nozzles',
       'Line size changes at flanged joints',
       'Chemical and process piping',
-      'Water, food and pharmaceutical systems'
+      'Water and plant utility headers'
     ],
     faqs: [
       {
@@ -2148,9 +2148,9 @@ export const productsData = {
       'Sizes 1/8" to 4" NB'
     ],
     descriptionParagraphs: [
-      'An SS full coupling is a short stainless steel sleeve with internal (female) threads at both ends. It connects two male-threaded pipes or nipples in a straight line and is one of the most used fittings in threaded piping.',
-      'Sunrise Industries makes full couplings from stainless steel pipe and bar, with threads cut cleanly to BSP or NPT. Stainless steel keeps the joint corrosion resistant in water, food, chemical and marine lines, where carbon steel couplings would rust. Full couplings are often paired with our SS barrel and close nipples to build and extend pipe runs.',
-      'Stock sizes ship quickly, and custom lengths, thread types and sizes are made to your drawing.'
+      'An SS full coupling is a short sleeve with a female thread at each end. It joins two male-threaded pipes or nipples of the same size. In most Indian stores it is simply called a socket.',
+      'Each pipe goes only part of the way in. On a 1/2" NPT joint about 8 mm screws in by hand, and a wrench adds two or three turns. The two pipe ends should not meet in the middle. If they touch, the threads cannot tighten and the joint may weep.',
+      'We make these from stainless pipe and bar for water, air and general plant lines, in BSP or NPT. For lines with a pressure class on the drawing, use our forged SS Threaded Coupling instead.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2164,32 +2164,32 @@ export const productsData = {
     ],
     applications: [
       'Water supply and wastewater lines',
-      'Food, dairy and beverage processing',
+      'Water and air lines in food plants',
       'Chemical and process piping',
-      'Pharmaceutical lines',
+      'Pharma plant utility lines',
       'Marine and offshore installations',
       'Compressed air and general piping'
     ],
     faqs: [
       {
-        q: 'What is an SS full coupling?',
-        a: 'An SS full coupling is a stainless steel sleeve with female threads on both ends. It joins two male-threaded pipes or nipples in a straight line.'
+        q: 'Is an SS coupling the same as an SS socket?',
+        a: 'Yes. Both names mean a sleeve with female threads at both ends. Take care with "socket weld", which is a different part with no thread.'
       },
       {
-        q: 'What is the difference between a full and a half coupling?',
-        a: 'A full coupling has female threads on both ends for joining two pipes. A half coupling has one threaded end and one plain end that is welded onto a pipe or vessel.'
+        q: 'Should the female BSP thread be taper or parallel?',
+        a: 'A taper male thread seals in a taper socket (marked Rc) or in a parallel one made for it (marked Rp). A G-thread socket is made to seal with a washer, so do not rely on tape there.'
       },
       {
-        q: 'Can I use a full coupling with a nipple?',
-        a: 'Yes. A nipple has male threads, so a full coupling joins it to another male-threaded piece. Use matching threads, BSP with BSP and NPT with NPT.'
+        q: 'Can I open the line again at a full coupling?',
+        a: 'Only by turning one of the pipes, which is often impossible once the line is fixed. Fit a union where you need to open it.'
       },
       {
-        q: 'Which grade should I choose?',
-        a: 'SS 304 suits water, air and food lines. SS 316 resists chlorides and chemicals, so it suits marine, chemical and pharmaceutical use.'
+        q: 'Can I use a stainless coupling on GI pipe?',
+        a: 'It fits if the thread matches. On water lines the zinc and steel beside the joint will rust faster, because two different metals touch. Use an insulated union between them.'
       },
       {
-        q: 'Do you make custom sizes and lengths?',
-        a: 'Yes. Send a drawing or sample and we will make full couplings to your size, length, grade and thread type.'
+        q: 'How do I check a coupling when it arrives?',
+        a: 'Screw in a good nipple by hand. It should start easily, get tighter and stop after a few turns. If it runs through without resistance, the thread is too loose or parallel.'
       }
     ],
     relatedSlugs: ['ss-half-coupling', 'ss-reducing-coupling', 'ss-barrel-nipple', 'ss-close-nipple'],
@@ -2218,9 +2218,9 @@ export const productsData = {
       'SS 304 and 316, BSP and NPT'
     ],
     descriptionParagraphs: [
-      'An SS half coupling is a stainless steel coupling with an internal thread at one end and a plain, square-cut end at the other. The plain end is welded onto a pipe or the wall of a tank or vessel, and the threaded end gives a removable connection for a valve, gauge, sensor or drain.',
-      'Sunrise Industries makes half couplings from forged stainless steel and from bar, with threads cut to BSP or NPT. They are a simple way to add branch connections, drains, vents and instrument ports without a full tee. Use the same grade as the parent pipe or vessel so the weld keeps its corrosion resistance. For welded service, SS 304L and 316L reduce the risk of weld-zone corrosion.',
-      'Custom sizes, lengths and thread types are made to your drawing.'
+      'An SS half coupling has a female thread at one end and a flat end for welding. It turns a hole in a tank or a header into a threaded port for a gauge, a drain, a vent or a level switch.',
+      'Think about the curve. The weld end is cut square, so it sits well on a flat plate or a large tank. On a small pipe it touches at two points and leaves gaps at the sides. For small headers, ask for a contoured end or use a branch outlet fitting.',
+      'We make half couplings from forged stainless and from bar, in BSP or NPT, with Class 3000 and 6000 in the forged range.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2237,29 +2237,29 @@ export const productsData = {
       'Drain and vent points on tanks',
       'Instrument, gauge and sensor tappings',
       'Pressure vessel and reactor nozzles',
-      'Food, dairy and beverage tanks',
+      'Water, chemical and utility tanks',
       'Chemical and process skids'
     ],
     faqs: [
       {
-        q: 'What is an SS half coupling?',
-        a: 'It is a stainless steel coupling with a thread at one end and a plain end at the other. The plain end is welded to a pipe or vessel, and the threaded end takes a valve, gauge or fitting.'
+        q: 'Which size should I use for each instrument?',
+        a: 'Common tappings are 1/2" for pressure gauges and transmitters, 3/4" or 1" for temperature wells, and 1" or larger for drains. Check the instrument manual first.'
       },
       {
-        q: 'What is a half coupling used for?',
-        a: 'It is used for branch connections, drains, vents and instrument tappings on pipes, tanks and vessels, where a small threaded outlet is needed.'
+        q: 'Should the coupling sit on the wall or pass through it?',
+        a: 'Both are done. Set-on is quicker. Set-through is stronger and lets you weld inside too, but the hole must be larger. Your tank drawing should say which.'
       },
       {
-        q: 'What is the difference between a half coupling and a full coupling?',
-        a: 'A full coupling has threads on both ends and joins two pipes. A half coupling has one threaded end and one weld end, and is fixed permanently to a surface.'
+        q: 'Can I weld it on with the thread fitted?',
+        a: 'No. Heat ruins seals and can lock the parts together. Weld first, let it cool, then clean the thread with a tap.'
       },
       {
-        q: 'What do Class 3000 and 6000 mean?',
-        a: 'They are pressure ratings for forged threaded and socket weld fittings under ASME B16.11. Class 6000 has a thicker wall and handles higher pressure than Class 3000.'
+        q: 'Is half a full coupling the same thing?',
+        a: 'No. A cut coupling has thread up to the cut, so the weld runs into it. A proper half coupling is threaded from one end only.'
       },
       {
-        q: 'Which grade should I weld on?',
-        a: 'Match the half coupling to the parent material, for example 304 on 304 and 316 on 316. For welded corrosive service, use the low-carbon L grades.'
+        q: 'Which grade should I weld to an SS 304 tank?',
+        a: 'SS 304L. For a 316 tank use 316L. The low carbon protects the metal beside the weld.'
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-socket-weld-coupling', 'ss-welded-nipple', 'ss-threaded-flange'],
@@ -2305,7 +2305,7 @@ export const productsData = {
       'Instrument and gauge lines',
       'Process and chemical piping',
       'Water treatment systems',
-      'Food and beverage lines',
+      'Food plant service lines',
       'Compressed air systems'
     ],
     faqs: [
@@ -2355,9 +2355,9 @@ export const productsData = {
       'SS 304, 304L, 316, 316L'
     ],
     descriptionParagraphs: [
-      'An SS threaded coupling, in its forged form, is a stainless steel sleeve with internal threads made to ASME B16.11. The forged body is denser and stronger than a fitting machined from tube, so it suits higher pressure, vibration and demanding process service.',
-      'Sunrise Industries supplies forged threaded couplings in Class 3000 and Class 6000. Class 6000 has a thicker wall for higher pressure. Threads are cut to NPT as standard for B16.11 fittings, and BSP threads are available for Indian and European systems. Every piece is inspected for thread fit and dimensions before dispatch, and mill test certificates are available.',
-      'If your system uses lower pressure and general service, our SS Full Coupling is a lower-cost option.'
+      'This is the pressure version of the SS coupling: a heavy sleeve with female threads, made to ASME B16.11. The standard fixes its length, outside diameter and thread, so couplings from two makers fit the same drawing.',
+      'It lists three classes for threaded fittings: 2000, 3000 and 6000. We supply Class 3000 and 6000. The number is a class name, not a working pressure. The real limit comes from the matching pipe wall, the grade and the temperature.',
+      'NPT is the normal thread on B16.11 fittings. BSP is available for Indian and European lines, but say so clearly, because most people will assume NPT.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'ASTM A182 F304, F304L, F316, F316L' },
@@ -2379,24 +2379,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS threaded coupling?',
-        a: 'It is a stainless steel sleeve with internal threads, used to join two male-threaded pipes. The forged version follows ASME B16.11 and suits higher pressure.'
+        q: 'What should be marked on the coupling?',
+        a: 'Look for the maker, the grade (such as F316), the class, the size and a heat code. A coupling without a class mark should not go on a pressure line.'
       },
       {
-        q: 'What is the difference between Class 3000 and Class 6000?',
-        a: 'Both are pressure classes for forged fittings. Class 6000 has a thicker wall and a higher pressure rating than Class 3000 for the same size.'
+        q: 'Must the coupling be forged?',
+        a: 'ASME B16.11 also allows straight parts such as couplings to be cut from bar or seamless tube. If your specification insists on a forging, write ASTM A182 on the order.'
       },
       {
-        q: 'What is the difference between a forged and a standard coupling?',
-        a: 'A forged coupling is shaped from a solid billet, which gives a denser grain structure and higher strength. A standard coupling is made from pipe or bar and suits general-purpose lines.'
+        q: 'Can I seal weld a threaded coupling?',
+        a: 'Yes, if your piping code allows it. Join it without tape or paste, because they spoil the weld, and cover all the thread that shows.'
       },
       {
-        q: 'Are forged threaded couplings available in BSP?',
-        a: 'ASME B16.11 fittings are NPT as standard, but we can cut BSPT or BSPP threads for Indian and European systems on request.'
+        q: 'Which pipe goes with Class 3000?',
+        a: 'ASME B16.11 matches threaded Class 3000 to Schedule 160 pipe. Many plants use Schedule 80 with it, and then the pipe sets the limit.'
       },
       {
-        q: 'Do you provide test certificates?',
-        a: 'Yes. We can supply mill test certificates for the material on request.'
+        q: 'Threaded coupling or union?',
+        a: 'A coupling joins two pipes for good, unless one can be turned. A union opens without turning either pipe, so use it beside pumps and meters.'
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-socket-weld-coupling', 'ss-half-coupling', 'ss-threaded-flange'],
@@ -2424,9 +2424,9 @@ export const productsData = {
       'SS 304 and 316, 1/8" to 4"'
     ],
     descriptionParagraphs: [
-      'An SS socket weld coupling is a stainless steel sleeve with a socket recess at each end. The pipe is inserted into the socket and fixed with a fillet weld around the outside. It joins two plain-end pipes in a straight line and gives a permanent, leak-tight joint.',
-      'Sunrise Industries makes socket weld couplings from forged stainless steel to ASME B16.11 in Class 3000 and 6000. They are used on small-bore lines, mostly 2 inches and below, in high-pressure service such as chemical dosing, steam, hydraulics and instrument piping. A small gap is left at the base of the socket during welding to allow for expansion and weld shrinkage.',
-      'For lines that must be dismantled, a threaded coupling is the better choice.'
+      'An SS socket weld coupling joins two plain pipe ends in line. Each pipe slides into a socket and gets one fillet weld around the outside. The socket lines the pipes up by itself, so there is no bevel to cut and little fitting time.',
+      'We supply forged couplings to ASME B16.11 in Class 3000 and 6000. They are at home on small steam, condensate, hydraulic and dosing lines, mostly 2 inches and below, where a thread might work loose.',
+      'Know the limits before you standardise on them. A small crevice stays between the pipe and the socket, so they are a poor choice for product lines in food and pharma, and for fluids that attack crevices. Use butt-welded joints there.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'ASTM A182 F304, F304L, F316, F316L' },
@@ -2443,29 +2443,29 @@ export const productsData = {
       'Chemical dosing and injection lines',
       'Steam and condensate piping',
       'Hydraulic and instrument lines',
-      'Pharmaceutical and food-grade systems',
+      'Steam and utility lines in pharma plants',
       'Skids and packaged equipment'
     ],
     faqs: [
       {
-        q: 'What is an SS socket weld coupling?',
-        a: 'It is a stainless steel sleeve with a socket recess at each end. Pipes are inserted and fillet welded to form a permanent joint.'
+        q: 'Can a socket weld joint be X-rayed?',
+        a: 'Not usefully. The shape of a fillet weld hides faults from X-rays. Inspect it by eye for size and shape, then use a dye penetrant test. If your job needs X-ray, choose butt welds.'
       },
       {
-        q: 'What is the difference between a socket weld and a threaded coupling?',
-        a: 'A socket weld coupling is welded in, so it is permanent and leak-tight. A threaded coupling screws on, so it can be taken apart but may leak under vibration or thermal cycling.'
+        q: 'Socket weld or butt weld on a 1 inch line?',
+        a: 'Socket weld is quicker to fit and easier for the welder. Butt weld leaves a smooth bore with no crevice and stands up better to repeated bending. Pumps and compressors that shake are a reason to choose butt weld.'
       },
       {
-        q: 'Why leave a gap at the bottom of the socket?',
-        a: 'A gap of about 1.5 mm lets the pipe and weld expand and contract without cracking, and it prevents the weld from stressing the joint.'
+        q: 'Can the coupling be taken off and used again?',
+        a: 'No. The welds must be cut out, and the socket is spoiled. Put a union or a flange near any equipment that you need to remove.'
       },
       {
-        q: 'What sizes are socket weld couplings used in?',
-        a: 'They are mostly used for small-bore pipe, 2 inches and smaller. Larger sizes are available on request.'
+        q: 'Can I join two different pipe sizes?',
+        a: 'Not with an equal coupling. Ask for a reducing socket weld coupling and write the larger size first.'
       },
       {
-        q: 'Which class should I choose?',
-        a: 'Choose the class by your pressure and temperature. Class 3000 suits general service. Class 6000 has a thicker wall for higher pressure.'
+        q: 'Why does the socket look too loose on my pipe?',
+        a: 'It needs a small clearance so the pipe can slide in. If it rattles, check the pipe outside diameter. Some tubes are sold under the same inch name but are thinner than pipe.'
       }
     ],
     relatedSlugs: ['ss-threaded-coupling', 'ss-half-coupling', 'ss-socket-weld-flange', 'ss-full-coupling'],
@@ -2493,9 +2493,9 @@ export const productsData = {
       'BSP and NPT, 1/8" to 2"'
     ],
     descriptionParagraphs: [
-      'An SS hex coupling is a stainless steel coupling with a hexagonal outer body and female threads at both ends. It joins two male-threaded pipes or nipples, and the hex shape lets you tighten it with a spanner instead of a pipe wrench.',
-      'Sunrise Industries machines hex couplings from stainless steel hex bar on CNC lathes. Machining from solid bar gives accurate threads, a clean finish and consistent dimensions, which suits compact assemblies, instrumentation and equipment fittings where a round coupling is awkward to grip. Pair them with our SS Hex Nipples for a fully spanner-tight line.',
-      'Available in SS 304 and 316, in equal and reducing forms, and in custom sizes to your drawing.'
+      'An SS hex coupling joins two male threads, like a round coupling, but its outside is a hexagon. One spanner holds the coupling still while a second turns the pipe or gauge. Nothing twists, and the flats do not get chewed by a pipe wrench.',
+      'Ask how the inside is made. A coupling threaded straight through lets one pipe run in too far, which leaves too little thread for the other. A coupling with a plain band in the middle stops both sides at the right depth.',
+      'We machine these from SS 304 and 316 hex bar, in 1/8" to 2", equal or reducing. The part is one solid piece, so the wall is even all the way round.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 316' },
@@ -2510,30 +2510,30 @@ export const productsData = {
       'Instrumentation and gauge lines',
       'Compressed air and hydraulic systems',
       'Pumps, valves and compact manifolds',
-      'Food and beverage equipment',
+      'Air and water side of food machines',
       'Chemical dosing lines',
       'OEM machinery and skids'
     ],
     faqs: [
       {
-        q: 'What is an SS hex coupling?',
-        a: 'It is a stainless steel coupling with a hexagonal body and female threads on both ends. It joins two male-threaded pipes and is tightened with a spanner.'
-      },
-      {
-        q: 'Why choose a hex coupling over a round full coupling?',
-        a: 'The hex body takes a spanner, so you can tighten it in tight spaces where a pipe wrench will not fit. It is also machined from bar for tighter accuracy.'
-      },
-      {
         q: 'Is a hex coupling the same as a hex nipple?',
-        a: 'No. A hex coupling has female (internal) threads and joins two male parts. A hex nipple has male (external) threads and joins two female parts.'
+        a: 'No. The coupling has threads inside and joins two male parts. The hex nipple has threads outside and joins two female parts. Order lists mix them up often, so write "female x female".'
       },
       {
-        q: 'Are reducing hex couplings available?',
-        a: 'Yes. We make equal and reducing hex couplings, and can machine custom size combinations.'
+        q: 'Can I use it to mount a pressure gauge?',
+        a: 'Yes. Many gauges have a parallel G thread that seals on a flat washer at the bottom of the port. Ask for a flat seat inside if your gauge is that type.'
       },
       {
-        q: 'What size range do you offer?',
-        a: 'Standard sizes run from 1/8" to 2". Larger sizes can be made on request, depending on bar availability.'
+        q: 'Which hex size will a 1/2" coupling have?',
+        a: 'The thread alone is about 21 mm across, so the hex is usually 27 mm or larger. Give your size if the couplings sit side by side.'
+      },
+      {
+        q: 'Can one side be BSP and the other NPT?',
+        a: 'Yes, it is a common way to join two standards. Have one side marked and keep these in their own bin.'
+      },
+      {
+        q: 'Does a hex coupling have a pressure class?',
+        a: 'Not by itself. Class 3000 and 6000 belong to fittings made to ASME B16.11. For a bar-machined part, send the pressure so the wall can be checked.'
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-hex-nipple', 'ss-reducing-coupling', 'ss-hex-reducing-nipple'],
@@ -2561,9 +2561,9 @@ export const productsData = {
       'SS 304 and 316, BSP and NPT'
     ],
     descriptionParagraphs: [
-      'An SS extended coupling is a stainless steel coupling made longer than a standard full coupling. The extra length gives deeper thread engagement, bridges a larger gap between two pipe ends, and reaches through thick walls, flanges or insulation.',
-      'Sunrise Industries makes extended couplings from stainless steel bar and pipe, with female threads cut to BSP or NPT at both ends. Because length is the key specification, each piece is cut to order and checked for thread alignment. The longer thread engagement adds strength and stability where pipes carry vibration or side load.',
-      'Send us the size, overall length, thread type and grade for a quote.'
+      'An SS extended coupling is a long sleeve with a female thread at each end. It passes a connection through a wall, a floor slab or thick insulation, so both ends can be reached with a tool.',
+      'Only the ends are threaded. The middle is a plain bore, which keeps the flow smooth and the cost down. Say how deep the thread should go at each end. A normal depth is about the same as in a standard coupling of that size.',
+      'We make them from stainless bar for short lengths and from pipe for longer ones. Lengths of 100 and 150 mm are common.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2577,7 +2577,7 @@ export const productsData = {
     ],
     applications: [
       'Tank and vessel wall connections',
-      'Pump and motor shaft assemblies',
+      'Wall, floor and terrace crossings',
       'Bridging gaps between pipe ends',
       'Through-insulation connections',
       'Chemical and process skids',
@@ -2585,24 +2585,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS extended coupling?',
-        a: 'It is a stainless steel coupling that is longer than a standard full coupling. It gives deeper thread engagement and bridges a larger gap.'
+        q: 'How do I work out the length?',
+        a: 'Add the wall, the plaster or cladding on both sides, and the insulation. Then add enough to get a spanner on each end.'
       },
       {
-        q: 'How is an extended coupling different from a full coupling?',
-        a: 'A full coupling is short and sized to join two pipes end to end. An extended coupling has a longer body for deeper engagement, reaching through walls or covering a gap.'
+        q: 'Extended coupling or long nipple through a wall?',
+        a: 'The coupling gives two female ports, flush with the wall if you like. The long nipple gives two male ends that stick out. Choose by the parts you will fit on each side.'
       },
       {
-        q: 'How long can an extended coupling be?',
-        a: 'Length is made to order. Common lengths are 100 mm and 150 mm, and longer pieces are possible depending on size and material.'
+        q: 'Can it stop water coming through the wall?',
+        a: 'Not by itself. Ask for a flange or collar welded around the middle, called a puddle flange, for tanks, basements and terraces.'
       },
       {
-        q: 'Does the extra length make the joint stronger?',
-        a: 'Longer thread engagement spreads load across more threads, which helps against vibration and side load. Pressure rating still depends on size, grade and wall thickness.'
+        q: 'Does extra length make it stronger?',
+        a: 'No. The pressure limit comes from the wall and the grade. A long part also bends more easily, so do not hang weight on it.'
       },
       {
-        q: 'What details do I need to give for a quote?',
-        a: 'Send the nominal size, overall length, thread type and standard, and grade. A sketch or sample helps.'
+        q: 'Which grade should be buried in concrete?',
+        a: 'SS 304 is usual inland. Near the coast, or where the concrete stays wet with salty water, use SS 316.'
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-long-nipple', 'ss-half-coupling', 'ss-threaded-coupling'],
@@ -2630,9 +2630,9 @@ export const productsData = {
       'Made from pipe or tube to your size'
     ],
     descriptionParagraphs: [
-      'An SS welded coupling is a stainless steel sleeve with plain ends and no threads. It joins two pipes or tubes in a straight line by welding, which gives a permanent, leak-tight joint with no thread to loosen.',
-      'Sunrise Industries makes welded couplings from stainless steel pipe and tube, cut square or bevelled to suit your welding procedure. Because there is no thread, the joint suits vibration, thermal cycling and hygienic service, where threaded joints can loosen or trap residue. For corrosive or welded service, SS 304L and 316L reduce the risk of weld-zone corrosion.',
-      'Custom sizes, lengths and end preparations are made to your drawing.'
+      'An SS welded coupling is a plain sleeve with no thread. It is welded between two pipes, or over a joint, to make a line that will never be opened. No thread means nothing to loosen when the line shakes or heats and cools.',
+      'It is also a repair part. Cut out a damaged length, weld a coupling into the gap, and the line is whole again without moving the pipes on each side. Measure the gap cold, and leave the root gap your welder needs at both ends.',
+      'We cut them from stainless pipe and tube in SCH 10, 40 and 80, square or bevelled, to the length on your list.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2646,32 +2646,32 @@ export const productsData = {
     ],
     applications: [
       'Permanent welded pipelines',
-      'Hygienic food, dairy and beverage lines',
-      'Pharmaceutical and clean process piping',
+      'Hidden, buried and boxed-in pipework',
+      'Pharma and clean utility piping',
       'Chemical and process plants',
       'Vibration and thermal cycling service',
       'Repair and extension of existing lines'
     ],
     faqs: [
       {
-        q: 'What is an SS welded coupling?',
-        a: 'It is a plain-end stainless steel sleeve that joins two pipes or tubes by welding. It has no threads, so the joint is permanent.'
+        q: 'Why not weld the two pipes directly?',
+        a: 'If they meet and line up, do that, because it is one weld and not two. A coupling helps when there is a gap to fill or a damaged piece to replace.'
       },
       {
-        q: 'What is the difference between a welded and a threaded coupling?',
-        a: 'A welded coupling is fixed by welding and cannot be removed without cutting. A threaded coupling screws on and can be taken apart, but may loosen under vibration.'
+        q: 'Do I need argon inside the pipe?',
+        a: 'For stainless, yes. Without it the inside of the weld turns black and rough, called sugaring, and it rusts first. Purge until the weld has cooled.'
       },
       {
         q: 'How is it different from a socket weld coupling?',
-        a: 'A socket weld coupling has a socket recess where the pipe seats, and uses fillet welds. A welded coupling has plain ends and is joined by butt or fillet welds, depending on the fit.'
+        a: 'The socket type has a step inside for the pipe to slide into and is fillet welded. This one has plain ends and is normally butt welded.'
       },
       {
-        q: 'Which grade is best for welding?',
-        a: 'Use the same grade as the pipe. For corrosive service, choose 304L or 316L, whose lower carbon content reduces the risk of corrosion near the weld.'
+        q: 'Can it be used on hygienic lines?',
+        a: 'Only with a smooth, fully purged weld that your quality team accepts. State the inside finish on the order. For lines that must be opened, use clamp unions.'
       },
       {
-        q: 'Can you supply bevelled ends?',
-        a: 'Yes. We supply plain square-cut or bevelled ends to suit your welding procedure.'
+        q: 'What must match my pipe?',
+        a: 'Outside diameter, wall and grade. If one wall is thicker, the inside edges do not meet and the weld is weak on one side.'
       }
     ],
     relatedSlugs: ['ss-socket-weld-coupling', 'ss-full-coupling', 'ss-welded-nipple', 'ss-forged-coupling'],
@@ -2699,9 +2699,9 @@ export const productsData = {
       'Class 3000 and 6000'
     ],
     descriptionParagraphs: [
-      'An SS forged coupling is a stainless steel coupling shaped from a solid billet by forging and then machined to final size. Forging aligns the grain structure along the part, so a forged coupling is denser and tougher than one cut from pipe or bar.',
-      'Sunrise Industries supplies forged couplings in ASTM A182 grades F304, F304L, F316 and F316L, to ASME B16.11 in Class 3000 and 6000. Both threaded and socket weld ends are available. Forged couplings are the usual choice for high-pressure, high-temperature, vibrating and hazardous service in oil, gas, chemical and power plants, where a failed joint would be costly or unsafe.',
-      'For general water and air lines at low pressure, our SS Full Coupling is a lower-cost option.'
+      'A forged coupling starts as a hot stainless billet that is pressed to shape and then machined. Pressing closes small voids in the metal, so the finished part resists cracking under pressure, shock and changing temperature.',
+      'We supply ASTM A182 grades F304, F304L, F316 and F316L to ASME B16.11, Class 3000 and 6000, threaded or socket weld. After forging, the standard requires heat treatment (solution annealing), which restores the rust resistance.',
+      'These parts normally sit behind a specification, so the paper is half the order. Send the specification page with the enquiry and nothing has to be added later.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'ASTM A182 F304, F304L, F316, F316L' },
@@ -2723,24 +2723,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS forged coupling?',
-        a: 'It is a stainless steel coupling shaped from a solid billet by forging and machined to size. It is stronger and denser than a coupling cut from pipe or bar.'
+        q: 'How can I tell forged from bar-machined?',
+        a: 'From outside, you often cannot. The certificate tells you: ASTM A182 is a forging, while A276 or A479 is bar. Read the standard, not the photograph.'
       },
       {
-        q: 'Why choose forged over standard couplings?',
-        a: 'Forging gives a continuous grain flow, which resists cracking under pressure, vibration and temperature swings. Standard couplings suit lower pressure, general service.'
+        q: 'What is an IGC test?',
+        a: 'It is a lab test for rust between the grains of the steel, often ASTM A262 Practice E. Ask for it when the coupling will be welded and used with corrosive fluid.'
       },
       {
-        q: 'What does ASTM A182 mean?',
-        a: 'It is the standard for forged or rolled alloy and stainless steel pipe flanges, forged fittings and valves for high-temperature service. F304 and F316 are the stainless grades within it.'
+        q: 'Can forged couplings be used in sour gas service?',
+        a: 'That needs material that meets NACE MR0175, including a hardness limit. Write it on the enquiry, because it affects the material that is bought.'
       },
       {
-        q: 'Do forged couplings come with socket weld ends?',
-        a: 'Yes. We supply both threaded and socket weld forged couplings. Tell us which end type your piping uses.'
+        q: 'Threaded or socket weld ends?',
+        a: 'Threaded can be undone and needs no welder. Socket weld does not leak at a thread and suits hot, shaking lines. Your piping specification normally decides.'
       },
       {
-        q: 'Can you supply test certificates?',
-        a: 'Yes. We can supply mill test certificates for the forged material on request, along with dimensional inspection reports.'
+        q: 'Do you supply test certificates?',
+        a: 'Yes, mill test certificates and dimensional reports are available on request. Agree the certificate type before the order is placed.'
       }
     ],
     relatedSlugs: ['ss-threaded-coupling', 'ss-socket-weld-coupling', 'ss-half-coupling', 'ss-weld-neck-flange'],
@@ -2771,9 +2771,9 @@ export const productsData = {
       'Cut to length on request'
     ],
     descriptionParagraphs: [
-      'An SS round tube is a hollow stainless steel section with a circular cross section, specified by outside diameter (OD) and wall thickness. It is used for structures, handrails, frames, process lines and equipment where strength, corrosion resistance and a clean look are needed.',
-      'Sunrise Industries stocks SS round tubes in grades 304, 304L, 316 and 316L, in seamless and welded forms. Standard lengths are 6 metres, and we cut to size for fabrication jobs. Finish options include satin, 2B and polished, so the same tube can serve structural use or visible architectural work.',
-      'Tube is sized by OD, while pipe is sized by nominal bore. If you are not sure which you need, send us the size and use and we will confirm.'
+      'SS round tube is sold by outside diameter and wall. It covers two very different jobs: visible work such as handrails and furniture, and plant work such as heat exchangers and process lines. The tube may look the same, but the standard behind it is not.',
+      'ASTM A554 is for structural and decorative tube. ASTM A269 is for general corrosion service. ASTM A249 is for boilers, condensers and heat exchangers. ASTM A312 is pipe, sold by nominal bore. Put the standard on the order, because A554 tube is not pressure tested as a rule.',
+      'We stock 304, 304L, 316 and 316L in seamless and welded form, 6 mm to 219 mm outside diameter, in 6 m lengths or cut to size.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L, 316, 316L' },
@@ -2795,24 +2795,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an SS round tube?',
-        a: 'It is a hollow stainless steel section with a circular cross section, sized by outside diameter and wall thickness.'
+        q: 'Which size suits a stainless handrail?',
+        a: 'Most handrails are 38.1 or 50.8 mm in outside diameter with a 1.5 or 2 mm wall. Post spacing and crowd load decide the wall, so have your engineer check it.'
       },
       {
-        q: 'What is the difference between a tube and a pipe?',
-        a: 'Tube is sized by outside diameter and wall thickness and is made to tighter tolerances. Pipe is sized by nominal bore and schedule and is mainly used to carry fluids.'
+        q: 'Can I cut a pipe thread on SS tube?',
+        a: 'Not on thin tube. The thread would cut most of the wall away. Use Schedule 40 or 80 pipe for threads, or weld a threaded nipple to the tube.'
       },
       {
-        q: 'Which grade should I choose, 304 or 316?',
-        a: 'SS 304 suits indoor, food and general use. SS 316 resists chlorides and chemicals, so it suits marine, coastal and chemical environments.'
+        q: 'What do 180, 240 and 320 grit mean?',
+        a: 'They describe the polishing belt. 180 grit gives a coarser brushed look, 320 grit a finer one. Outdoors, a finer finish holds less dirt and salt.'
       },
       {
-        q: 'Do you cut tubes to length?',
-        a: 'Yes. We supply 6 m standard lengths and cut to size for fabrication, with a small cutting allowance.'
+        q: 'How tightly can SS tube be bent?',
+        a: 'A bend radius of two to three times the diameter is common on a mandrel bender. Thin walls need a larger radius or they wrinkle.'
       },
       {
-        q: 'What finishes are available?',
-        a: 'We supply 2B, satin and polished finishes, and mirror polish on request. Tell us whether the tube is structural or visible.'
+        q: 'Do I need seamless tube?',
+        a: 'For railings and frames, no. Welded tube costs less and has a more even wall. Seamless is chosen for high pressure or where a specification asks for it.'
       }
     ],
     relatedSlugs: ['ss-square-tube', 'ss-seamless-tube', 'ss-welded-tube', 'ss-mirror-polished-tube'],
@@ -3254,9 +3254,9 @@ export const productsData = {
       'Cut to length on request'
     ],
     descriptionParagraphs: [
-      'An MS round tube is a hollow mild steel section with a circular cross section. It is made by rolling steel strip and welding the seam by electric resistance welding (ERW), which gives a strong, uniform tube at low cost.',
-      'Sunrise Industries supplies MS round tubes in black and galvanised finish, to IS 1161 and ASTM A500. Standard length is 6 metres, and we cut to size. Black tube is oiled or plain and suits indoor and painted structures. Galvanised tube has a zinc coating that resists rust, so it suits outdoor and humid use.',
-      'MS tube is much cheaper than stainless, so it is the practical choice for structures, frames and machinery where corrosion is not severe or the part will be painted.'
+      'MS round tube is structural tube: sheds, scaffolding, poles, gates and machine frames. Steel strip is rolled into a circle and welded along one seam (ERW), which keeps the wall even and the price low.',
+      'IS 1161 grades it by strength. YST 210 yields at 210 MPa and YST 240 at 240 MPa. Two tubes of the same size can carry different loads, so the grade belongs on the order and on the bundle tag.',
+      'We supply 21 mm to 219 mm outside diameter in black and galvanised, in 6 m lengths or cut to size. Wipe off the mill oil before you paint, or the primer peels in sheets.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Mild steel (IS 1161 YST 210/240, ASTM A500)' },
@@ -3277,24 +3277,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is an MS round tube?',
-        a: 'It is a hollow mild steel section with a circular cross section, made by ERW welding, used for structures and fabrication.'
+        q: 'What size is scaffolding tube?',
+        a: 'Usually 48.3 mm outside diameter, which the trade calls 40 NB, with a wall of about 3.2 or 4 mm. Couplers are made for that diameter, so do not swap it for 50 mm tube.'
       },
       {
-        q: 'What is the difference between black and GI tube?',
-        a: 'Black tube has a plain steel or oiled surface and is usually painted. GI tube has a zinc coating that resists rust, so it suits outdoor and humid places.'
+        q: 'Is 50 NB tube 50 mm across?',
+        a: 'No. NB is a name, not a measurement. 50 NB is 60.3 mm outside. Give the outside diameter and the wall in millimetres.'
       },
       {
-        q: 'What is the difference between an MS tube and an MS pipe?',
-        a: 'Tube is specified by outside diameter and used mainly for structure and mechanical work. Pipe is specified by nominal bore and schedule and is used to carry fluids.'
+        q: 'Black or galvanised for an outdoor pole?',
+        a: 'Galvanised. Poles rust first at ground level, where water sits, so add a concrete collar or a coat of bitumen there.'
       },
       {
-        q: 'Which standard applies to MS round tube?',
-        a: 'IS 1161 covers steel tubes for structural purposes, and IS 3589 covers pipes for water and sewage. ASTM A500 is the American standard for structural tube.'
+        q: 'Can MS round tube be used to carry water?',
+        a: 'Choose pipe made for it, such as IS 1239. Structural tube is not sold with a leak test as a rule.'
       },
       {
-        q: 'Do you cut to size?',
-        a: 'Yes. We supply 6 m lengths and cut to your sizes for fabrication jobs.'
+        q: 'Can it be bent into arches?',
+        a: 'Yes, on a roller or a pipe bender. Keep the weld seam on the side of the bend, not on the outside or inside of the curve.'
       }
     ],
     relatedSlugs: ['ms-square-tube', 'ms-rectangular-tube', 'ss-round-tube', 'ss-welded-tube'],
@@ -3462,9 +3462,9 @@ export const productsData = {
       'ASTM A240 with mill test certificate'
     ],
     descriptionParagraphs: [
-      'SS 304 sheet is flat stainless steel made from the most widely used grade, containing about 18% chromium and 8% nickel. It resists corrosion in air, water, food and many mild chemicals, forms and welds easily, and keeps a clean, hygienic surface.',
-      'Sunrise Industries stocks SS 304 and low-carbon 304L sheets in cold-rolled thicknesses up to 6 mm. Common finishes are 2B (smooth, matte-bright), BA (bright annealed, reflective) and No. 4 (brushed satin). Standard sheet sizes are 1000 x 2000 mm, 1250 x 2500 mm and 1500 x 3000 mm, and we cut to size for fabrication jobs.',
-      'For coastal, chemical or chloride-heavy use, choose SS 316 sheet instead.'
+      'SS 304 sheet is the standard stainless sheet for kitchens, food plants, panels, ducts and tanks. It bends, welds and polishes well, and it stays clean with ordinary washing.',
+      'Thickness decides most of the price. As a starting point, cabinets and cladding use 0.8 to 1 mm, counters and sinks 1.2 to 1.5 mm, and tanks and hoppers 2 to 3 mm. Your fabricator should confirm the figure against the load and the span.',
+      'We hold 304 and 304L up to 6 mm in 2B, BA and No. 4 finish, in 1000, 1250 and 1500 mm widths, and cut to size. For panels that people will see, order the whole job from one lot. Shade and grain can differ slightly between lots.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 304, 304L' },
@@ -3486,24 +3486,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is SS 304 sheet?',
-        a: 'SS 304 sheet is flat stainless steel made from grade 304, which contains about 18% chromium and 8% nickel. It is the most common general-purpose stainless sheet.'
+        q: 'Is J4 or JT sheet the same as SS 304?',
+        a: 'No. J4 and JT are low-nickel 200-series grades sold widely in India. They look the same and cost less, but they rust sooner in wet kitchens and near salt. A certificate for 304 shows at least 8% nickel.'
       },
       {
-        q: 'What is the difference between 304 and 304L?',
-        a: '304L has lower carbon, which improves corrosion resistance in welded areas. Use 304L for heavy welding and 304 for general fabrication.'
+        q: 'What does an SS 304 sheet weigh?',
+        a: 'A 1 mm sheet of 1250 x 2500 mm weighs about 24.8 kg. An 8 x 4 foot sheet of the same thickness weighs about 23.6 kg.'
       },
       {
-        q: 'What do 2B, BA and No. 4 finishes mean?',
-        a: '2B is a smooth, matte-bright mill finish for general use. BA is bright annealed with a mirror-like shine. No. 4 is a brushed satin finish that hides scratches, popular for kitchens and cladding.'
+        q: 'What is the difference between 2B, BA and No. 4?',
+        a: '2B is the smooth grey mill finish and costs the least. BA is bright and reflects like a soft mirror. No. 4 is brushed, and its fine lines hide small scratches.'
       },
       {
-        q: 'Is SS 304 magnetic?',
-        a: 'Annealed 304 is non-magnetic, but cold working can make it slightly magnetic. This does not affect its corrosion resistance.'
+        q: 'Is a magnet a fair test for SS 304 sheet?',
+        a: 'No. A flat sheet is almost non-magnetic, but bends and pressed corners of real 304 can pull a magnet. Test the chemistry instead.'
       },
       {
-        q: 'Do you cut sheets to size?',
-        a: 'Yes. We stock standard sheets and cut to your size for fabrication. Send the dimensions, thickness and finish for a quote.'
+        q: 'How tight can I bend SS 304 sheet?',
+        a: 'An inside radius equal to the sheet thickness is a safe start. It springs back more than mild steel, so bend a trial piece first.'
       }
     ],
     relatedSlugs: ['ss-316-sheet', 'ss-perforated-sheet', 'ss-plate', 'ss-decorative-sheet'],
@@ -3532,9 +3532,9 @@ export const productsData = {
       'ASTM A240 with mill test certificate'
     ],
     descriptionParagraphs: [
-      'SS 316 sheet is flat stainless steel made from grade 316, which adds about 2 to 3% molybdenum to the 304 chemistry. The molybdenum gives much better resistance to chlorides, acids and pitting, so 316 is called marine grade and is used where 304 would stain or corrode.',
-      'Sunrise Industries stocks SS 316 and 316L sheets in cold-rolled thicknesses up to 6 mm, in 2B, BA and No. 4 finishes. 316L has lower carbon, which protects welded areas from corrosion. Sheets are cut to size for fabrication, and mill test certificates are available.',
-      '316 costs more than 304, so choose it where salt, chemicals, cleaning agents or hygiene rules justify it.'
+      'SS 316 sheet is stainless steel with 2 to 3% molybdenum. That addition slows pitting, the small deep holes that salt and chlorides make in SS 304. It is the usual choice for coastal cladding, chemical tanks, dosing panels and pharmaceutical equipment.',
+      'Surface finish matters as much as grade near the sea. A smooth finish holds less salt than a coarse one. Fix brushed panels with the grain running up and down, so rain can wash the salt off. Rinse sheltered panels by hand, because rain never reaches them.',
+      'We hold SS 316 and 316L sheets up to 6 mm in 2B, BA and No. 4 finish, and cut them to size. Choose 316L if the sheet will be welded. Much of the market supplies one sheet certified as both 316 and 316L, which keeps stock simple.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'SS 316, 316L' },
@@ -3556,24 +3556,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What is SS 316 sheet?',
-        a: 'It is flat stainless steel made from grade 316, which contains molybdenum for better resistance to chlorides, acids and pitting than 304.'
+        q: 'How can I tell SS 316 sheet from SS 304?',
+        a: 'Not by eye and not with a magnet. Use a molybdenum test drop or a handheld analyser, and check that the certificate shows 2 to 3% molybdenum.'
       },
       {
-        q: 'What is the difference between SS 304 and SS 316 sheet?',
-        a: '316 contains molybdenum and resists salt, chlorides and many chemicals far better than 304. 304 is cheaper and suits general and food use.'
+        q: 'Can SS 316 sheet still rust?',
+        a: 'Yes. Near the sea it can turn brown on the surface, called tea staining, if salt is left on it. Hot chlorides, above roughly 60°C, can also crack it. Ask about duplex steel for those jobs.'
       },
       {
-        q: 'When should I choose 316L?',
-        a: 'Choose 316L for welded parts in corrosive service. Its lower carbon content reduces corrosion near the weld.'
+        q: 'What does a 1 mm SS 316 sheet weigh?',
+        a: 'A 1250 x 2500 mm sheet, 1 mm thick, weighs about 24.9 kg. Multiply by the thickness for other gauges.'
       },
       {
-        q: 'Is SS 316 worth the extra cost?',
-        a: 'Yes in coastal, chemical, pharmaceutical and swimming pool settings. For indoor, dry or food-only use, 304 is usually enough.'
+        q: 'Can I weld SS 316 sheet to SS 304?',
+        a: 'Yes, and 316L filler is the usual choice. The joint is only as good as its weaker side, so do not put the 304 part where salt or acid can reach it.'
       },
       {
-        q: 'Can I get 316 sheets cut to size?',
-        a: 'Yes. Send the dimensions, thickness and finish, and we will quote a cut-to-size supply.'
+        q: 'Which finish is best for a clean room or pharma panel?',
+        a: 'Most buyers start with 2B or a fine No. 4 finish. If your validation team sets a roughness value (Ra), send that number, because finish names alone do not guarantee it.'
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-plate', 'ss-perforated-sheet', 'ss-circle'],
@@ -4165,9 +4165,9 @@ export const productsData = {
       'Custom fittings to drawing'
     ],
     descriptionParagraphs: [
-      'Brass fittings are threaded connectors used to join, turn, split, reduce and end pipe runs. Common types include elbows (change direction), tees (branch a line), unions (allow easy disconnection), adaptors (join different thread types), couplings (join two pipes), and plugs and caps (close an end).',
-      'Sunrise Industries makes brass fittings by CNC machining from brass bar and from forged blanks, with threads cut to BSP or NPT. Brass resists corrosion in water and air, seals well with PTFE tape or sealant, and machines to clean threads. Brass fittings are widely used in plumbing, gas lines, compressed air, irrigation and hydraulic systems.',
-      'For nipples, see our Brass Nipples category. Tell us the fitting type, size, thread and finish for a quote, or send a drawing for a custom fitting.'
+      'Brass fittings turn, split, join and close small pipe runs. This page covers threaded elbows, tees, unions, adaptors, couplings, plugs and caps in 1/8" to 2".',
+      'Two ways of making them give different parts. Forged bodies are dense, so elbows and tees that carry gas or air are usually forged and then threaded. Straight parts such as plugs and adaptors are turned from bar. We do both, plain, nickel or chrome plated.',
+      'Count the joints before you order. One adaptor in place of a nipple, a bush and a coupling saves two places that can leak, and it is quicker to fit on every unit you build.'
     ],
     technicalSpecs: [
       { parameter: 'Material', details: 'Brass (CW617N, CW614N, IS 319 or equivalent)' },
@@ -4189,24 +4189,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What are brass fittings?',
-        a: 'They are threaded brass connectors, such as elbows, tees, unions and adaptors, used to join and shape pipe runs.'
+        q: 'What is the difference between a plug and a cap?',
+        a: 'A plug has a male thread and closes a port. A cap has a female thread and closes the end of a pipe.'
       },
       {
-        q: 'What is the difference between a coupling and a union?',
-        a: 'A coupling joins two pipes permanently once tightened. A union has three parts and can be disconnected without turning the pipes, so it suits equipment that needs servicing.'
+        q: 'When do I need a union and not a coupling?',
+        a: 'Use a union next to anything you service, such as a meter, a pump or a filter. It opens without turning the pipes. A coupling does not.'
       },
       {
-        q: 'Can brass fittings be used for gas and water?',
-        a: 'Brass is widely used for both. For gas and drinking water, follow your local code and confirm approvals and pressure rating for your installation.'
+        q: 'Can I screw brass fittings into plastic?',
+        a: 'A male brass taper thread can split a female plastic fitting, sometimes days later. Use a plastic male into a brass female, or a plastic fitting with a metal insert.'
       },
       {
-        q: 'Do you make custom fittings?',
-        a: 'Yes. Send a drawing or sample and we will make fittings to your size, thread and finish, in small or bulk quantity.'
+        q: 'How do I seal BSPP brass fittings?',
+        a: 'With a flat washer, a bonded washer or an O-ring against the face. Tape only helps on taper threads (BSPT and NPT).'
       },
       {
-        q: 'How do I seal a brass fitting?',
-        a: 'For tapered threads (BSPT, NPT), use PTFE tape or sealant on the threads. For parallel threads (BSPP), use a washer or O-ring at the face.'
+        q: 'Are these fittings approved for gas?',
+        a: 'Approval belongs to a finished product and an application, not to brass as a metal. Send the rule you must meet with your enquiry, before you order.'
       }
     ],
     relatedSlugs: ['brass-barrel-nipple', 'brass-hex-nipple', 'brass-turned-parts', 'brass-bushes'],
@@ -5361,9 +5361,9 @@ export const productsData = {
       'Prototype to bulk supply'
     ],
     descriptionParagraphs: [
-      'CNC machined components are finished parts cut from solid metal by computer-controlled machines, to the exact dimensions and tolerances on your drawing. They are used wherever a part must fit and function precisely, such as in machinery, valves, pumps, instruments and assemblies.',
-      'Sunrise Industries supplies machined components from the first enquiry to delivery. We source the raw material, machine the part, deburr and finish it, and check it before it ships. One supplier for material, machining and finishing means fewer hand-offs, less waiting and one point of contact if something needs to change. We work in stainless steel, mild steel, brass and aluminium, and export to 5+ countries.',
-      'Send a drawing or sample with the quantity, material and finish, and we will confirm and quote. Material test certificates and inspection reports are available on request.'
+      'CNC machined components are finished parts cut from bar, plate or a forging to the sizes on your drawing. We supply them ready to assemble: machined, deburred and finished, in stainless steel, mild steel, brass and aluminium.',
+      'Tight tolerance is where money goes. Mark it only on the faces that fit another part, such as a bearing seat or a seal groove. For the rest, a general tolerance note such as ISO 2768-m is enough. A drawing with ±0.02 mm on every size costs more and works no better.',
+      'Good parts start with three facts the drawing often leaves out: what the part does, which part it touches, and how many you use in a year. With those, the shop can suggest a cheaper bar size or one less set-up.'
     ],
     technicalSpecs: [
       { parameter: 'Materials', details: 'SS 304, 316, MS, brass, aluminium, alloy steel' },
@@ -5385,24 +5385,24 @@ export const productsData = {
     ],
     faqs: [
       {
-        q: 'What are CNC machined components?',
-        a: 'They are finished metal parts cut from solid material by computer-controlled machines, to the dimensions and tolerances on a drawing.'
+        q: 'Which file should I send?',
+        a: 'A PDF drawing with tolerances and a STEP model together work best. The model shows the shape and the drawing shows what matters.'
       },
       {
-        q: 'What do I need to send for a quote?',
-        a: 'Send a drawing or sample with the material, quantity and finish. A 3D file such as STEP speeds up programming.'
+        q: 'Can you copy a worn or broken part?',
+        a: 'Yes. Send the sample, and the mating part if you can. Wear hides the original size, so we confirm the dimensions with you before machining.'
       },
       {
-        q: 'Do you supply material and finishing as well?',
-        a: 'Yes. We source the material, machine the part, and arrange deburring, polishing, plating or passivation, so you receive a finished part.'
+        q: 'SS 303 or 304 for turned parts?',
+        a: '303 cuts faster and suits dry, indoor parts. 304 resists rust better and can be welded. Do not let a shop swap one for the other without asking.'
       },
       {
-        q: 'Can you reverse engineer a part from a sample?',
-        a: 'Yes. Send a sample and we will measure it, confirm the specification with you, and quote. This helps with obsolete or imported parts.'
+        q: 'What is a first-off sample?',
+        a: 'It is the first good piece from the set-up. Approve it before the batch runs, and keep it as the reference for later orders.'
       },
       {
-        q: 'Do you provide inspection reports?',
-        a: 'Yes. Dimensional inspection reports and material test certificates are available on request. Tell us the requirement when you ask for a quote.'
+        q: 'What does an inspection report include?',
+        a: 'Usually the measured value beside each marked dimension. Circle the sizes you want reported and say how many pieces should be measured.'
       }
     ],
     relatedSlugs: ['cnc-turning', 'cnc-milling', 'prototype-development', 'mass-production'],

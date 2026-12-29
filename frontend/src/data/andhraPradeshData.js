@@ -61,7 +61,7 @@ export const andhraPradeshData = {
       { mat: 'Brass', good: 'Dry indoor air lines', bad: 'Outdoor coastal air, ammonia, chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, outdoor or coastal' }
     ],
-    materialRule: "Visakhapatnam's coastal marine environment makes marine-grade SS 316 and 316L essential for outdoor and process lines, while SS 304 is restricted to sheltered indoor utilities.",
+    materialRule: "Salt air in Visakhapatnam makes SS 316 or 316L the right choice for outdoor and process lines. Keep SS 304 for sheltered indoor utilities.",
     conditionsTitle: 'What Salt, Monsoon and Cyclones Do to Metal',
     conditionsSubtitle: 'Five realities of the Vizag coast',
     conditions: [
@@ -167,7 +167,7 @@ export const andhraPradeshData = {
       { mat: 'Brass', good: 'Dry indoor compressed air', bad: 'Ammonia, acids, solvents' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything chemical, wet or outdoor' }
     ],
-    materialRule: "Batch reactors and effluent transfer require low-carbon SS 316L to mitigate pitting and intergranular attack, while SS 304 is optimal for thermal utility steam and jaggery boiling pans.",
+    materialRule: "Batch reactors and effluent lines usually start with low-carbon SS 316L, which resists pitting and rust beside welds better. SS 304 suits steam, hot water and jaggery pans.",
     conditionsTitle: 'What a Young Chemical Coast Demands',
     conditionsSubtitle: 'Five realities of batch chemistry beside the sea',
     conditions: [
@@ -270,7 +270,7 @@ export const andhraPradeshData = {
       { mat: 'Mild steel', good: 'Dry air and hydraulic lines in workshops', bad: 'Wet, hidden or flood-prone service' },
       { mat: 'Brass', good: 'Domestic water, pneumatics', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "For commercial building MEP and hospital risers, SS 304 ensures lifetime leak-free operation behind walls. For workshop pneumatic drops, MS and brass deliver robust cost efficiency.",
+    materialRule: "For commercial building MEP and hospital risers, SS 304 is the safer choice behind walls, because a hidden joint is costly to reach. For workshop air drops, MS and brass cost less and do the job.",
     conditionsTitle: "What Vijayawada's Heat, Floods and Building Boom Demand",
     conditionsSubtitle: 'Five realities of a delta trade city',
     conditions: [
@@ -373,7 +373,7 @@ export const andhraPradeshData = {
       { mat: 'Mild steel', good: 'Dry air and utility lines', bad: 'Wet, steam or humid service' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Ammonia, steam with alkali, strong chemicals' }
     ],
-    materialRule: "Steam boilers and humidification in tobacco and spinning mills demand SS 304 Schedule 80 to withstand continuous thermal cycling without stress cracking.",
+    materialRule: "Steam boilers and humidification in tobacco and spinning mills suit SS 304 in Schedule 80, which copes well with repeated heating and cooling.",
     conditionsTitle: "What Guntur's Seasons and Summers Demand",
     conditionsSubtitle: 'Five realities of a chilli and tobacco district',
     conditions: [
@@ -477,7 +477,7 @@ export const andhraPradeshData = {
       { mat: 'Brass', good: 'Dry indoor air lines', bad: 'Outdoor coastal air, ammonia, chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, outdoor or coastal' }
     ],
-    materialRule: "Marine spray along Kakinada port and brine washing in aquaculture mandate SS 316 / 316L, while Rajahmundry paper mill boilers and oil-palm mills utilise SS 304 Schedule 80.",
+    materialRule: "Salt spray at Kakinada port and brine in shrimp plants call for SS 316 or 316L. Paper-mill boilers and palm-oil mills around Rajahmundry use SS 304 in Schedule 80.",
     conditionsTitle: 'What Salt, Brine and Cyclone Seasons Do to Metal',
     conditionsSubtitle: 'Five realities of the Godavari coast',
     conditions: [
@@ -685,7 +685,7 @@ export const andhraPradeshData = {
       { mat: 'Mild steel', good: 'Dry painted air lines', bad: 'Wet, steam or hygienic service' },
       { mat: 'Brass', good: 'Pneumatics, domestic water', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "Mass kitchens and food utilities require clean SS 304 Schedule 80 to prevent scale and handle continuous boiling steam. Sri City automated plants use revision-gauged SS 304 and brass.",
+    materialRule: "Large kitchens run steam all day, so use SS 304 in Schedule 80 on boiler and steam lines. Sri City automated plants use revision-gauged SS 304 and brass.",
     conditionsTitle: 'What Pilgrim Peaks and New Factories Demand',
     conditionsSubtitle: 'Five realities of a temple town beside an industrial city',
     conditions: [
@@ -789,7 +789,7 @@ export const andhraPradeshData = {
       { mat: 'Mild steel', good: 'Dry compressed-air, hydraulic and lubrication lines', bad: 'Wet, steam or damp-air service' },
       { mat: 'Brass', good: 'Domestic water, pneumatics', bad: 'Steam with alkali, ammonia, abrasive dust' }
     ],
-    materialRule: "Under Rayalaseema's extreme 44°C+ summer heat and borewell mineral scale, SS 304 prevents joint calcification and weeping, while rugged MS handles dry cement air lines.",
+    materialRule: "Borewell water in Rayalaseema leaves scale in any pipe. SS 304 does not rust under it and is easier to clean out, while rugged MS suits dry cement air lines.",
     conditionsTitle: "What Kurnool's Heat, Dust and Droughts Demand",
     conditionsSubtitle: 'Five realities of a dry, sun-baked district',
     conditions: [
@@ -895,7 +895,7 @@ export const andhraPradeshData = {
       { mat: 'Mild steel', good: 'Dry painted utilities, hydraulic power packs', bad: 'Moisture and condensate' },
       { mat: 'Brass', good: 'Pneumatics, small-bore fittings', bad: 'Aggressive chemicals, ammonia' }
     ],
-    materialRule: "Penukonda automotive paint shops demand clean SS 304/316 to eliminate rust contamination. Dharmavaram silk dyeing vats require SS 316 for hot acid and salt liquor resistance.",
+    materialRule: "Penukonda paint shops use SS 304 or 316 so that no rust reaches the paint line. Dharmavaram silk dyeing vats require SS 316 for hot acid and salt liquor resistance.",
     conditionsTitle: 'What a Dry District Demands of Its Pipework',
     conditionsSubtitle: 'Five realities of a thirsty, fast-industrialising district',
     conditions: [
@@ -1005,7 +1005,7 @@ export const andhraPradeshData = {
       { mat: 'Brass', good: 'Dry indoor air lines, domestic water', bad: 'Brine, ammonia, strong chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, brackish or outdoor' }
     ],
-    materialRule: "Constant brackish water and salt brine in hatcheries and shrimp freezing demand SS 316 / 316L. Aqua feed extruders and rice parboilers operate reliably with SS 304 Schedule 80.",
+    materialRule: "Brackish water in hatcheries and brine in shrimp freezing call for SS 316 or 316L. Feed mills and rice parboilers can use SS 304 in Schedule 80.",
     conditionsTitle: 'What Brackish Air, Brine and Flat Wet Land Do to Metal',
     conditionsSubtitle: 'Five realities of the Godavari–Krishna delta',
     conditions: [

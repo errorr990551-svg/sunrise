@@ -555,7 +555,7 @@ export const tamilNaduData = {
       'Madurai is also the trade hub for Dindigul, Theni, Virudhunagar, Sivaganga and Ramanathapuram. A plumbing and hardware dealer in Madurai often supplies contractors across half of southern Tamil Nadu, so the quantity you buy here can travel a long way.'
     ],
     snapshotTable: [
-      { app: 'Hotel & kitchen water lines', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Hygienic, scale-free, prevents rust staining' },
+      { app: 'Hotel & kitchen water lines', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Does not rust and is easy to clean' },
       { app: 'Hot-water & solar heater lines', grade: 'SS 304', type: 'Barrel, hex', thread: 'BSPT', note: 'Withstands daily thermal cycling without loosening' },
       { app: 'Steam for laundry & sterilisation', grade: 'SS 304 / 316, Sch 80', type: 'Barrel, hex', thread: 'BSPT', note: 'Confirm pressure duty; use high-temperature sealant' },
       { app: 'Chilled-water & AC plant lines', grade: 'SS 304', type: 'Hex, reducing', thread: 'BSPT', note: 'Resists external condensation in humid plant rooms' },
@@ -606,7 +606,7 @@ export const tamilNaduData = {
       { name: 'Commercial Kitchens', desc: 'Bain-marie connections, commercial dishwashers, and food wash-down stations.' },
       { name: 'MEP Contractors', desc: 'Plumbing contractors executing multi-story residential and commercial complexes.' },
       { name: 'Regional Hardware Dealers', desc: 'Stocking assortments to supply contractors across Theni, Dindigul, and Virudhunagar.' },
-      { name: 'Food & Dairy Processing', desc: 'Clean water lines, CIP return systems, and wash-down hose connections.' }
+      { name: 'Food & Dairy Processing', desc: 'Plant water, cleaning-chemical transfer and wash-down hose points.' }
     ],
     whySunrise: [
       'Stainless and brass nipples from one supplier: Match every line to budget and spec.',
@@ -787,7 +787,7 @@ export const tamilNaduData = {
       { mat: 'Brass', good: 'Compressed air, low-pressure utility water', bad: 'Steam with alkali, ammonia, bleach chemicals' },
       { mat: 'Mild steel', good: 'Dry, painted structural or loom air lines', bad: 'Wet, hot or food-contact service' }
     ],
-    materialRule: 'In a turmeric unit, a rusting fitting is also a product-quality risk. Stainless costs a little more and keeps the line clean and contamination-free.',
+    materialRule: 'In a turmeric unit, a rusting fitting is also a product-quality risk. Stainless costs a little more and keeps rust out of the wash water.',
     conditionsTitle: 'What Erode’s Processing and Textile Units Face',
     conditionsSubtitle: 'Five realities that shape the nipple choice',
     conditions: [
@@ -812,7 +812,7 @@ export const tamilNaduData = {
     ],
     industries: [
       { name: 'Turmeric & Spice Processors', desc: 'Boiling vessels, steam manifolds, and hot wash-down connections.' },
-      { name: 'Agro & Edible Oil Mills', desc: 'Clean water lines, extraction headers, and hygienic process piping.' },
+      { name: 'Agro & Edible Oil Mills', desc: 'Water lines, extraction headers and steam for oil and agro mills.' },
       { name: 'Spinning & Powerlooms', desc: 'Boiler piping, air compressor lines, and loom lubrication ports.' },
       { name: 'Home Textiles (Chennimalai)', desc: 'Finishing lines, steam manifolds, and fabric wash facilities.' },
       { name: 'Dyeing & Processing Units', desc: 'Chemical dye liquor lines, caustic soda headers, and effluent plants.' },

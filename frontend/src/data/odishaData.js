@@ -59,7 +59,7 @@ export const odishaData = {
       { mat: 'Brass', good: 'Domestic water, pneumatics', bad: 'Steam with alkali, ammonia, strong chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, hidden or humid' }
     ],
-    materialRule: "In coastal Bhubaneswar's humid environment, stainless steel SS 304 and 316 protect hidden wall cavities and ceiling risers from catastrophic leaks.",
+    materialRule: "In humid Bhubaneswar, SS 304 or 316 is worth its price behind walls and above ceilings, where a slow leak is found late.",
     conditionsTitle: "What Bhubaneswar's Humidity, Cyclones and Crowds Demand",
     conditionsSubtitle: 'Five realities of a coastal capital',
     conditions: [
@@ -165,7 +165,7 @@ export const odishaData = {
       { mat: 'SS 316', good: 'Dosing, flood-prone and harsher lines', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia, abrasive dust' }
     ],
-    materialRule: 'For delta workshops subject to seasonal waterlogging or high furnace cooling temperatures, SS 304 prevents rust seizure and allows rapid post-flood recommissioning.',
+    materialRule: 'In delta workshops that flood, SS 304 joints can usually be opened, cleaned and used again. Mild steel ones often rust solid.',
     conditionsTitle: "What a Delta City's Heat and Floods Demand",
     conditionsSubtitle: "Five realities of Cuttack's plain",
     conditions: [
@@ -273,7 +273,7 @@ export const odishaData = {
       { mat: 'SS 316', good: 'Instrumentation, dosing, harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, ammonia, heat' }
     ],
-    materialRule: 'In heavy steel mill and mining environments, Schedule 80 heavy-wall construction prevents fatigue failure from pump pulsations and structural mechanical shocks.',
+    materialRule: 'In heavy steel mill and mining environments, Schedule 80 walls stand up better to pump pulses, shaking and knocks.',
     conditionsTitle: 'What Furnace Heat, Mine Dust and Monsoon Do to a Nipple',
     conditionsSubtitle: 'Five realities of a steel-and-mining belt',
     conditions: [
@@ -379,7 +379,7 @@ export const odishaData = {
       { mat: 'SS 316 / 316L', good: 'Instrumentation, dosing, textile dye liquor', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, ammonia, heat' }
     ],
-    materialRule: 'In intense summer thermal conditions and continuous potline operation, SS 304 handles recirculating water scale without thread embrittlement.',
+    materialRule: 'In intense summer thermal conditions and continuous potline operation, SS 304 suits the cooling loops. It does not rust under scale, which makes the joints easier to open later.',
     conditionsTitle: 'What 45-Degree Heat and Dust Do to a Nipple',
     conditionsSubtitle: 'Five realities of a basin that bakes',
     conditions: [
@@ -593,7 +593,7 @@ export const odishaData = {
       { mat: 'Brass', good: 'Dry indoor air lines', bad: 'Outdoor coastal air, ammonia, chemicals' },
       { mat: 'Mild steel', good: 'Dry painted, coated or indoor lines', bad: 'Anything wet, outdoor or uncoated on the coast' }
     ],
-    materialRule: "Marine-grade SS 316L is essential on outdoor port-side and chemical installations at Paradip to prevent chloride-induced stress corrosion and pitting.",
+    materialRule: "Use SS 316L outdoors at the port and in chemical plants at Paradip. It resists pitting far better than SS 304, though hot chlorides can still attack it.",
     conditionsTitle: 'What Salt, Cyclones and Bulk Dust Do to Metal',
     conditionsSubtitle: 'Five realities of the Paradip coast',
     conditions: [
@@ -700,7 +700,7 @@ export const odishaData = {
       { mat: 'Mild steel', good: 'Dry hydraulic, lubrication and compressed-air lines', bad: 'Wet, steam or corrosive service' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, ammonia, heat' }
     ],
-    materialRule: 'In Kalinganagar, exact metallurgical compliance matters. We provide genuine, test-certified SS 304, 316, and 316L with zero grade substitution.',
+    materialRule: 'In Kalinganagar, exact metallurgical compliance matters. Ask for a certificate with SS 304, 316 or 316L and match the heat number to the goods.',
     conditionsTitle: 'What Heat, Dust and Chromium Demand of Pipework',
     conditionsSubtitle: 'Five realities of a stainless-and-chromite belt',
     conditions: [
@@ -811,7 +811,7 @@ export const odishaData = {
       { mat: 'SS 316', good: 'Dosing and harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, abrasive slurry' }
     ],
-    materialRule: 'Heavy-wall mild steel is standard for dry hydraulic circuits on dumpers and excavators, while SS 304 prevents rapid failure on wash-plant pumps and dust suppressors.',
+    materialRule: 'Heavy-wall mild steel is standard for dry hydraulic circuits on dumpers and excavators, while SS 304 lasts longer on wash-plant pumps and dust sprays, which stay wet.',
     conditionsTitle: 'What Red Dust, Vibration and Slurry Do to a Nipple',
     conditionsSubtitle: 'Five realities of mining country',
     conditions: [
@@ -1033,7 +1033,7 @@ export const odishaData = {
       { mat: 'SS 316 / 316L', good: 'Instrumentation, paper-mill chemicals, dosing', bad: 'Hot strong caustic, cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Ammonia, steam with alkali, strong chemicals' }
     ],
-    materialRule: 'Hot strong caustic requires strict adherence to engineering specs (often carbon steel or nickel alloys). Stainless SS 304 and 316 are ideal for plant utilities, steam, and aerospace machine shops.',
+    materialRule: 'For hot, strong caustic, follow the plant specification, which often names carbon steel or nickel alloys. Use SS 304 or 316 for utilities, steam and machine shops.',
     conditionsTitle: 'What Hot Caustic, Heavy Rain and Hill Roads Demand',
     conditionsSubtitle: 'Five realities of the Eastern Ghats industry',
     conditions: [

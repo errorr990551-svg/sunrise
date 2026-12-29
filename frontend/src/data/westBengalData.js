@@ -254,7 +254,7 @@ export const westBengalData = {
       { mat: 'Brass', good: 'Dry indoor air lines', bad: 'Outdoor estuary air, ammonia, chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, outdoor or chemical' }
     ],
-    materialRule: "Haldia's marine estuary environment plus petrochemical vapours make SS 316L the essential standard for outdoor and process pipework. Standard 304 should be reserved strictly for enclosed indoor utilities.",
+    materialRule: "Haldia's marine estuary environment plus petrochemical vapours make SS 316L the safer choice for outdoor and process pipework. Keep SS 304 for enclosed indoor utilities.",
     conditionsTitle: 'What Estuary Salt, Monsoon and Cyclones Do to Metal',
     conditionsSubtitle: 'Five realities of Haldia’s coast',
     conditions: [
@@ -441,7 +441,7 @@ export const westBengalData = {
       { mat: 'SS 316', good: 'Dosing and harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia, abrasive slurry' }
     ],
-    materialRule: "Coal dust and mechanical vibration dictate heavy-gauge threads. We machine to vendor drawing tolerances for railways and provide hardened heavy-wall fittings for mining hydraulics.",
+    materialRule: "Coal dust and mechanical vibration dictate heavy-gauge threads. Railway parts are machined to the vendor drawing. High-pressure mining hydraulics need fittings with a stated pressure rating, not ordinary pipe nipples.",
     conditionsTitle: 'What Coal Dust, Vibration and Old Machines Demand',
     conditionsSubtitle: 'Five realities of a coal and rail belt',
     conditions: [
@@ -631,7 +631,7 @@ export const westBengalData = {
       { mat: 'Mild steel', good: 'Dry air and utility lines', bad: 'Wet, steam or humid service' },
       { mat: 'Brass', good: 'Domestic water, pneumatics', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "North Bengal’s sub-Himalayan monsoon brings extreme humidity. SS 304 Schedule 80 is the gold standard for tea-dryer steam coils, preventing mid-season boiler leaks.",
+    materialRule: "North Bengal’s sub-Himalayan monsoon brings extreme humidity. SS 304 in Schedule 80 is the usual choice for tea-dryer steam lines, so joints are not opened in the middle of the season.",
     conditionsTitle: 'What North Bengal’s Rain and Seasons Demand',
     conditionsSubtitle: 'Five realities of tea country and the foothills',
     conditions: [
@@ -820,7 +820,7 @@ export const westBengalData = {
       { mat: 'Mild steel', good: 'Dry air and utility lines', bad: 'Wet, steam or hygienic service' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Ammonia, steam with alkali, strong chemicals' }
     ],
-    materialRule: "Rice parboiling boilers and mustard oil lines demand SS 304 food-grade cleanliness and heat tolerance. Ammonia potato cold storages must completely avoid copper and brass fittings.",
+    materialRule: "Rice boilers and the utility lines of mustard-oil mills suit SS 304, which handles heat and does not rust. Potato cold stores that use ammonia must not have copper or brass fittings.",
     conditionsTitle: 'What Bardhaman’s Seasons and Mills Demand',
     conditionsSubtitle: 'Five realities of a paddy and mustard district',
     conditions: [

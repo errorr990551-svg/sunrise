@@ -6,6 +6,25 @@ import { PHONE, PHONE_HREF, PHONE_2, PHONE_2_HREF, whatsappLink } from '../site'
 
 const crumbs = [{ name: 'Contact Us', path: '/contact-us' }];
 
+const template = `Company and GSTIN:
+Delivery city and pin code:
+Needed by:
+
+1) SS hex nipple, 1/2", BSPT both ends, SS 304, 500 pcs
+2) SS barrel nipple, 1" x 100 mm, Sch 80, NPT both ends, SS 316, 200 pcs
+3) SS reducing nipple, 1" BSPT x 1/2" NPT, SS 316, 100 pcs
+
+Fluid, pressure and temperature:
+Certificate needed (none / EN 10204 3.1 / lab report):
+Packing (loose / counted boxes / by site):`;
+
+const otherReasons = [
+  ['Export enquiry', 'Write to exports@sunrise.industries. Give the destination port, the delivery term you want (such as FOB or CIF), the thread standard and the papers your customs office needs.'],
+  ['Part to a drawing or sample', 'Send a PDF or a clear photo beside a ruler. Mark the sizes that matter and say what the part connects to. You can post a worn piece to the works address.'],
+  ['Question about a past order', 'Keep the invoice number and the heat number from the tag ready. A photo of the part, the box label and the joint helps to find the batch.'],
+  ['Visit to the works', 'Call before you travel, so the right person is there. Bring a sample of the fitting your nipple has to match.']
+];
+
 export default function ContactUs() {
   return (
     <>
@@ -49,20 +68,34 @@ export default function ContactUs() {
             </dl>
             <a href={whatsappLink('Hi Sunrise Industries, I need a quote for SS nipples.')} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg">WhatsApp Us</a>
 
-            <h2 className="contact-checklist-title">What to include in your enquiry</h2>
-            <ul className="tick-list">
-              <li>Type: hex, barrel, close, reducing or hose nipple</li>
-              <li>Size and length</li>
-              <li>Thread at each end: BSPT, BSPP or NPT</li>
-              <li>Grade: SS 304, 304L, 316, 316L, MS or brass</li>
-              <li>Quantity and delivery city</li>
-            </ul>
+            <h2 className="contact-checklist-title">Not sure what to ask for?</h2>
+            <p>Call with the old fitting in your hand. The outside diameter, a count of the threads over 25 mm and the use of the line are enough to start.</p>
           </div>
 
           <div className="quote-card" id="quote-form">
             <h2>Request a quote</h2>
             <QuoteForm productName="Pipe Nipples and Fittings" />
           </div>
+        </div>
+      </section>
+
+      <section className="section section-light">
+        <div className="container">
+          <div className="prose">
+            <h2>A size list you can copy</h2>
+            <p>Most delays come from one missing detail, usually the thread or the length. Copy this list, change the lines and send it by email or WhatsApp.</p>
+            <pre className="copy-list" tabIndex={0} aria-label="Sample enquiry">{template}</pre>
+            <a href={whatsappLink(template)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg">Open this list in WhatsApp</a>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container">
+          <h2>Writing about something else</h2>
+          <dl className="note-grid">
+            {otherReasons.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}
+          </dl>
         </div>
       </section>
 

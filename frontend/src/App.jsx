@@ -34,7 +34,7 @@ const withCities = (state, loadPage) => lazy(async () => {
 
 const regions = states.map((state) => ({
   slug: state.slug,
-  State: withCities(state, () => import('./pages/StatePage')),
+  State: lazy(() => import('./pages/StatePage').then(({ default: Page }) => ({ default: () => <Page state={state} /> }))),
   City: withCities(state, () => import('./pages/CityDetail'))
 }));
 

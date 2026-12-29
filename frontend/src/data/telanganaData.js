@@ -149,7 +149,7 @@ export const telanganaData = {
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia' },
       { mat: 'Mild steel', good: 'Dry painted air and hydraulic lines', bad: 'Wet, hot or corrosive service' }
     ],
-    materialRule: "For Medchal–Jeedimetla workshops, SS 304 serves boilers and utilities, while SS 316L is essential for CETP effluent lines and active drug synthesis.",
+    materialRule: "For Medchal–Jeedimetla workshops, SS 304 serves boilers and utilities, while SS 316L is the usual start for effluent lines and drug-plant utilities. Check strong acids and hot chlorides separately.",
     conditionsTitle: "What Hyderabad's Older Estates Demand",
     conditionsSubtitle: 'Five realities of dense, long-established industry',
     conditions: [
