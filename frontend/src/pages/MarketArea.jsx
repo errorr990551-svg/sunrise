@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '../components/Breadcrumbs';
+import Img from '../components/Img';
+import { imageAlt } from '../data/imageAlts';
 import QuoteSection from '../components/QuoteSection';
 import Seo from '../components/Seo';
 import { itemListSchema } from '../seo/schema';
@@ -24,7 +26,7 @@ const deliveryNotes = [
   ['Compare prices on one basis', 'An ex-works price leaves out freight. A price "FOR your city" includes it. Ask every supplier for the same one.'],
   ['Give the pin code and the gate', 'Say whether a large truck can reach you. Old market streets often take only small vehicles during the day.'],
   ['Put your GSTIN on the order', 'Goods sent from Gujarat to another state are billed with IGST. Your GST number must be on the invoice for you to claim the credit.'],
-  ['Expect an e-way bill', 'It is normally needed when the goods in one invoice are worth more than Rs 50,000. The number should reach you with the dispatch details.'],
+  ['Expect an e-way bill', 'It is normally needed when the goods in one invoice are worth more than ₹50,000. The number should reach you with the dispatch details.'],
   ['Count before you sign', 'Check the number of cartons against the transport receipt. Write any damage on it while the driver is still there.'],
   ['Order by weight', 'Small parcels cost the most per kilo. Joining two months of needs often saves more than a lower unit price.']
 ];
@@ -126,9 +128,15 @@ export default function MarketArea() {
       <section className="section section-light">
         <div className="container">
           <h2>Buying from Ahmedabad when your plant is in another state</h2>
-          <dl className="note-grid">
-            {deliveryNotes.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}
-          </dl>
+          <div className="text-photo">
+            <dl className="note-grid">
+              {deliveryNotes.map(([title, text]) => <div key={title}><dt>{title}</dt><dd>{text}</dd></div>)}
+            </dl>
+            <figure>
+              <Img src="/assets/images/counted-carton.webp" alt={imageAlt('/assets/images/counted-carton.webp')} />
+              <figcaption>Threads capped and one size per box for the road (3D illustration)</figcaption>
+            </figure>
+          </div>
         </div>
       </section>
 

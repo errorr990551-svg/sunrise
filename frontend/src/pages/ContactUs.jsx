@@ -1,6 +1,8 @@
 import React from 'react';
 import Seo from '../components/Seo';
 import Breadcrumbs from '../components/Breadcrumbs';
+import Img from '../components/Img';
+import { imageAlt } from '../data/imageAlts';
 import QuoteForm from '../components/QuoteForm';
 import { PHONE, PHONE_HREF, PHONE_2, PHONE_2_HREF, whatsappLink } from '../site';
 
@@ -80,13 +82,17 @@ export default function ContactUs() {
       </section>
 
       <section className="section section-light">
-        <div className="container">
+        <div className="container text-photo">
           <div className="prose">
             <h2>A size list you can copy</h2>
             <p>Most delays come from one missing detail, usually the thread or the length. Copy this list, change the lines and send it by email or WhatsApp.</p>
             <pre className="copy-list" tabIndex={0} aria-label="Sample enquiry">{template}</pre>
             <a href={whatsappLink(template)} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp btn-lg">Open this list in WhatsApp</a>
           </div>
+          <figure>
+            <Img src="/assets/images/nipple-range.webp" alt={imageAlt('/assets/images/nipple-range.webp')} />
+            <figcaption>Barrel, hex and close types in stainless steel, mild steel and brass (3D illustration)</figcaption>
+          </figure>
         </div>
       </section>
 

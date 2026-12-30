@@ -183,8 +183,8 @@ h3.section-gap { font-size: 1.35rem; margin-bottom: 0.75rem; }
 .ref-table-lead { max-width: 850px; margin-bottom: 1rem; }
 .drawing-key { margin-top: 0.75rem; color: var(--text-muted); }
 
-/* Section drawings on flange and coupling cards */
-.type-drawing { width: 100%; height: 100%; }
+/* Section drawings on nipple, flange and coupling product pages */
+.type-drawing { width: 100%; }
 .td-steel { fill: #cfd8e3; stroke: #1f2937; stroke-width: 1.2; stroke-linejoin: round; }
 .td-stub { fill: #9fb0c3; stroke: #1f2937; stroke-width: 1.2; stroke-linejoin: round; }
 .td-pipe { fill: #f1f5f9; stroke: #64748b; stroke-width: 1; }
@@ -193,8 +193,31 @@ h3.section-gap { font-size: 1.35rem; margin-bottom: 0.75rem; }
 .td-weld { fill: #d97706; }
 .td-thread { fill: none; stroke: #1f2937; stroke-width: 1; }
 .td-join { stroke: #cfd8e3; stroke-width: 2; }
+.td-dim path { fill: none; stroke: #b45309; stroke-width: 1; }
+.td-dim rect { fill: #fff; }
+.td-dim text, .td-label { font: 700 11px var(--font-heading); fill: #1f2937; text-anchor: middle; }
+.td-label { font-weight: 600; font-size: 9px; }
 .td-axis { stroke: #94a3b8; stroke-width: 0.8; stroke-dasharray: 10 3 2 3; }
-.card-thumb-wrap:has(.type-drawing) { height: 200px; padding: 1rem; }
+.section-drawing { margin: 1rem 0 0; padding: 1rem; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; }
+.section-drawing svg { display: block; max-width: 340px; margin: 0 auto; }
+.section-drawing figcaption { margin-top: 0.75rem; font-size: 0.85rem; color: var(--text-muted); text-align: center; }
+.picture-note { margin: 0.75rem 0 0; font-size: 0.85rem; color: var(--text-muted); text-align: center; }
+
+/* Text with a picture beside it */
+.text-photo { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 2.5rem; align-items: center; }
+.text-photo figure { margin: 0; }
+.text-photo img { display: block; width: 100%; height: auto; border: 1px solid var(--light-border); border-radius: var(--radius-lg); background: #fff; }
+.text-photo figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-muted); text-align: center; }
+@media (max-width: 900px) { .text-photo { grid-template-columns: 1fr; gap: 1.5rem; } }
+
+/* Product picks on state pages */
+.pick-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%), 1fr)); gap: 1.25rem; margin-top: 1.5rem; }
+.pick-card { background: #fff; border: 1px solid var(--light-border); border-radius: var(--radius-lg); padding: 1.25rem; }
+.pick-card img { display: block; width: 100%; height: 180px; object-fit: contain; }
+.pick-card h3 { font-size: 1.15rem; margin: 0.75rem 0 0.5rem; }
+.pick-card h3 a { text-decoration: underline; text-underline-offset: 3px; }
+.pick-card p { font-size: 0.97rem; }
+.pick-card .pick-write { margin-top: 0.6rem; color: var(--text-muted); font-size: 0.92rem; }
 
 /* On phones a text table becomes one labelled block per row */
 @media (max-width: 640px) {

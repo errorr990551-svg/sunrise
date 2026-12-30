@@ -19,11 +19,11 @@ const stats = [
 const range = [
   { name: 'SS Hex Nipple', to: '/product/ss-hex-nipple', image: 'ss-hex-nipple', alt: 'SS hex nipple with male thread at both ends and hexagonal centre', text: 'Turned from solid hex bar. A normal spanner fits it, so it suits gauges, valves and panels where a pipe wrench cannot get in.' },
   { name: 'SS Barrel Nipple', to: '/product/ss-barrel-nipple', image: 'ss-barrel-nipple', alt: 'SS barrel nipple threaded at both ends with a plain centre', text: 'Cut from pipe, with a plain length between the threads. Order it by overall length when you need reach through a wall or insulation.' },
-  { name: 'SS Close Nipple', to: '/product/ss-close-nipple', image: 'ss-close-nipple', alt: 'Short SS pipe nipple with male thread at both ends', text: 'Thread covers the whole body, so two fittings sit almost face to face. Buy a few spares, because removing one often damages it.' },
-  { name: 'SS Reducing Nipple', to: '/product/ss-reducing-nipple', image: 'ss-reducing-nipple', alt: 'SS reducing hex nipple with a smaller thread at one end', text: 'A large thread at one end and a smaller one at the other. It steps a line down at a pump or valve with one joint less.' },
+  { name: 'SS Close Nipple', to: '/product/ss-close-nipple', image: 'products/ss-close-nipple', alt: 'Two SS close nipples with thread along almost the full length', text: 'Thread covers the whole body, so two fittings sit almost face to face. Buy a few spares, because removing one often damages it.' },
+  { name: 'SS Reducing Nipple', to: '/product/ss-reducing-nipple', image: 'products/ss-reducing-nipple', alt: 'Two SS reducing nipples with a cone between a large and a small thread', text: 'A large thread at one end and a smaller one at the other. It steps a line down at a pump or valve with one joint less.' },
   { name: 'SS Hose Nipple', to: '/product/ss-hose-nipple', image: 'ss-hose-nipple', alt: 'SS hose nipple with barbed hose end, hex body and male pipe thread', text: 'Barbs on one side for flexible hose, pipe thread on the other for the fixed line. Match the barb to the hose bore and add a clamp.' },
   { name: 'Long & Custom Nipples', to: '/product/ss-long-nipple', image: 'custom-cnc-nipples', alt: 'Six custom CNC-machined stainless steel nipples', text: 'Lengths up to 1,000 mm, a different thread at each end, or a hex size no catalogue lists. Send a drawing or an old part.' },
-  { name: 'MS Nipples', to: '/product-category/ms-nipples', image: 'ss-close-nipple', alt: 'Short pipe nipple, shown in stainless steel', text: 'Black or galvanised mild steel for water, air, steam and fire lines. They cost less than stainless, but damp places shorten their life.' }
+  { name: 'MS Nipples', to: '/product-category/ms-nipples', image: 'products/ms-hex-nipple', alt: 'MS hex nipples, one in black finish and one yellow plated', text: 'Black or galvanised mild steel for water, air, steam and fire lines. They cost less than stainless, but damp places shorten their life.' }
 ];
 
 const materials = [
@@ -123,7 +123,7 @@ export default function Home() {
             <div className="hero-actions">
               <a href="#quote-form" className="btn btn-primary btn-lg">
                 Get a Nipple Quote <span className="btn-arrow">&rarr;</span>
-              </a>
+              </a>{' '}
               <Link to="/bulk-orders" className="btn btn-outline-white btn-lg">
                 Bulk Order Guide &rarr;
               </Link>
@@ -420,7 +420,7 @@ export default function Home() {
                   <h3 className="agri-app-title">{title}</h3>
                   <p className="agri-app-desc">{text}</p>
                   <div className="agri-app-pills">
-                    {tags.map((tag) => <span className="agri-app-pill" key={tag}>{tag}</span>)}
+                    {tags.map((tag) => <span className="agri-app-pill" key={tag}>{tag}{' '}</span>)}
                   </div>
                 </div>
               </div>

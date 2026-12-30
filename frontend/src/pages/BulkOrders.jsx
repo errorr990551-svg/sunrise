@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '../components/Breadcrumbs';
+import Img from '../components/Img';
+import { imageAlt } from '../data/imageAlts';
 import FaqAccordion from '../components/FaqAccordion';
 import QuoteSection from '../components/QuoteSection';
 import ReferenceTables from '../components/ReferenceTables';
@@ -59,7 +61,7 @@ const gstTable = {
 };
 
 const steps = [
-  ['Send one list', 'Put every size on one sheet with quantity and yearly use. A photo of a hand-written list is fine to start.'],
+  ['Send one list', 'Put every size on one sheet with quantity and yearly use. A photo of a handwritten list is fine to start.'],
   ['Compare the quote line by line', 'Check grade, wall, thread, weight, packing, freight, tax and how long the rate is valid. The lowest piece rate may leave some of these out.'],
   ['Approve a sample', 'For a new part or a first order, ask for one or two pieces. Try them on your own fitting and keep one as the master.'],
   ['Release the lot', 'Send a written order with the drawing revision and call-off dates. Changes after cutting starts cost both sides.'],
@@ -151,13 +153,19 @@ export default function BulkOrders() {
       <section className="section section-light">
         <div className="container">
           <h2 className="charts-title">What Moves the Price Per Piece</h2>
-          <div className="guide-grid">
-            {costs.map(([title, text]) => (
-              <div key={title} className="guide-card">
-                <h3>{title}</h3>
-                <p>{text}</p>
-              </div>
-            ))}
+          <div className="text-photo">
+            <div className="guide-grid">
+              {costs.map(([title, text]) => (
+                <div key={title} className="guide-card">
+                  <h3>{title}</h3>
+                  <p>{text}</p>
+                </div>
+              ))}
+            </div>
+            <figure>
+              <Img src="/assets/images/schedule-40-80-160.webp" alt={imageAlt('/assets/images/schedule-40-80-160.webp')} />
+              <figcaption>Same outside diameter, three walls: Schedule 40, 80 and 160 (3D illustration)</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -173,11 +181,17 @@ export default function BulkOrders() {
       </section>
 
       <section className="section section-light" id="fitting">
-        <div className="container narrow">
+        <div className="container">
           <h2 className="charts-title">Fitting and Storage Checklist</h2>
-          <ul className="tick-list">
-            {fitting.map((tip) => <li key={tip}>{tip}</li>)}
-          </ul>
+          <div className="text-photo">
+            <ul className="tick-list">
+              {fitting.map((tip) => <li key={tip}>{tip}</li>)}
+            </ul>
+            <figure>
+              <Img src="/assets/images/counted-carton.webp" alt={imageAlt('/assets/images/counted-carton.webp')} />
+              <figcaption>One size per box, threads capped (3D illustration)</figcaption>
+            </figure>
+          </div>
           <p>
             Choosing a type or grade? Start with the <Link to="/product-category/ss-nipples#how-to-choose">SS nipple buying guide</Link>, <Link to="/product-category/ms-nipples#how-to-choose">MS nipple guide</Link> or <Link to="/product-category/brass-nipples#how-to-choose">brass nipple guide</Link>. Buying for one city? See the <Link to="/market-area">areas we supply</Link>.
           </p>

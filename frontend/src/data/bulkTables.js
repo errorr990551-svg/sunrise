@@ -103,8 +103,8 @@ const msSpeed = speedUp('flow-speed-chart', 'What Each Size Step Does to Flow', 
 
 const BSP_DIA = [['1/8"', 9.728], ['1/4"', 13.157], ['3/8"', 16.662], ['1/2"', 20.955], ['3/4"', 26.441], ['1"', 33.249], ['1-1/4"', 41.91], ['1-1/2"', 47.803], ['2"', 59.614]];
 const hexBar = (id, density, material) => table(
-  id, `${material} Hex Bar Weight and the Thread It Can Carry`,
-  `Calculated for solid ${material} hexagon bar (density ${density} g/cm³).`,
+  id, `${material.replace('Mild steel', 'Mild Steel')} Hex Bar Weight and the Thread It Can Carry`,
+  `Calculated for solid ${material.replace(/^(Mild|Brass)/, (word) => word.toLowerCase())} hexagon bar (density ${density} g/cm³).`,
   ['Hex across flats (mm)', 'Weight (kg/m)', 'Largest BSP male thread that fits inside'],
   [11, 14, 17, 19, 22, 27, 30, 36, 41, 46, 50, 60, 65].map((af) => [af, ((Math.sqrt(3) / 2) * af * af * density / 1000).toFixed(2), BSP_DIA.filter(([, d]) => d < af).pop()[0]]),
   'The next bar size up adds weight to every piece, so confirm the hex before you order thousands.'

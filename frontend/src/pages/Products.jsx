@@ -4,6 +4,7 @@ import { categoriesData, productsData } from '../data/productsData';
 import EnquiryModal from '../components/EnquiryModal';
 import Breadcrumbs from '../components/Breadcrumbs';
 import Img from '../components/Img';
+import { imageAlt, productImage } from '../data/imageAlts';
 import LinkTable from '../components/LinkTable';
 import Seo from '../components/Seo';
 import { itemListSchema } from '../seo/schema';
@@ -99,7 +100,7 @@ export default function Products() {
               onClick={() => setSelectedCategory('all')}
             >
               All Products ({allProductsList.length})
-            </button>
+            </button>{' '}
             {categoriesData.map(cat => (
               <button
                 key={cat.slug}
@@ -107,7 +108,7 @@ export default function Products() {
                 className={`filter-pill ${selectedCategory === cat.slug ? 'is-active' : ''}`}
                 onClick={() => setSelectedCategory(cat.slug)}
               >
-                {cat.name}
+                {cat.name}{' '}
               </button>
             ))}
           </div>
@@ -123,8 +124,8 @@ export default function Products() {
               <div key={prod.slug} className="product-dir-card">
                 <div className="dir-card-media">
                   <Img 
-                    src={prod.mainImage || '/assets/images/ss-barrel-nipple.webp'} 
-                    alt={prod.imageAlt || prod.name} 
+                    src={productImage(prod.slug)} 
+                    alt={imageAlt(productImage(prod.slug))} 
                   />
                   <span className="dir-cat-badge">{prod.categoryName}</span>
                 </div>
@@ -144,7 +145,7 @@ export default function Products() {
                   <div className="dir-card-footer">
                     <Link to={`/product/${prod.slug}`} className="btn btn-outline-primary btn-sm">
                       View Details &rarr;
-                    </Link>
+                    </Link>{' '}
                     <button
                       type="button"
                       className="btn btn-primary btn-sm"

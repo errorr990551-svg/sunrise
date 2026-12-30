@@ -8,7 +8,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Bhubaneswar | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Bhubaneswar, Khurda, Mancheswar and Rasulgarh. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and 316 nipples for Bhubaneswar's hospitals, hotels, IT campuses and data centres, and the units at Mancheswar, Rasulgarh and Khurda.",
     keywords: 'SS nipple Bhubaneswar, stainless steel nipple Bhubaneswar, SS hex nipple Bhubaneswar, hospital plumbing SS fittings Bhubaneswar, hotel boiler fittings Bhubaneswar, SS nipple Khurda, SS nipple Mancheswar, SS nipple Rasulgarh, SS nipple Puri, data centre SS fittings Bhubaneswar, SS pipe fittings Bhubaneswar, SS nipple price Bhubaneswar',
     h1: 'SS Nipple Supplier in Bhubaneswar',
     headline: "SS Nipples for Bhubaneswar's Hospitals, Hotels and Pilgrim-Trade Lodges, IT Parks and Data Centres, and Mancheswar, Rasulgarh and Khurda Estates",
@@ -26,7 +26,7 @@ export const odishaData = {
       { num: 'Full-List', label: 'Quotes & Packs', sub: 'Dealer assortments and project quotes' }
     ],
     whyTitle: 'Hospitals, Campuses, Pilgrims and Data Rooms in One Capital',
-    whySubtitle: 'Why Bhubaneswar buys nipples for hidden joints, peak crowds and cyclone-proof plumbing',
+    whySubtitle: 'Why Bhubaneswar buys nipples for hidden joints, peak crowds and cyclone-ready plumbing',
     whyParagraphs: [
       "Bhubaneswar's pipework is mostly building services. Large government and private hospitals run hot-water, steam-sterilisation, RO and medical-plant systems. The city's many hotels, lodges and guest houses depend on boilers, hot-water tanks and busy kitchens. IT parks and campuses run chilled-water loops, DG-set cooling and sewage-treatment plants. Behind them stands a fast-growing residential market of apartment towers. The Mancheswar, Rasulgarh and Khurda industrial estates add engineering, plastics and agro-processing units, with Chandaka and the new Infocity expanding the footprint.",
       "Two features set the city apart. The first is pilgrimage and tourism. Puri, 60 km away, hosts the Rath Yatra each year, and Konark, Lingaraj and the old temple town bring crowds all year. Hotels and hospitals in the capital swell with them. The second is weather. Cyclone Fani crossed this coast in May 2019, and the city rebuilt with weather in mind. Heavy monsoon rain, high humidity and coastal wind affect every outdoor line.",
@@ -80,10 +80,10 @@ export const odishaData = {
       'Matched sets for identical campus and tower loops.'
     ],
     industries: [
-      { name: 'Hospitals & Medical Institutes', desc: 'Hot-water, steam-sterilisation, RO and medical-plant systems across AIIMS and private healthcare centers.' },
+      { name: 'Hospitals & Medical Institutes', desc: 'Hot-water, steam-sterilisation, RO and medical-plant systems across AIIMS and private healthcare centres.' },
       { name: 'Hotels, Lodges & Catering Units', desc: 'Commercial boilers, hot-water tanks and busy kitchens serving Puri and Konark pilgrim streams.' },
       { name: 'IT Parks & Data Centres', desc: 'Chilled-water loops, DG-set cooling and sewage-treatment plants along Infocity and Chandaka road.' },
-      { name: 'Apartment-Tower & MEP Contractors', desc: 'Concealed vertical risers, distribution manifolds and cyclone-proof outdoor building plumbing.' },
+      { name: 'Apartment-Tower & MEP Contractors', desc: 'Concealed vertical risers, distribution manifolds and cyclone-ready outdoor building plumbing.' },
       { name: 'Mancheswar & Rasulgarh Industrial Units', desc: 'Process cooling water, pneumatic drops and utility piping in plastics and engineering units.' },
       { name: 'Water-Treatment & STP Contractors', desc: 'RO filtration skids, chemical dosing lines and municipal wastewater treatment piping.' },
       { name: 'Capital Region Hardware Wholesalers', desc: 'Pre-sorted dealer assortments and fast-moving threaded pipe fittings for regional trade.' }
@@ -113,7 +113,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Cuttack | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Cuttack, Choudwar, Jagatpur, Chauliaganj and Banki. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304, MS and brass nipples for Choudwar's ferro-alloy and steel plants, Jagatpur's workshops, Cuttack's hospitals and dealers. Copied from samples.",
     keywords: 'SS nipple Cuttack, stainless steel nipple Cuttack, MS nipple Cuttack, brass nipple Cuttack, ferro alloy plant fittings Choudwar, SS nipple Choudwar, SS nipple Jagatpur, workshop fittings Cuttack, hospital plumbing SS fittings Cuttack, SS pipe fittings Cuttack, SS nipple price Cuttack',
     h1: 'SS Nipple Supplier in Cuttack',
     headline: "SS, MS and Brass Nipples for Cuttack's Choudwar Ferro-Alloy and Steel Plants, Jagatpur Workshops, Filigree Makers and Mahanadi-Bank Industries",
@@ -219,7 +219,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Rourkela–Sundargarh | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Rourkela–Sundargarh, Rourkela and Sundargarh. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: 'SS, MS and Sch 80 nipples for Rourkela Steel Plant contractors, sponge-iron and ferro-alloy units, Rajgangpur cement and Koira and Bonai mines.',
     keywords: 'SS nipple Rourkela, stainless steel nipple Rourkela, MS nipple Rourkela, Schedule 80 nipple Rourkela, steel plant vendor fittings Rourkela, SS nipple Sundargarh, SS nipple Rajgangpur, SS nipple Kansbahal, sponge iron plant fittings Sundargarh, mine hydraulics fittings Birmitrapur, SS pipe fittings Rourkela, SS nipple price Rourkela',
     h1: 'SS Nipple Supplier in Rourkela–Sundargarh',
     headline: "Heat-Ready SS, MS and Schedule 80 Nipples for Rourkela Steel Plant Contractors and Vendors, Sundargarh's Sponge-Iron and Ferro-Alloy Units, and Rajgangpur Cement",
@@ -327,7 +327,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Jharsuguda–Sambalpur | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Jharsuguda–Sambalpur, Jharsuguda and Sambalpur. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304, 316 and MS nipples for Jharsuguda's aluminium smelters and power plants, Ib Valley coal mines and Burla's campus and hospital. Sch 40 and 80.",
     keywords: 'SS nipple Jharsuguda, SS nipple Sambalpur, stainless steel nipple Jharsuguda, MS nipple Jharsuguda, Schedule 80 nipple Jharsuguda, aluminium smelter fittings Jharsuguda, power plant fittings Jharsuguda, coal mine fittings Ib Valley, SS nipple Hirakud, SS nipple Burla, SS pipe fittings Jharsuguda, SS nipple price Sambalpur',
     h1: 'SS Nipple Supplier in Jharsuguda–Sambalpur',
     headline: "Heat-Ready SS, MS and Schedule 80 Nipples for Jharsuguda's Aluminium Smelters and Power Plants, Ib Valley Coal Mines, and Sambalpur's Hirakud and Burla Campuses",
@@ -335,7 +335,7 @@ export const odishaData = {
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples with heavy-wall options, supplied from Ahmedabad to Jharsuguda, Sambalpur, Brajarajnagar, Belpahar, Hirakud, Burla, Lakhanpur and Kolabira.',
     heroParagraphs: [
       "Jharsuguda and Sambalpur sit in a basin ringed by hills, and in May the air barely moves. Daytime temperatures pass 45 degrees most summers, and the industry around them runs just as hot. Large aluminium smelters operate here with captive power stations beside them, coal comes out of the Ib Valley mines at Lakhanpur and Belpahar, and the Hirakud Dam, one of the longest earthen dams in the world, supplies water and power to the whole region.",
-      "Smelters and power plants never stop, and their pipework carries the heat. Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad and ships them to Jharsuguda and Sambalpur buyers. We supply heavy-wall options for steam and hot-water lines, rugged sizes for dust and plan dispatch around shutdown dates on a very long road."
+      "Smelters and power plants never stop, and their pipework carries the heat. Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad and ships them to Jharsuguda and Sambalpur buyers. We supply heavy-wall options for steam and hot-water lines, rugged sizes for dust, and we plan dispatch around shutdown dates on a very long road."
     ],
     trustTitle: "A Certified Supplier for Western Odisha's Smelter and Power Belt",
     trustStats: [
@@ -402,7 +402,7 @@ export const odishaData = {
       { name: 'Aluminium Smelters & Casthouses', desc: 'Transformer cooling loops, mould-cooling lines and alumina conveying pneumatics at Jharsuguda and Hirakud.' },
       { name: 'Thermal & Captive Power Stations', desc: 'High-pressure boiler small-bore lines, condensate headers and instrumentation tappings.' },
       { name: 'Ib Valley Coal-Mine Contractors', desc: 'Dumper hydraulics, dragline grease distribution and coal-washery water lines.' },
-      { name: 'Sponge-Iron & Paper Mills', desc: 'Kiln cooling circuits, pulp digestor utility lines and chemical dosing points.' },
+      { name: 'Sponge-Iron & Paper Mills', desc: 'Kiln cooling circuits, pulp digester utility lines and chemical dosing points.' },
       { name: 'Sambalpuri Textile Dyeing Units', desc: 'Hot-water manifolds, dye liquor circulating pipes and boiler steam feeds.' },
       { name: 'Hirakud Dam & Canal Contractors', desc: 'Hydroelectric turbine cooling water lines, sluice gate hydraulics and dam utilities.' },
       { name: 'Burla Campus & Hospital Contractors', desc: 'VSSUT university labs, medical college plant rooms and regional hospital plumbing.' }
@@ -433,7 +433,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Angul–Talcher | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Angul–Talcher, Angul, Talcher and Kaniha. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "Heavy-wall SS and MS nipples for Talcher's coal mines and power stations, Angul's aluminium and steel plants and the coal-gasification project.",
     keywords: 'SS nipple Angul, SS nipple Talcher, stainless steel nipple Angul, MS nipple Talcher, Schedule 80 nipple Talcher, power plant fittings Talcher, coal mine fittings Talcher, aluminium smelter fittings Angul, SS nipple Kaniha, SS nipple Meramandali, SS pipe fittings Angul, SS nipple price Talcher',
     h1: 'SS Nipple Supplier in Angul–Talcher',
     headline: "Heavy-Wall SS, MS and Schedule 80 Nipples for Talcher's Coalfield and Power Stations, Angul's Aluminium and Steel Plants, and Coal-Gasification Projects",
@@ -455,7 +455,7 @@ export const odishaData = {
     whySubtitle: 'Why this belt buys nipples by the overhaul list, by the mine and by the project',
     whyParagraphs: [
       "The Talcher coalfield feeds a cluster of power stations, including the state's biggest central-sector plant at Kaniha and several others around Talcher, and also supplies large captive units that power industry in Angul. The aluminium smelter and captive power plant at Nalconagar run on those same supplies, and steel plants in the Angul industrial area and at Meramandali, just across the district boundary, add blast-furnace, sponge-iron and rolling-mill utilities. A heavy-water plant in Talcher brings chemical-process contractors, and a large coal-gasification-based fertiliser project, being built at Talcher, brings a new construction wave, with piping, instrumentation and utilities to be fitted out.",
-      "That puts Angul–Talcher in three registers. Mines and power plants buy rugged sizes and heavy walls. The smelter and steel plants want cooling water and compressed-air fittings. The project side wants specifications, full lists and documentation, with commissioning dates that don't move.",
+      "That gives Angul–Talcher three kinds of buyer. Mines and power plants buy rugged sizes and heavy walls. The smelter and steel plants want cooling water and compressed-air fittings. The project side wants specifications, full lists and documentation, with commissioning dates that don't move.",
       "The belt is hot, dusty and a long way from the big fitting markets, so a missing nipple is a day lost."
     ],
     rangeTitle: 'The Nipples Angul–Talcher Buyers Order',
@@ -540,7 +540,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Paradip–Jagatsinghpur | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Paradip–Jagatsinghpur, Paradip and Jagatsinghpur. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 316L and 316 nipples for Paradip's refinery, port and fertiliser contractors. Coastal grades, Sch 80, NPT and BSPT, with certificates on request.",
     keywords: 'SS nipple Paradip, SS nipple Paradeep, stainless steel nipple Paradip, SS 316L nipple Paradip, Schedule 80 nipple Paradip, refinery contractor fittings Paradip, fertiliser plant fittings Paradeep, port fittings Paradip, marine grade SS nipple Paradip, SS nipple Jagatsinghpur, SS pipe fittings Paradip, SS nipple price Paradip',
     h1: 'SS Nipple Supplier in Paradip–Jagatsinghpur',
     headline: "Marine-Grade SS 316L and Schedule 80 Nipples for Paradip's Refinery and Petrochemical Contractors, Port and Fertiliser Plants, and Jagatsinghpur's Steel and Plastics-Park Projects",
@@ -613,7 +613,7 @@ export const odishaData = {
     ],
     industries: [
       { name: 'Refinery & Petrochemical Contractors', desc: 'IOCL Paradip refinery units, crude off-take piping, hydrogen plant manifolds and flare header utilities.' },
-      { name: 'Paradip Port & Cargo Terminals', desc: 'Deep-draft mechanized coal and ore berths, ship bunkering lines and offshore mooring utilities.' },
+      { name: 'Paradip Port & Cargo Terminals', desc: 'Deep-draft mechanised coal and ore berths, ship bunkering lines and offshore mooring utilities.' },
       { name: 'Fertiliser & Chemical Plants (IFFCO / PPL)', desc: 'Sulphuric and phosphoric acid balance of plant lines, gypsum slurry and utility hookups.' },
       { name: 'Pellet Plants & Beneficiation Units', desc: 'Iron ore slurry pipeline tappings, rotary kiln cooling water and dust suppression manifolds.' },
       { name: 'Steel & Plastics-Park Projects', desc: 'Greenfield construction piping packages, civil water supply headers and electrical conduit fittings.' },
@@ -646,7 +646,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Kalinganagar–Jajpur | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Kalinganagar–Jajpur, Kalinganagar and Duburi. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304, 316L and MS nipples for Kalinganagar's stainless and steel plants, Duburi's fabricators and Sukinda's chromite mines. Grade shown on certificate.",
     keywords: 'SS nipple Kalinganagar, SS nipple Jajpur, stainless steel nipple Kalinganagar, SS nipple Duburi, MS nipple Jajpur Road, Schedule 80 nipple Kalinganagar, steel plant vendor fittings Kalinganagar, chromite mine fittings Sukinda, SS 316L nipple Jajpur, SS pipe fittings Kalinganagar, SS nipple price Jajpur',
     h1: 'SS Nipple Supplier in Kalinganagar–Jajpur',
     headline: "SS, MS and Schedule 80 Nipples for Kalinganagar and Jajpur's Stainless and Integrated Steel Plants, Sukinda's Chromite Mines and Ferro-Chrome Units",
@@ -727,7 +727,7 @@ export const odishaData = {
       { name: 'Ferro-Chrome Smelters', desc: 'Submerged arc furnace cooling manifolds, taphole cooling pipes and air scrubbers.' },
       { name: 'Effluent Treatment & Water Plants', desc: 'Hexavalent chromium neutralisation lines, acid dosing systems and clarifier piping.' },
       { name: 'Duburi Machine Shops & Fabricators', desc: 'OEM equipment skid assembly, valve test benches and contractor piping supplies.' },
-      { name: 'Jajpur Road Industrial Hardware Trade', desc: 'Stockist assortments of certified SS 304 and 316 threaded fittings and heavy-wall nipples.' }
+      { name: 'Jajpur Road Industrial Hardware Trade', desc: 'Stockist assortments of SS 304 and 316 threaded fittings and heavy-wall nipples.' }
     ],
     whySunrise: [
       'We know you know stainless. We lead with grade, wall and thread.',
@@ -757,7 +757,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Keonjhar–Joda–Barbil | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Keonjhar–Joda–Barbil, Joda, Barbil and Keonjhar. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "Heavy MS, SS 304 and brass nipples for Joda and Barbil's iron-ore mines, wash plants, pellet plants and truck fleets. Spares kits and sample copies.",
     keywords: 'SS nipple Barbil, SS nipple Joda, SS nipple Keonjhar, MS nipple Barbil, stainless steel nipple Joda, iron ore mine hydraulic fittings Barbil, mining equipment nipple Joda, wash plant fittings Barbil, pellet plant fittings Barbil, SS pipe fittings Barbil, SS nipple price Joda',
     h1: 'SS Nipple Supplier in Keonjhar–Joda–Barbil',
     headline: "Rugged MS, SS and Brass Nipples for Joda and Barbil's Iron-Ore and Manganese Mines, Wash Plants, Pellet Plants and Heavy-Vehicle Fleets",
@@ -815,7 +815,7 @@ export const odishaData = {
     conditionsTitle: 'What Red Dust, Vibration and Slurry Do to a Nipple',
     conditionsSubtitle: 'Five realities of mining country',
     conditions: [
-      { title: 'Abrasive ore dust', text: "Hematite fines are heavy and sharp. Blow down hoses before connecting them, or the grit goes straight into the hydraulic system." },
+      { title: 'Abrasive ore dust', text: "Haematite fines are heavy and sharp. Blow down hoses before connecting them, or the grit goes straight into the hydraulic system." },
       { title: 'Constant vibration', text: 'Excavators, dumpers and crushers shake joints loose. Use correct thread engagement, a suitable sealing or locking compound and brackets on long runs.' },
       { title: 'Slurry wear', text: 'Wash-plant fittings wear from inside. Inspect and replace on a schedule.' },
       { title: 'Heat and monsoon', text: 'Summers pass 42 degrees, and monsoon rain turns haul roads to mud. Clean fittings before refitting.' },
@@ -837,12 +837,12 @@ export const odishaData = {
     ],
     industries: [
       { name: 'Iron-Ore & Manganese Mining', desc: 'Hydraulic and lubrication lines across Tata Steel, SAIL and private mine concessions in Joda and Barbil.' },
-      { name: 'Wash Plants & Beneficiation Units', desc: 'High-pressure wash water, slurry cycloning circuits and fine separation plant piping.' },
+      { name: 'Wash Plants & Beneficiation Units', desc: 'High-pressure wash water, slurry cyclone circuits and fine separation plant piping.' },
       { name: 'Pellet Plants & Sponge-Iron Kilns', desc: 'Rotary kiln cooling circuits, burner fuel lines and waste gas handling lines.' },
       { name: 'Heavy Tipper & Trailer Fleets', desc: 'Chassis air brake connections, tipping hydraulic lines and engine wash fittings.' },
       { name: 'Crushing & Screening Plants', desc: 'Cone crusher lubrication circuits, vibrating screen sprays and conveyor dust suppression.' },
       { name: 'Commercial & Hospital Contractors', desc: 'Township water supply, hospital plumbing and hotel sanitation infrastructure.' },
-      { name: 'Mining Belt Hardware Stockists', desc: 'Bulk boxed assortments of heavy-wall hydraulic and plumbing nipples for immediate OTC sale.' }
+      { name: 'Mining Belt Hardware Stockists', desc: 'Bulk boxed assortments of heavy-wall hydraulic and plumbing nipples for sale over the counter.' }
     ],
     whySunrise: [
       'Bulk spares kits for fleets and mines.'
@@ -869,7 +869,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Balasore–Bhadrak | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Balasore–Bhadrak, Balasore, Balgopalpur and Remuna. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 316 and 304 nipples for Balasore's ferro-alloy and paper plants, Dhamra port, Bhadrak's rice mills and fish processors. Kits for the cyclone season.",
     keywords: 'SS nipple Balasore, SS nipple Bhadrak, SS nipple Dhamra, SS nipple Balgopalpur, stainless steel nipple Balasore, SS 316L nipple Balasore, paper mill steam fittings Balgopalpur, ferro chrome plant fittings Balasore, port contractor fittings Dhamra, marine grade SS nipple Balasore, SS pipe fittings Balasore, SS nipple price Balasore',
     h1: 'SS Nipple Supplier in Balasore–Bhadrak',
     headline: "Cyclone-Ready SS 316 and 304 Nipples for Balasore's Ferro-Chrome and Paper Mills, Chandipur Test-Range Vendors, Bhadrak Rice Mills and Dhamra Port Contractors",
@@ -947,8 +947,8 @@ export const odishaData = {
     industries: [
       { name: 'Ferro-Chrome & Alloys (Balgopalpur)', desc: 'Furnace water cooling systems, taphole cooling and industrial scrubbers.' },
       { name: 'Paper Mills (Emami Paper)', desc: 'Digester steam lines, chemical bleaching loops, wash water and effluent treatment.' },
-      { name: 'Chandipur Defence Test Range Vendors', desc: 'Precision turned components, missile launch telemetry utility lines and clean gas fittings.' },
-      { name: 'Dhamra Port & LNG Terminal', desc: 'Deep-water berths, LNG vaporizer cooling lines, bunker manifolds and marine utilities.' },
+      { name: 'Chandipur Defence Test Range Vendors', desc: 'Precision turned components, utility lines for test stands and clean gas fittings.' },
+      { name: 'Dhamra Port & LNG Terminal', desc: 'Deep-water berths, LNG vaporiser cooling lines, bunker manifolds and marine utilities.' },
       { name: 'Bhadrak Rice Mills & Agro Processing', desc: 'Parboiling boiler steam headers, dryer coils and pneumatic grain conveying lines.' },
       { name: 'Marine Fisheries & Ice Plants', desc: 'Seafood wash-down hose connections, brine circulation and cold room piping.' },
       { name: 'North Coast Hardware Dealers', desc: 'Cyclone emergency repair kits and threaded pipe fittings for regional industrial maintenance.' }
@@ -978,7 +978,7 @@ export const odishaData = {
     stateName: 'Odisha',
     stateSlug: 'odisha',
     title: 'SS Nipple Supplier in Rayagada–Koraput | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Rayagada–Koraput, Rayagada, Damanjodi and Koraput. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304, 316 and MS nipples for the alumina plants at Damanjodi and Doragurha, Jaykaypur's paper mill, bauxite mines and Sunabeda's aerospace vendors.",
     keywords: 'SS nipple Rayagada, SS nipple Koraput, SS nipple Damanjodi, SS nipple Sunabeda, SS nipple Jaykaypur, stainless steel nipple Rayagada, alumina refinery fittings Damanjodi, bauxite mine fittings Panchpatmali, paper mill fittings Jaykaypur, aerospace vendor fittings Sunabeda, SS pipe fittings Rayagada, SS nipple price Koraput',
     h1: 'SS Nipple Supplier in Rayagada–Koraput',
     headline: "SS, MS and Brass Nipples for Damanjodi and Doragurha's Alumina Refineries, Jaykaypur's Paper Mill, Panchpatmali's Bauxite Mines and Sunabeda's Aerospace Vendors",
@@ -1057,7 +1057,7 @@ export const odishaData = {
       { name: 'Panchpatmali Bauxite Mines', desc: 'Overland conveyor belt dust suppression, crusher hydraulics and heavy excavator maintenance.' },
       { name: 'Jaykaypur Paper Mill (JK Paper)', desc: 'Pulp digester steam small-bore lines, chemical recovery boiler piping, chlorine dioxide bleaching and effluent dosing.' },
       { name: 'HAL Sunabeda Aerospace Vendors', desc: 'Aero-engine test cell utility piping, fuel and hydraulic line ground-support fittings and high-precision CNC turned adapters.' },
-      { name: 'Effluent & Water-Treatment Plants', desc: 'Red mud alkaline neutralization skids, paper mill wastewater treatment piping and RO plant manifolds.' },
+      { name: 'Effluent & Water-Treatment Plants', desc: 'Red mud alkaline neutralisation skids, paper mill wastewater treatment piping and RO plant manifolds.' },
       { name: 'Hospital & Regional Building Works', desc: 'Rayagada, Koraput and Gunupur hospital plumbing, township water distribution and municipal lines.' },
       { name: 'Southern Odisha Hardware Distributors', desc: 'Dealer assortments of industrial grade SS 304, 316 and heavy-wall MS nipples for hill-region workshops.' }
     ],

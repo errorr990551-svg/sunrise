@@ -8,25 +8,16 @@ import Seo from '../components/Seo';
 import NotFound from './NotFound';
 import { faqSchema, serviceSchema } from '../seo/schema';
 import { stateOfCity } from '../data/locations';
-
-// Industry background image mapping
-const industryImages = [
-  '/assets/images/water-treatment-clarifier.webp',
-  '/assets/images/chemical-process-line.webp',
-  '/assets/images/food-beverage-cip-skid.webp',
-  '/assets/images/pharma-clean-utilities.webp',
-  '/assets/images/oil-gas-energy-plant.webp',
-  '/assets/images/marine-port-piping.webp'
-];
-
-const industryIcons = ['🚗', '⚡', '🏭', '⚗️', '⚓', '💧'];
+import { article } from '../utils/grammar';
+import { conditionIcon, industryCards } from '../utils/cityVisuals';
+import { imageAlt, productImage } from '../data/imageAlts';
 
 const nippleTypes = [
-  { match: /hex/i, name: 'SS Hex Nipple', slug: 'ss-hex-nipple', alt: 'SS hex nipple with male thread at both ends and hexagonal centre' },
-  { match: /barrel/i, name: 'SS Barrel Nipple', slug: 'ss-barrel-nipple', alt: 'SS barrel nipple threaded at both ends with a plain centre' },
-  { match: /close/i, name: 'SS Close Nipple', slug: 'ss-close-nipple', alt: 'Short SS pipe nipple with male thread at both ends' },
-  { match: /reducing/i, name: 'SS Reducing Nipple', slug: 'ss-reducing-nipple', alt: 'SS reducing hex nipple with a smaller thread at one end' },
-  { match: /hose/i, name: 'SS Hose Nipple', slug: 'ss-hose-nipple', alt: 'SS hose nipple with barbed hose end, hex body and male pipe thread' }
+  { match: /hex/i, name: 'SS Hex Nipple', slug: 'ss-hex-nipple' },
+  { match: /barrel/i, name: 'SS Barrel Nipple', slug: 'ss-barrel-nipple' },
+  { match: /close/i, name: 'SS Close Nipple', slug: 'ss-close-nipple' },
+  { match: /reducing/i, name: 'SS Reducing Nipple', slug: 'ss-reducing-nipple' },
+  { match: /hose/i, name: 'SS Hose Nipple', slug: 'ss-hose-nipple' }
 ];
 
 export default function CityDetail({ state, cities }) {
@@ -79,8 +70,8 @@ export default function CityDetail({ state, cities }) {
 
             <div className="hero-actions">
               <a href="#quote-form" className="btn btn-primary btn-lg">
-                Get a {city.name} Quote <span className="btn-arrow">&rarr;</span>
-              </a>
+                Get {article(city.name)} {city.name} Quote <span className="btn-arrow">&rarr;</span>
+              </a>{' '}
               <a href="#bulk-supply" className="btn btn-outline-white btn-lg">
                 See a Sample Bulk List &rarr;
               </a>
@@ -161,7 +152,7 @@ export default function CityDetail({ state, cities }) {
               <h3>A mistake to avoid</h3>
               <p>{city.bulk.avoid}</p>
               <div className="quote-section-btns">
-                <a href="#quote-form" className="btn btn-primary btn-lg">Send Your List &rarr;</a>
+                <a href="#quote-form" className="btn btn-primary btn-lg">Send Your List &rarr;</a>{' '}
                 <Link to="/bulk-orders" className="btn btn-outline btn-lg">Bulk Order Guide</Link>
               </div>
             </div>
@@ -188,7 +179,7 @@ export default function CityDetail({ state, cities }) {
             {localTypes.map((type) => (
               <div key={type.slug} className="feature-card">
                 <div className="product-thumb-wrap">
-                  <Img src={`/assets/images/${type.slug}.webp`} alt={type.alt} />
+                  <Img src={productImage(type.slug)} alt={imageAlt(productImage(type.slug))} />
                 </div>
                 <h3 className="feature-card-title">{type.name}</h3>
                 <ul className="tick-list feature-card-desc">
@@ -326,9 +317,7 @@ export default function CityDetail({ state, cities }) {
           <div className="best-practices-grid">
             {city.conditions.map((cond, idx) => (
               <div key={idx} className="best-practice-card">
-                <div className="bp-icon-badge">
-                  {idx === 0 ? '🌊' : idx === 1 ? '🌧️' : idx === 2 ? '⚡' : idx === 3 ? '⚙️' : '⏱️'}
-                </div>
+                <div className="bp-icon-badge" aria-hidden="true">{conditionIcon(cond.title)}</div>
                 <h3 className="best-practice-title">{cond.title}</h3>
                 <p className="best-practice-desc">{cond.text}</p>
               </div>
@@ -394,14 +383,14 @@ export default function CityDetail({ state, cities }) {
           </div>
 
           <div className="agri-apps-grid">
-            {city.industries.map((ind, idx) => (
+            {industryCards(city.industries).map((ind) => (
               <div 
-                key={idx}
+                key={ind.name}
                 className="agri-app-card"
-                style={{ backgroundImage: `url('${industryImages[idx % industryImages.length]}')` }}
+                style={{ backgroundImage: `url('${ind.image}')` }}
               >
                 <div className="agri-app-content">
-                  <span className="agri-app-icon">{industryIcons[idx % industryIcons.length]}</span>
+                  <span className="agri-app-icon" aria-hidden="true">{ind.icon}</span>
                   <h3 className="agri-app-title">{ind.name}</h3>
                   <p className="agri-app-desc">{ind.desc}</p>
                 </div>

@@ -60,7 +60,7 @@ export const bulk = {
   'navi-mumbai': entry(
     [['Data centres at Airoli and Mahape', 'Hundreds of equal nipples for chilled-water branches, delivered to a fit-out plan.'],
       ['Process plants at Taloja', 'SS 316L with thread, grade and certificate fixed in the order.'],
-      ['Exporters shipping through JNPA', 'Skid parts packed, marked and listed for customs papers.']],
+      ['Exporters shipping through JNPT', 'Skid parts packed, marked and listed for customs papers.']],
     ['1,000 pcs: 3/4" SS 304 hex nipple, for cooling-unit branches', '300 pcs: 2" SS 304 barrel nipple, 150 mm, for headers', '150 pcs: 1/2" SS 316L close nipple, NPT', '100 pcs: 1" SS 316 hex nipple, NPT x BSPT, for export skids'],
     'Tie delivery to pressure-test dates. Chilled-water loops are tested in sections, so nipples for section one should land first.',
     'Forgetting vent, drain and gauge points in the count. On a chilled-water job they can equal the number of main branches.'

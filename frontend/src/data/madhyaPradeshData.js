@@ -8,7 +8,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Indore | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Indore, Sanwer Road, Rau, Palda and Super Corridor. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and 316 nipples for Indore's namkeen and food plants, pharma and SEZ units, Sanwer Road plastics makers and Super Corridor IT towers.",
     h1: 'SS Nipple Supplier in Indore',
     headline: "SS Nipples for Indore's Namkeen and Food Plants, Pharma and SEZ Units, Plastics Makers and IT Towers",
     tagline: "Stainless Steel Nipple Supplier for Madhya Pradesh's Commercial Capital",
@@ -81,7 +81,7 @@ export const madhyaPradeshData = {
     ],
     route: 'Dispatched by road freight along the western and central highway corridor into Indore.',
     faqs: [
-      { q: 'Which nipple for namkeen-unit boilers and fryers?', a: 'SS 304 in Schedule 80 heavier wall, assembled with high-temperature sealant.' },
+      { q: 'Which nipple for namkeen-unit boilers and fryers?', a: 'SS 304 in Schedule 80, which has the heavier wall, fitted with a high-temperature sealant.' },
       { q: 'Are SS nipples used on food-contact lines?', a: 'Product-contact lines usually use sanitary tri-clamp fittings. Nipples serve steam, hot-water, air and wash-down utilities.' },
       { q: 'Which grade for pharma and SEZ utilities?', a: 'Commonly SS 316L with a smooth finish and required test reports.' },
       { q: 'Can you make nipples for imported packaging lines?', a: 'Yes, precision machined from drawing or sample in BSPT, NPT or metric threads.' },
@@ -104,7 +104,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Pithampur–Dhar | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Pithampur–Dhar, Pithampur, Sector 1 to 3 and Dhar. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Pithampur's vehicle, forging and casting plants, SEZ pharma units and the Dhar textile park. Repeat batches to drawing.",
     h1: 'SS Nipple Supplier in Pithampur–Dhar',
     headline: "Precision SS, MS and Brass Nipples for Pithampur's Auto, Forging and Casting Plants, Pharma SEZ Units and the Dhar Textile Park",
     tagline: "Repeatable Nipples for India's Auto-Cluster Town",
@@ -153,7 +153,7 @@ export const madhyaPradeshData = {
       { mat: 'Mild steel', good: 'Dry painted utilities, hydraulic power packs', bad: 'Moisture and condensate' },
       { mat: 'Brass', good: 'Pneumatics, small-bore fittings', bad: 'Aggressive chemicals, ammonia' }
     ],
-    materialRule: "Batch consistency is king in Pithampur. We machine to tolerance so parts mate first time on the line without line stoppages or cross-threading.",
+    materialRule: "Batch consistency matters most in Pithampur. We machine to tolerance, so parts fit first time and the line keeps moving.",
     conditionsTitle: "What Pithampur's Production Floors Demand",
     conditionsSubtitle: 'Five realities of an auto-cluster estate',
     conditions: [
@@ -179,7 +179,7 @@ export const madhyaPradeshData = {
       { name: 'Tier-1 & Tier-2 Auto Component Makers', desc: 'Machine coolant lines, hydraulic connections and press utilities.' },
       { name: 'Forging, Casting & Heat-Treatment', desc: 'Quench tank circuits, high-temp furnace water cooling loops.' },
       { name: 'Press Shops & Surface-Finishing', desc: 'Paint shop DM water, pre-treatment chemical tanks and shop air.' },
-      { name: 'Pithampur SEZ Pharma & Apparel', desc: 'High purity clean utility piping and steam distributions.' },
+      { name: 'Pithampur SEZ Pharma & Apparel', desc: 'High purity clean utility piping and steam distribution.' },
       { name: 'Dhar PM MITRA Textile Park', desc: 'Boiler steam lines, wet processing headers and effluent manifolds.' }
     ],
     whySunrise: [
@@ -210,7 +210,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Bhopal–Mandideep | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Bhopal–Mandideep, Bhopal, Govindpura and Mandideep. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Bhopal's heavy-electrical vendors and hospitals, and Mandideep's pharma, food and tractor plants. Parts to drawing.",
     h1: 'SS Nipple Supplier in Bhopal–Mandideep',
     headline: "SS, MS and Brass Nipples for Bhopal's BHEL Vendors, Mandideep's Pharma, Food and Engineering Plants and Hospital Campuses",
     tagline: 'Stainless Steel Nipples for the City of Lakes and Its Industrial Edge',
@@ -256,7 +256,7 @@ export const madhyaPradeshData = {
       { mat: 'Mild steel', good: 'Dry air, oil and hydraulic lines', bad: 'Wet, steam or hygienic service' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "Bhopal's heavy electrical vendors and Mandideep's pharma manufacturers need traceability and repeatability. We supply certified SS 316L for pharma lines and tested MS/SS for vendor test benches.",
+    materialRule: "Bhopal's heavy electrical vendors and Mandideep's pharma manufacturers need traceability and repeatability. We supply SS 316L with certificates for pharma lines and tested MS/SS for vendor test benches.",
     conditionsTitle: "What Bhopal's Vendors and Campuses Demand",
     conditionsSubtitle: 'Five realities of a capital-city industrial belt',
     conditions: [
@@ -303,7 +303,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Jabalpur | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Jabalpur, Richhai, Adhartal, Maneri and Panagar. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Jabalpur's defence and railway-workshop vendors, dal and rice mills, stone cutters and hospitals. Made to drawing or sample.",
     h1: 'SS Nipple Supplier in Jabalpur',
     headline: "Specification-Led SS, MS and Brass Nipples for Jabalpur's Defence-Manufacturing Vendors, Railway Workshops, Dal Mills and Cement Plants",
     tagline: "Stainless Steel Nipples for the Narmada City's Defence and Rail Economy",
@@ -397,7 +397,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Gwalior–Malanpur | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Gwalior–Malanpur, Gwalior, Malanpur and Banmore. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and 316 nipples for Malanpur's food, FMCG and pharma plants, Banmore's engineering units and the mustard-oil mills of Morena and Bhind.",
     h1: 'SS Nipple Supplier in Gwalior–Malanpur',
     headline: "SS Nipples for Malanpur's FMCG, Food, Pharma and Auto Units, Banmore and Sitholi Estates, and Chambal's Mustard-Oil Mills",
     tagline: "Stainless Steel Nipples for the Chambal Corridor's Factories",
@@ -492,7 +492,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Dewas–Ujjain | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Dewas–Ujjain, Dewas, Ujjain, Nagda and Maksi. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Dewas's auto and soy plants, Nagda's fibre and chemical units, Vikram Udyogpuri and Ujjain's hotels and pilgrim projects.",
     h1: 'SS Nipple Supplier in Dewas–Ujjain',
     headline: "SS, MS and Brass Nipples for Dewas Auto and Soy Plants, Nagda Chemical and Fibre Units, Vikram Udyogpuri and Ujjain's Pilgrim Infrastructure",
     tagline: "Stainless Steel Nipples for the Malwa Plateau's Plants and Pilgrims",
@@ -538,7 +538,7 @@ export const madhyaPradeshData = {
       { mat: 'Brass', good: 'Domestic water, pneumatics', bad: 'Steam with alkali, ammonia, strong chemicals' },
       { mat: 'Mild steel', good: 'Dry painted air lines', bad: 'Wet, steam or hidden lines' }
     ],
-    materialRule: "Dewas and Nagda process plants require heavy wall SS 304/316 for solvent safety, while Ujjain hotel and pilgrim MEP projects rely on rust-free SS 304 for concealed risers.",
+    materialRule: "Dewas and Nagda process plants usually ask for heavy-wall SS 304 or 316 on steam and utility lines, while the plant designer sets the material in solvent areas. Ujjain hotel and pilgrim projects rely on SS 304 for concealed risers.",
     conditionsTitle: 'What Soy Seasons and Pilgrim Calendars Demand',
     conditionsSubtitle: 'Five realities of a plant-and-pilgrim belt',
     conditions: [
@@ -588,7 +588,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Singrauli | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Singrauli, Waidhan, Vindhyanagar, Jayant and Nigahi. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "Heavy-wall SS and MS nipples for Singrauli's thermal power plants, Jayant and Nigahi coal mines, and ash-handling and FGD contractors. Sch 80 to order.",
     h1: 'SS Nipple Supplier in Singrauli',
     headline: "Heavy-Wall SS, MS and Schedule 80 Nipples for Singrauli's Coal Mines, Thermal Power Plants, Ash-Handling and FGD Projects",
     tagline: "Stainless Steel Nipples for India's Energy Capital",
@@ -635,7 +635,7 @@ export const madhyaPradeshData = {
       { mat: 'SS 316 / 316L', good: 'Instrumentation, dosing, harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, ammonia, abrasive slurry' }
     ],
-    materialRule: "Singrauli's heavy duty coal power and open-cast mining demand Schedule 80 heavy-wall nipples that withstand vibration, high pressures, and abrasive coal and fly-ash dust.",
+    materialRule: "Coal power and open-cast mining in Singrauli call for Schedule 80 heavy-wall nipples, which stand up better to vibration, pressure and abrasive coal and ash dust.",
     conditionsTitle: 'What Coal Dust, Fly Ash and 45-Degree Heat Do to a Nipple',
     conditionsSubtitle: 'Five realities of an energy belt',
     conditions: [
@@ -681,7 +681,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Satna–Katni | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Satna–Katni, Satna, Maihar, Katni and Rewa. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for the Satna and Maihar cement belt, Katni's lime kilns and limestone mines, and Rewa's railway vendors. Bulk lots quoted.",
     h1: 'SS Nipple Supplier in Satna–Katni',
     headline: "Dust-Ready SS, MS and Brass Nipples for the Satna–Maihar Cement Belt, Katni's Lime Kilns and Limestone Mines, and Rewa's Railway Vendors",
     tagline: 'Nipples for India\'s Cement and Lime Heartland',
@@ -759,7 +759,7 @@ export const madhyaPradeshData = {
     route: 'Dispatched by road freight along the central-India highway corridor.',
     faqs: [
       { q: 'Why do air-line nipples leak in cement plants?', a: 'Fine dust wears threads and heat bakes sealants. Clean threads and leak-hunt regularly.' },
-      { q: 'Can you deliver before our kiln shutdown?', a: "Tell us the date and list, and we'll ensure parts arrive on site before the window opens." },
+      { q: 'Can you deliver before our kiln shutdown?', a: "Tell us the date and list, and we'll plan dispatch so that parts reach the site before the window opens." },
       { q: 'Which nipple for lime-kiln utilities?', a: 'MS or SS 304 depending on duty and operating temperatures.' },
       { q: 'Do you deliver to Maihar, Rewa and Katni?', a: 'Yes. We deliver across the entire Vindhya region.' }
     ],
@@ -779,7 +779,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Ratlam–Neemuch | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Ratlam–Neemuch, Ratlam, Jaora, Neemuch and Mandsaur. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Ratlam's namkeen and chemical units and railway vendors, and the spice and cement plants around Neemuch and Mandsaur.",
     h1: 'SS Nipple Supplier in Ratlam–Neemuch',
     headline: "Fast SS, MS and Brass Nipples for Ratlam's Namkeen and Chemical Units and Railway Vendors, and Neemuch's Cement and Spice Processors",
     tagline: 'Stainless Steel Nipples From Ahmedabad to Madhya Pradesh\'s Western Gateway',
@@ -826,7 +826,7 @@ export const madhyaPradeshData = {
       { mat: 'Mild steel', good: 'Dry air, hydraulic and lubrication lines', bad: 'Wet, steam or hygienic service' },
       { mat: 'Brass', good: 'Pneumatics, domestic water', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "Proximity allows rapid turnaround for Ratlam sev fryers and Neemuch spice steam units. SS 304 provides food cleanliness and steam resilience, backed by prompt road dispatches from Ahmedabad.",
+    materialRule: "Ratlam is close to our works, so small repeat orders are practical. SS 304 suits sev fryers and Neemuch spice steam units, because it stays clean and copes with steam.",
     conditionsTitle: 'What a Border Belt of Food, Rail and Cement Demands',
     conditionsSubtitle: 'Five realities of western Malwa',
     conditions: [
@@ -856,7 +856,7 @@ export const madhyaPradeshData = {
     route: 'Dispatched by road freight on the direct highway corridor between Gujarat and Malwa.',
     faqs: [
       { q: 'Is Ratlam close enough for quick delivery?', a: 'It is our shortest haul into Madhya Pradesh. Your quote confirms the dispatch date and transit time.' },
-      { q: 'Which nipple for namkeen-unit boilers and fryers?', a: 'SS 304 in Schedule 80 heavier wall, assembled with high-temperature sealant.' },
+      { q: 'Which nipple for namkeen-unit boilers and fryers?', a: 'SS 304 in Schedule 80, which has the heavier wall, fitted with a high-temperature sealant.' },
       { q: 'Which nipple for spice-sterilising steam lines?', a: 'SS 304 with smooth threads and temperature-resistant sealant.' },
       { q: 'Do you deliver to Jaora, Mandsaur and Chittorgarh?', a: 'Yes. We deliver across the entire western MP and border Rajasthan belt.' }
     ],
@@ -876,7 +876,7 @@ export const madhyaPradeshData = {
     stateName: 'Madhya Pradesh',
     stateSlug: 'madhya-pradesh',
     title: 'SS Nipple Supplier in Sagar–Bina | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Sagar–Bina, Bina, Sagar, Vidisha and Ganj Basoda. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 316 and Sch 80 nipples for Bina's refinery and power-plant contractors, and SS 304 for the agro-processors of Sagar, Vidisha and Ganj Basoda.",
     h1: 'SS Nipple Supplier in Sagar–Bina',
     headline: "SS 316 and Schedule 80 Nipples for Bina's Refinery and Petrochemical Contractors, Bina's Power Plants, and Sagar and Vidisha's Agro-Processors",
     tagline: "Stainless Steel Nipples for Bundelkhand's Refinery Town",
@@ -955,7 +955,7 @@ export const madhyaPradeshData = {
     faqs: [
       { q: 'Which grade for refinery instrument lines?', a: 'Commonly SS 316 with NPT threads, manufactured to your engineering specification.' },
       { q: 'What documents can you provide?', a: 'Mill test certificates (MTCs) for chemical and mechanical analysis upon request.' },
-      { q: 'Can you deliver before our turnaround?', a: "Tell us the date and list, and we'll plan backward to ensure arrival ahead of time." },
+      { q: 'Can you deliver before our turnaround?', a: "Send the date and the list together. We plan back from the date and tell you in the quote whether it can be met." },
       { q: 'Can you quote a full list for a new project phase?', a: 'Yes. Send the bill of materials from your isometric drawing for a single quote.' },
       { q: 'Which nipple for hospital and mess-kitchen plumbing?', a: 'SS 304 for hot water, steam and concealed risers.' },
       { q: 'Do you deliver to Khurai, Vidisha and Ganj Basoda?', a: 'Yes. We deliver across the entire Sagar, Bina and Vidisha belt.' }

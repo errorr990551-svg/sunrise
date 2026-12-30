@@ -68,13 +68,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-close-nipple', 'ss-hex-nipple', 'ss-reducing-nipple', 'ss-threaded-pipe-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 2. SS HEX NIPPLE
@@ -139,13 +132,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-hex-reducing-nipple', 'ss-barrel-nipple', 'ss-close-nipple', 'ss-316-nipple'],
-    mainImage: '/assets/images/ss-hex-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 3. SS CLOSE NIPPLE
@@ -167,7 +153,7 @@ export const productsData = {
     ],
     descriptionParagraphs: [
       'An SS close nipple is a stainless steel pipe piece threaded along its entire length, with no plain centre section. It gives the shortest possible connection between two female-threaded fittings and is used where space is tight.',
-      'Sunrise Industries produces close nipples from stainless steel pipe in standard and heavy schedules. Each piece is threaded cleanly and checked for thread fit and length before dispatch. The result is a strong, corrosion-resistant joint that can be assembled and removed without thread damage.',
+      'Sunrise Industries produces close nipples from stainless steel pipe in standard and heavy schedules. Each piece is threaded cleanly and checked for thread fit and length before dispatch. The joint is strong and resists corrosion. Fit and remove it with a nipple holder, because a pipe wrench would crush the thread.',
       'Close nipples are available in all common sizes, in BSP and NPT, and in custom lengths on request.'
     ],
     technicalSpecs: [
@@ -210,13 +196,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-barrel-nipple', 'ss-hex-nipple', 'ss-reducing-nipple', 'ss-304-nipple'],
-    mainImage: '/assets/images/ss-close-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 4. SS REDUCING NIPPLE
@@ -282,13 +261,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-hex-reducing-nipple', 'ss-barrel-nipple', 'ss-close-nipple', 'ss-threaded-pipe-nipple'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 5. SS HEX REDUCING NIPPLE
@@ -353,13 +325,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-reducing-nipple', 'ss-hex-nipple', 'ss-close-nipple', 'ss-barrel-nipple'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 6. SS THREADED PIPE NIPPLE
@@ -425,13 +390,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-barrel-nipple', 'ss-close-nipple', 'ss-long-nipple', 'ss-welded-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 7. SS LONG NIPPLE
@@ -497,13 +455,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-barrel-nipple', 'ss-threaded-pipe-nipple', 'ss-welded-nipple', 'ss-hose-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 8. SS HOSE NIPPLE
@@ -543,7 +494,7 @@ export const productsData = {
       'Wash-down hoses in food and dairy plants',
       'Pharma plant water and air hoses',
       'Compressed air and low-pressure gas',
-      'Marine and washdown systems'
+      'Marine and deck wash-down systems'
     ],
     faqs: [
       {
@@ -568,14 +519,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-hex-nipple', 'ss-barrel-nipple', 'ss-threaded-pipe-nipple', 'ss-long-nipple'],
-    mainImage: '/assets/images/ss-hose-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-hose-nipple.webp',
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 9. SS WELDED NIPPLE
@@ -641,13 +584,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-threaded-pipe-nipple', 'ss-long-nipple', 'ss-barrel-nipple', 'ss-316-nipple'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 10. SS 316 NIPPLE
@@ -713,13 +649,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-nipple', 'ss-hex-nipple', 'ss-barrel-nipple', 'ss-reducing-nipple'],
-    mainImage: '/assets/images/ss-316-nipple-range.webp',
-    galleryImages: [
-      '/assets/images/ss-316-nipple-range.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 11. SS 304 NIPPLE
@@ -785,13 +714,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-316-nipple', 'ss-barrel-nipple', 'ss-hex-nipple', 'ss-close-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 12. SS BSP NIPPLE
@@ -857,13 +779,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-npt-nipple', 'ss-barrel-nipple', 'ss-hex-nipple', 'ss-316-nipple'],
-    mainImage: '/assets/images/ss-hex-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 13. SS NPT NIPPLE
@@ -930,13 +845,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-bsp-nipple', 'ss-barrel-nipple', 'ss-hex-nipple', 'ss-316-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 14. MS BARREL NIPPLE
@@ -1002,13 +910,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-close-nipple', 'ms-hex-nipple', 'ss-barrel-nipple', 'ms-reducing-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 15. MS HEX NIPPLE
@@ -1073,13 +974,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-barrel-nipple', 'ms-reducing-nipple', 'ss-hex-nipple', 'ms-close-nipple'],
-    mainImage: '/assets/images/ss-hex-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 16. MS CLOSE NIPPLE
@@ -1144,13 +1038,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-barrel-nipple', 'ms-hex-nipple', 'ss-close-nipple', 'ms-reducing-nipple'],
-    mainImage: '/assets/images/ss-close-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // 17. MS REDUCING NIPPLE
@@ -1215,13 +1102,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-barrel-nipple', 'ms-hex-nipple', 'ss-reducing-nipple', 'ms-close-nipple'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   // =========================================================================
@@ -1283,18 +1163,11 @@ export const productsData = {
         a: 'Brass is common on gas fittings. Follow your gas code for the sealant, the pressure and the approvals your installation needs.'
       },
       {
-        q: 'Is a chrome plated nipple weaker?',
+        q: 'Is a chrome-plated nipple weaker?',
         a: 'No, the brass underneath is the same. Grip the plain part with a strap wrench, because pipe wrench teeth cut through the plating.'
       }
     ],
     relatedSlugs: ['brass-close-nipple', 'brass-hex-nipple', 'ms-barrel-nipple', 'ss-barrel-nipple'],
-    mainImage: '/assets/images/ss-barrel-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'brass-hex-nipple': {
@@ -1358,13 +1231,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-barrel-nipple', 'brass-reducing-nipple', 'ms-hex-nipple', 'ss-hex-nipple'],
-    mainImage: '/assets/images/ss-hex-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'brass-close-nipple': {
@@ -1428,13 +1294,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-barrel-nipple', 'brass-hex-nipple', 'ms-close-nipple', 'ss-close-nipple'],
-    mainImage: '/assets/images/ss-close-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-close-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'brass-reducing-nipple': {
@@ -1494,12 +1353,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-hex-nipple', 'brass-barrel-nipple', 'ms-reducing-nipple', 'ss-reducing-nipple'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-barrel-nipple.webp'
-    ]
   },
 
   // =========================================================================
@@ -1522,7 +1375,7 @@ export const productsData = {
       'Class 150 to 600, raised or flat face'
     ],
     descriptionParagraphs: [
-      'An SS slip-on flange is a stainless steel flange with a bore slightly larger than the pipe, so the pipe slides into it before welding. It is fixed with a fillet weld at the top and a second weld inside, and bolted to a matching flange to join pipes, valves or equipment.',
+      'An SS slip-on flange is a stainless steel flange with a bore slightly larger than the pipe, so the pipe slides into it before welding. It is fixed with one fillet weld around the outside and a second one inside the bore, and bolted to a matching flange to join pipes, valves or equipment.',
       'Sunrise Industries makes slip-on flanges from forged stainless steel to ASME B16.5. They are easier to align and cheaper than weld neck flanges, which makes them a common choice for water, air, steam and general process lines at low to medium pressure. For high-pressure, high-temperature or cyclic service, a weld neck flange is the better pick.',
       'Faces, classes and bore sizes are made to your specification, with dimensional inspection before dispatch.'
     ],
@@ -1567,12 +1420,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-blind-flange', 'ss-threaded-flange', 'ss-socket-weld-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-weld-neck-flange': {
@@ -1637,12 +1484,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-slip-on-flange', 'ss-long-weld-neck-flange', 'ss-blind-flange', 'ss-lap-joint-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-blind-flange': {
@@ -1707,11 +1548,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-slip-on-flange', 'ss-weld-neck-flange', 'ss-orifice-flange', 'ss-threaded-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp'
-    ]
   },
 
   'ss-socket-weld-flange': {
@@ -1776,11 +1612,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-threaded-flange', 'ss-slip-on-flange', 'ss-blind-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/custom-cnc-nipples.webp'
-    ]
   },
 
   'ss-threaded-flange': {
@@ -1845,11 +1676,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-slip-on-flange', 'ss-socket-weld-flange', 'ss-blind-flange', 'ss-weld-neck-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   'ss-lap-joint-flange': {
@@ -1887,7 +1713,7 @@ export const productsData = {
       'Stainless and alloy piping with a cost-saving backing flange',
       'Lines that are dismantled and cleaned often',
       'Pipe spools that need rotational alignment',
-      'Lines opened often for cleaning or inspection',
+      'Large-bore headers at low pressure',
       'Chemical and process piping',
       'Water and wastewater systems'
     ],
@@ -1914,11 +1740,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-slip-on-flange', 'ss-weld-neck-flange', 'ss-blind-flange', 'ss-threaded-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp'
-    ]
   },
 
   'ss-orifice-flange': {
@@ -1983,11 +1804,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-slip-on-flange', 'ss-blind-flange', 'ss-long-weld-neck-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp'
-    ]
   },
 
   'ss-long-weld-neck-flange': {
@@ -2052,11 +1868,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-slip-on-flange', 'ss-reducing-flange', 'ss-blind-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp'
-    ]
   },
 
   'ss-reducing-flange': {
@@ -2121,11 +1932,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-weld-neck-flange', 'ss-long-weld-neck-flange', 'ss-slip-on-flange', 'ss-full-coupling'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/ss-reducing-nipple.webp'
-    ]
   },
 
   // =========================================================================
@@ -2193,12 +1999,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-half-coupling', 'ss-reducing-coupling', 'ss-barrel-nipple', 'ss-close-nipple'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/ss-barrel-nipple.webp'
-    ]
   },
 
   'ss-half-coupling': {
@@ -2263,11 +2063,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-socket-weld-coupling', 'ss-welded-nipple', 'ss-threaded-flange'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'ss-reducing-coupling': {
@@ -2331,11 +2126,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-reducing-nipple', 'ss-hex-reducing-nipple', 'ss-threaded-coupling'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'ss-threaded-coupling': {
@@ -2400,11 +2190,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-socket-weld-coupling', 'ss-half-coupling', 'ss-threaded-flange'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'ss-socket-weld-coupling': {
@@ -2452,7 +2237,7 @@ export const productsData = {
         a: 'Not usefully. The shape of a fillet weld hides faults from X-rays. Inspect it by eye for size and shape, then use a dye penetrant test. If your job needs X-ray, choose butt welds.'
       },
       {
-        q: 'Socket weld or butt weld on a 1 inch line?',
+        q: 'Socket weld or butt weld on a 1-inch line?',
         a: 'Socket weld is quicker to fit and easier for the welder. Butt weld leaves a smooth bore with no crevice and stands up better to repeated bending. Pumps and compressors that shake are a reason to choose butt weld.'
       },
       {
@@ -2469,11 +2254,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-threaded-coupling', 'ss-half-coupling', 'ss-socket-weld-flange', 'ss-full-coupling'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'ss-hex-coupling': {
@@ -2537,11 +2317,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-hex-nipple', 'ss-reducing-coupling', 'ss-hex-reducing-nipple'],
-    mainImage: '/assets/images/ss-hex-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-hex-nipple.webp',
-      '/assets/images/ss-reducing-nipple.webp'
-    ]
   },
 
   'ss-extended-coupling': {
@@ -2606,11 +2381,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-full-coupling', 'ss-long-nipple', 'ss-half-coupling', 'ss-threaded-coupling'],
-    mainImage: '/assets/images/ss-reducing-nipple.webp',
-    galleryImages: [
-      '/assets/images/ss-reducing-nipple.webp',
-      '/assets/images/ss-pipe-fittings-range.webp'
-    ]
   },
 
   'ss-welded-coupling': {
@@ -2675,11 +2445,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-socket-weld-coupling', 'ss-full-coupling', 'ss-welded-nipple', 'ss-forged-coupling'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/ss-reducing-nipple.webp'
-    ]
   },
 
   'ss-forged-coupling': {
@@ -2744,11 +2509,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-threaded-coupling', 'ss-socket-weld-coupling', 'ss-half-coupling', 'ss-weld-neck-flange'],
-    mainImage: '/assets/images/ss-pipe-fittings-range.webp',
-    galleryImages: [
-      '/assets/images/ss-pipe-fittings-range.webp',
-      '/assets/images/ss-reducing-nipple.webp'
-    ]
   },
 
   // =========================================================================
@@ -2816,11 +2576,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-square-tube', 'ss-seamless-tube', 'ss-welded-tube', 'ss-mirror-polished-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-square-tube': {
@@ -2885,11 +2640,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-rectangular-tube', 'ss-round-tube', 'ss-welded-tube', 'ms-square-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-rectangular-tube': {
@@ -2954,11 +2704,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-square-tube', 'ss-round-tube', 'ss-welded-tube', 'ms-rectangular-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-seamless-tube': {
@@ -3023,11 +2768,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-welded-tube', 'ss-round-tube', 'ss-capillary-tube', 'ss-mirror-polished-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-welded-tube': {
@@ -3037,7 +2777,7 @@ export const productsData = {
     name: 'SS Welded Tube',
     h1: 'SS Welded Tube Supplier in Ahmedabad',
     title: 'SS Welded Tube Supplier | Sunrise Industries',
-    metaDescription: 'SS welded tubes in 304 and 316 to ASTM A249, A269 and A554. Annealed and polished, cost effective. Stock in Ahmedabad. Get a quote from Sunrise.',
+    metaDescription: 'SS welded tubes in 304 and 316 to ASTM A249, A269 and A554. Round, square and rectangular, annealed or polished. Send sizes and lengths for a quote.',
     primaryKeywords: 'SS welded tube, stainless steel welded tube, ERW SS tube, ASTM A249 welded tube, SS welded tube Ahmedabad',
     heroSubheading: 'Cost-effective SS 304 and 316 welded tubes in round, square and rectangular sections.',
     keyFeatures: [
@@ -3092,11 +2832,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-seamless-tube', 'ss-round-tube', 'ss-square-tube', 'ss-rectangular-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-capillary-tube': {
@@ -3117,7 +2852,7 @@ export const productsData = {
     ],
     descriptionParagraphs: [
       'An SS capillary tube is a very fine stainless steel tube with a small outside diameter and a narrow bore. It is made seamless by drawing, so the wall is uniform and the bore is consistent along its length.',
-      'Sunrise Industries supplies SS capillary tubes in 304, 304L, 316 and 316L, in bright annealed condition to ASTM A269. Tight diameter and wall tolerances matter in this size range, because flow, pressure drop and fitting fit all depend on them. Capillary tube is used for sensing lines, sampling, dosing, analytical instruments and miniature heat transfer.',
+      'Sunrise Industries supplies SS capillary tubes in 304, 304L, 316 and 316L, in bright annealed condition to ASTM A269. Tight diameter and wall tolerances matter in this size range, because flow, pressure drop and the fit of compression fittings all depend on them. Capillary tube is used for sensing lines, sampling, dosing, analytical instruments and miniature heat transfer.',
       'Send us the OD, wall thickness or inside diameter, length and grade, and we will confirm availability.'
     ],
     technicalSpecs: [
@@ -3161,11 +2896,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-seamless-tube', 'ss-round-tube', 'ss-welded-tube', 'ss-mirror-polished-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ss-mirror-polished-tube': {
@@ -3230,11 +2960,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-round-tube', 'ss-square-tube', 'ss-rectangular-tube', 'ss-welded-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ms-round-tube': {
@@ -3298,11 +3023,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-square-tube', 'ms-rectangular-tube', 'ss-round-tube', 'ss-welded-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ms-square-tube': {
@@ -3366,11 +3086,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-round-tube', 'ms-rectangular-tube', 'ss-square-tube', 'ss-welded-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   'ms-rectangular-tube': {
@@ -3434,11 +3149,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ms-square-tube', 'ms-round-tube', 'ss-rectangular-tube', 'ss-welded-tube'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
   // ==========================================
   // SS SHEETS & CIRCLES CATALOG
@@ -3507,11 +3217,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-316-sheet', 'ss-perforated-sheet', 'ss-plate', 'ss-decorative-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 2. SS 316 SHEET
@@ -3577,11 +3282,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-plate', 'ss-perforated-sheet', 'ss-circle'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 3. SS PERFORATED SHEET
@@ -3647,11 +3347,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-decorative-sheet', 'ss-plate', 'ss-circle'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 4. SS CIRCLE
@@ -3717,11 +3412,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-plate', 'ss-coil', 'ss-perforated-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 5. SS CHEQUERED PLATE
@@ -3787,11 +3477,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-plate', 'ss-304-sheet', 'ss-316-sheet', 'ss-decorative-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 6. SS PLATE
@@ -3812,7 +3497,7 @@ export const productsData = {
       'Plasma, laser and waterjet cutting on request'
     ],
     descriptionParagraphs: [
-      'SS plate is flat stainless steel thicker than about 6 mm. It is made by hot rolling slabs, then annealing and pickling the surface, so it has a matte, scale-free finish and carries heavy loads, pressure and impact better than thin sheet.',
+      'SS plate is flat stainless steel thicker than about 6 mm. It is made by hot rolling slabs, then annealing and pickling the surface, so it has a matt, scale-free finish and carries heavy loads, pressure and impact better than thin sheet.',
       'Sunrise Industries supplies SS plates in 304, 304L, 316 and 316L to ASTM A240, in thicknesses from 6 mm up to 100 mm. Plates can be cut to size by plasma, laser or waterjet, and we can supply cut shapes such as flanges, rings and base plates to your drawing. Mill test certificates are available.',
       'For thin sheet metal work under 6 mm, see our SS 304 Sheet and SS 316 Sheet pages.'
     ],
@@ -3841,7 +3526,7 @@ export const productsData = {
       },
       {
         q: 'What is the difference between SS sheet and SS plate?',
-        a: 'Sheet is thinner, usually under 6 mm, and is cold rolled with a smooth finish. Plate is thicker, hot rolled, with a matte finish, and is made for heavy-duty use.'
+        a: 'Sheet is thinner, usually under 6 mm, and is cold rolled with a smooth finish. Plate is thicker, hot rolled, with a matt finish, and is made for heavy-duty use.'
       },
       {
         q: 'Which grade should I choose?',
@@ -3857,11 +3542,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-316-sheet', 'ss-chequered-plate', 'ss-circle'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 7. SS COIL
@@ -3927,11 +3607,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-circle', 'ss-plate', 'ss-shim-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 8. SS DECORATIVE SHEET
@@ -3966,7 +3641,7 @@ export const productsData = {
       { parameter: 'Standard', details: 'ASTM A240 (base sheet)' }
     ],
     applications: [
-      'Lift cabins and elevator doors',
+      'Lift cabins and lift doors',
       'Wall cladding and ceiling panels',
       'Furniture, counters and display units',
       'Signage, nameplates and logos',
@@ -3996,11 +3671,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-304-sheet', 'ss-mirror-polished-tube', 'ss-chequered-plate', 'ss-perforated-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 9. SS SHIM SHEET
@@ -4066,11 +3736,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['ss-coil', 'ss-304-sheet', 'ss-316-sheet', 'ss-circle'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // ==========================================
@@ -4096,7 +3761,7 @@ export const productsData = {
     ],
     descriptionParagraphs: [
       'Brass turned parts are components cut from brass bar on CNC lathes and turning centres. The machine spins the bar while cutting tools shape it into pins, pipe adaptors, terminals, spindles, connectors and other round parts, with threads, grooves, holes and knurling added in the same set-up.',
-      'Sunrise Industries makes brass turned parts from free-cutting brass such as CW614N and CW617N, which machine cleanly and hold tight tolerances. Brass conducts electricity and heat well, resists corrosion and does not spark, so turned brass parts are used across plumbing, gas, electrical, automotive and instrument products. We work from a drawing, sample or specification, and we can add plating on request.',
+      'Sunrise Industries makes brass turned parts from free-cutting brass such as CW614N and IS 319, which machine cleanly and hold tight tolerances. Brass conducts electricity and heat well, resists corrosion and does not spark, so turned brass parts are used across plumbing, gas, electrical, automotive and instrument products. We work from a drawing, sample or specification, and we can add plating on request.',
       'Send us the drawing, material, quantity and finish for a quote, and we will confirm lead time.'
     ],
     technicalSpecs: [
@@ -4124,7 +3789,7 @@ export const productsData = {
       },
       {
         q: 'Which brass grade is used for turned parts?',
-        a: 'Free-cutting grades such as CW614N and CW617N are most common, because they machine easily, give a clean finish and hold tolerance.'
+        a: 'Free-cutting grades such as CW614N and IS 319 are most common, because they machine easily, give a clean finish and hold tolerance. CW617N is chosen when the blank is forged first.'
       },
       {
         q: 'What tolerances can you hold?',
@@ -4140,11 +3805,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-bushes', 'brass-fittings', 'brass-inserts', 'brass-nuts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 11. BRASS FITTINGS
@@ -4210,11 +3870,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-barrel-nipple', 'brass-hex-nipple', 'brass-turned-parts', 'brass-bushes'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 12. BRASS BUSHES
@@ -4280,11 +3935,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-turned-parts', 'brass-inserts', 'brass-fittings', 'brass-washers'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 13. BRASS NUTS
@@ -4349,11 +3999,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-washers', 'brass-terminals', 'brass-bushes', 'brass-turned-parts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 14. BRASS WASHERS
@@ -4419,11 +4064,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-nuts', 'brass-terminals', 'brass-bushes', 'brass-turned-parts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 15. BRASS INSERTS
@@ -4488,11 +4128,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-bushes', 'brass-turned-parts', 'brass-nuts', 'brass-terminals'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 16. BRASS CABLE GLANDS
@@ -4558,11 +4193,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-terminals', 'brass-fittings', 'brass-turned-parts', 'brass-nuts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 17. BRASS TERMINALS
@@ -4628,11 +4258,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-cable-glands', 'brass-nuts', 'brass-washers', 'brass-turned-parts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   }
 ,
   // ==========================================
@@ -4702,11 +4327,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['prototype-development', 'sheet-metal-fabrication', 'welding-fabrication', 'cnc-machined-components'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 2. PROTOTYPE DEVELOPMENT
@@ -4772,11 +4392,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['mass-production', 'custom-metal-fabrication', 'cnc-machined-components', 'cnc-turning'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp'
-    ]
   },
 
   // 3. MASS PRODUCTION
@@ -4842,11 +4457,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['prototype-development', 'custom-metal-fabrication', 'press-components', 'cnc-machined-components'],
-    mainImage: '/assets/images/cnc-machinist-workshop.webp',
-    galleryImages: [
-      '/assets/images/cnc-machinist-workshop.webp',
-      '/assets/images/custom-cnc-nipples.webp'
-    ]
   },
 
   // 4. SHEET METAL FABRICATION
@@ -4912,11 +4522,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['laser-cutting', 'welding-fabrication', 'press-components', 'custom-metal-fabrication'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 5. LASER CUTTING
@@ -4927,7 +4532,7 @@ export const productsData = {
     name: 'Laser Cutting',
     h1: 'Laser Cutting Services in Ahmedabad',
     title: 'Laser Cutting Services | Sunrise Industries',
-    metaDescription: 'Fibre laser cutting of SS, MS, aluminium and brass sheet. Precise, burr-free edges, any 2D shape. Ahmedabad. Send a drawing for a quote.',
+    metaDescription: 'Fibre laser cutting of SS, MS, aluminium and brass sheet. Clean, precise edges, any flat shape. Ahmedabad. Send a drawing for a quote.',
     primaryKeywords: 'laser cutting services, laser cutting Ahmedabad, stainless steel laser cutting, fibre laser cutting, sheet metal laser cutting',
     heroSubheading: 'Precise, clean-edge laser cutting of SS, MS, aluminium and brass sheet, from a single piece to bulk.',
     keyFeatures: [
@@ -4982,11 +4587,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['sheet-metal-fabrication', 'press-components', 'ss-plate', 'ss-perforated-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 6. PRESS COMPONENTS
@@ -5052,11 +4652,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['laser-cutting', 'sheet-metal-fabrication', 'ss-circle', 'mass-production'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-turning-ss-nipple.webp'
-    ]
   },
 
   // 7. WELDING FABRICATION
@@ -5122,11 +4717,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['sheet-metal-fabrication', 'custom-metal-fabrication', 'surface-finishing-polishing', 'laser-cutting'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 8. SURFACE FINISHING AND POLISHING
@@ -5148,7 +4738,7 @@ export const productsData = {
     ],
     descriptionParagraphs: [
       'Surface finishing changes the outer layer of a metal part to improve its look, cleanliness or corrosion resistance. Polishing and buffing smooth the surface for a satin or mirror look. Pickling and passivation clean stainless steel chemically and restore its protective layer.',
-      'Sunrise Industries finishes stainless steel, brass, mild steel and aluminium parts after cutting, machining and welding. Typical finishes are satin (brushed), mirror (buffed) and bead blasted (matte). On stainless steel we also pickle and passivate parts to remove heat tint and free iron, which stops rust spots forming later. Brass can be polished and then plated or lacquered to hold its colour.',
+      'Sunrise Industries finishes stainless steel, brass, mild steel and aluminium parts after cutting, machining and welding. Typical finishes are satin (brushed), mirror (buffed) and bead blasted (matt). On stainless steel we also pickle and passivate parts to remove heat tint and free iron, which stops rust spots forming later. Brass can be polished and then plated or lacquered to hold its colour.',
       'Tell us the finish you want, with a sample or finish grade if you have one, and we will match it as closely as we can.'
     ],
     technicalSpecs: [
@@ -5192,11 +4782,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['welding-fabrication', 'sheet-metal-fabrication', 'ss-mirror-polished-tube', 'ss-decorative-sheet'],
-    mainImage: '/assets/images/cnc-turning-ss-nipple.webp',
-    galleryImages: [
-      '/assets/images/cnc-turning-ss-nipple.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // ==========================================
@@ -5266,11 +4851,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-milling', 'vmc-machining', 'cnc-thread-cutting', 'brass-turned-parts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 10. CNC MILLING
@@ -5336,11 +4916,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-turning', 'vmc-machining', 'cnc-machined-components', 'multi-axis-cnc-machining'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 11. CNC MACHINED COMPONENTS
@@ -5406,11 +4981,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-turning', 'cnc-milling', 'prototype-development', 'mass-production'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 12. VMC MACHINING
@@ -5422,7 +4992,7 @@ export const productsData = {
     h1: 'VMC Machining Services in Ahmedabad',
     title: 'VMC Machining Services | Sunrise Industries',
     metaDescription: 'VMC machining services for precise 3-axis milling, drilling and tapping of plates, blocks and housings in SS, MS and aluminium. Get a quote.',
-    primaryKeywords: 'VMC machining, VMC machining services, vertical machining center job work, 3 axis CNC milling, VMC machining Ahmedabad',
+    primaryKeywords: 'VMC machining, VMC machining services, vertical machining centre job work, 3 axis CNC milling, VMC machining Ahmedabad',
     heroSubheading: 'Vertical machining centre work for flat, prismatic and complex parts in SS, MS, brass and aluminium.',
     keyFeatures: [
       'Milling, drilling, boring and tapping in one set-up',
@@ -5476,11 +5046,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-milling', 'multi-axis-cnc-machining', 'cnc-drilling', 'cnc-machined-components'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 13. CNC DRILLING
@@ -5546,11 +5111,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-thread-cutting', 'vmc-machining', 'cnc-milling', 'cnc-turning'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 14. CNC THREAD CUTTING
@@ -5616,11 +5176,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-turning', 'cnc-drilling', 'custom-cnc-fasteners', 'ss-bsp-nipple'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   },
 
   // 15. PRECISION SHAFTS AND BUSHES
@@ -5686,11 +5241,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['brass-bushes', 'cnc-turning', 'cnc-machined-components', 'custom-cnc-fasteners'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 16. MULTI-AXIS CNC MACHINING
@@ -5756,11 +5306,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['vmc-machining', 'cnc-milling', 'cnc-machined-components', 'prototype-development'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/cnc-machinist-workshop.webp'
-    ]
   },
 
   // 17. CUSTOM CNC FASTENERS
@@ -5826,11 +5371,6 @@ export const productsData = {
       }
     ],
     relatedSlugs: ['cnc-thread-cutting', 'cnc-turning', 'precision-shafts-bushes', 'brass-nuts'],
-    mainImage: '/assets/images/custom-cnc-nipples.webp',
-    galleryImages: [
-      '/assets/images/custom-cnc-nipples.webp',
-      '/assets/images/ss-hex-nipple.webp'
-    ]
   }
 
 };

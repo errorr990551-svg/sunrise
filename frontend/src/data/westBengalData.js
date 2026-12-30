@@ -56,7 +56,7 @@ export const westBengalData = {
       { mat: 'Brass', good: 'Domestic water, taps, pneumatics', bad: 'Steam with alkali, ammonia, strong chemicals' },
       { mat: 'Mild steel', good: 'Dry painted indoor lines', bad: 'Anything wet, hidden or humid' }
     ],
-    materialRule: "Kolkata's high humidity and monsoon waterlogging corrode mild steel quickly. Stainless SS 304 is the default standard for long-term piping, while SS 316/316L protects chemical and effluent installations.",
+    materialRule: "Kolkata's high humidity and monsoon waterlogging corrode mild steel quickly. SS 304 is the usual choice for long-lasting pipework, while SS 316/316L protects chemical and effluent installations.",
     conditionsTitle: "What Kolkata's Climate and Age Do to Pipework",
     conditionsSubtitle: 'Five realities of a humid, old and growing city',
     conditions: [
@@ -67,7 +67,7 @@ export const westBengalData = {
       { title: 'A long haul from Ahmedabad', text: 'Kolkata is among our furthest markets. Send complete lists and dates so we can consolidate dispatch.' }
     ],
     fittingTips: [
-      'Don’t over-tighten. Old cast fittings crack and stainless can gall.',
+      'Don\'t over-tighten. Old cast fittings crack and stainless can gall.',
       'Seal threads fully in basements and wet areas.'
     ],
     customDetails: [
@@ -106,9 +106,9 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Howrah | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Howrah, Bally, Liluah, Dasnagar, Belur and Sankrail. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "Stainless and brass nipples, pipe and hex bar for Howrah's foundries, galvanising units and lathe shops at Bally, Liluah, Dasnagar and Sankrail.",
     h1: 'SS Nipple Supplier in Howrah',
-    headline: 'SS, MS and Brass Nipples, and Pipe and Bar Stock, for Howrah’s Foundries, Galvanising Units and Small Engineering Workshops',
+    headline: 'SS, MS and Brass Nipples, and Pipe and Bar Stock, for Howrah\'s Foundries, Galvanising Units and Small Engineering Workshops',
     tagline: 'Nipples and Raw Material for the Sheffield of the East',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples, plus stainless pipe and hex-bar stock for makers who machine their own, supplied from Ahmedabad to Howrah, Bally, Liluah, Dasnagar, Belur, Sankrail, Andul and Domjur.',
     heroParagraphs: [
@@ -116,7 +116,7 @@ export const westBengalData = {
       "That makes Howrah an odd market for a nipple supplier. Many buyers could make a plain nipple themselves, and some do. What they sometimes need is stainless, a size or thread they don't stock, an extra batch in a rush or the raw pipe and bar to make their own.",
       "Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad, and we also supply stainless pipe and bar stock. We sell Howrah the finished part or the material, whichever helps."
     ],
-    trustTitle: 'A Certified Supplier That Respects Howrah’s Own Makers',
+    trustTitle: 'A Certified Supplier That Respects Howrah\'s Own Makers',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
@@ -155,20 +155,20 @@ export const westBengalData = {
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia' }
     ],
     materialRule: "Howrah buyers know material economics inside out. We supply MS for dry hydraulics and heavy fabrication, SS 304 for cooling and steam, and SS 316 where galvanising and acid baths eat ordinary metals.",
-    conditionsTitle: 'What Howrah’s Workshops and Foundries Demand',
+    conditionsTitle: 'What Howrah\'s Workshops and Foundries Demand',
     conditionsSubtitle: 'Five realities of an old engineering town',
     conditions: [
-      { title: 'Sharp price awareness', text: 'Howrah buyers know what a nipple costs to make. We don’t promise the lowest number. We aim to be useful where local supply stops.' },
+      { title: 'Sharp price awareness', text: 'Howrah buyers know what a nipple costs to make. We don\'t promise the lowest number. We aim to be useful where local supply stops.' },
       { title: 'Heat, sand and dust', text: "Moulding sand is harder than steel thread. Blow out the port, wipe the nipple and only then add paste, or you grind the joint as you tighten it." },
       { title: 'Acid fumes', text: 'Galvanising and pickling lines attack steel and zinc quickly. Choose stainless for utilities nearby.' },
       { title: 'Humid, flood-prone lanes', text: 'Monsoon waterlogging reaches low-lying workshops. Stainless and sealed threads recover better.' },
-      { title: 'Long supply from Gujarat', text: 'Howrah is a long haul. We suit buyers who can combine orders, take raw stock or order specials that local shops don’t make.' }
+      { title: 'Long supply from Gujarat', text: 'Howrah is a long haul. We suit buyers who can combine orders, take raw stock or order specials that local shops don\'t make.' }
     ],
     fittingTips: [
       'Keep stainless apart from carbon-steel tools to avoid embedded rust particles.'
     ],
     customDetails: [
-      'Stainless nipples in sizes local shops don’t stock.',
+      'Stainless nipples in sizes local shops don\'t stock.',
       'Cut lengths of stainless pipe and hex bar for your own lathes.'
     ],
     industries: [
@@ -185,7 +185,7 @@ export const westBengalData = {
     ],
     route: 'Dispatched by road freight along the national-highway corridor through central India.',
     faqs: [
-      { q: 'Howrah has local fitting makers. Why buy from you?', a: 'For stainless and brass nipples in sizes and grades local shops don’t carry, for custom machining, and for raw stainless stock.' },
+      { q: 'Howrah has local fitting makers. Why buy from you?', a: 'For stainless and brass nipples in sizes and grades local shops don\'t carry, for custom machining, and for raw stainless stock.' },
       { q: 'Can you supply stainless pipe or hex bar to cut ourselves?', a: 'Yes. We supply cut lengths of ASTM A312 pipe and SS 304/316 hex bar for workshops machining their own fittings.' },
       { q: 'Which nipple for galvanising and pickling utilities?', a: 'SS 316 where acid fumes are present. Send the chemical and temperature details.' },
       { q: 'Do you deliver to Bally, Dasnagar and Sankrail?', a: 'Yes. We deliver across the Howrah district.' }
@@ -206,20 +206,20 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Haldia | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Haldia, Durgachak, Sutahata, Nandigram and Tamluk. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 316L, 316 and Sch 80 nipples for Haldia's refinery, petrochemical, edible-oil and dock contractors. Estuary-ready grades, NPT and BSPT, certificates.",
     h1: 'SS Nipple Supplier in Haldia',
-    headline: 'Marine-Grade SS 316L and Schedule 80 Nipples for Haldia’s Refinery, Petrochemical, Edible-Oil and Dock Industries',
-    tagline: 'Stainless Steel Nipples for Bengal’s Petrochemical Port',
+    headline: 'Marine-Grade SS 316L and Schedule 80 Nipples for Haldia\'s Refinery, Petrochemical, Edible-Oil and Dock Industries',
+    tagline: 'Stainless Steel Nipples for Bengal\'s Petrochemical Port',
     subHeading: 'SS 316 and 316L hex, barrel, close and reducing nipples, with SS 304 for sheltered lines and heavy-wall options, supplied from Ahmedabad to Haldia, Durgachak, Sutahata, Nandigram, Tamluk and Kolaghat.',
     heroParagraphs: [
       "Haldia sits where the Hooghly meets the Haldi, a few dozen kilometres from the Bay of Bengal. It's West Bengal's industrial port and its petrochemical capital. A refinery and a very large petrochemical complex run here, with fertiliser, chemical, edible-oil, power and cargo-handling plants alongside them, and the dock handles bulk cargo, coal, oil and containers. The air is warm, humid and carries estuary salt, the monsoon is heavy, and cyclones can reach the coast.",
       "Sunrise Industries makes and stocks stainless steel nipples in Ahmedabad and ships them to Haldia buyers. We recommend 316 and 316L for coastal and process lines, pack for a long, wet road journey and plan around turnaround dates."
     ],
-    trustTitle: 'A Certified Supplier for Bengal’s Estuary Industry',
+    trustTitle: 'A Certified Supplier for Bengal\'s Estuary Industry',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
-      { num: '316L', label: 'Marine & Chemical', sub: 'Resists coastal salt & caustics' },
+      { num: '316L', label: 'Marine & Chemical', sub: 'For coastal salt & chemicals' },
       { num: 'Sch 80', label: 'Heavy Wall Ready', sub: 'For refinery steam & pressure' }
     ],
     whyTitle: 'Refinery, Petrochemicals and Docks on a Salty River Mouth',
@@ -256,7 +256,7 @@ export const westBengalData = {
     ],
     materialRule: "Haldia's marine estuary environment plus petrochemical vapours make SS 316L the safer choice for outdoor and process pipework. Keep SS 304 for enclosed indoor utilities.",
     conditionsTitle: 'What Estuary Salt, Monsoon and Cyclones Do to Metal',
-    conditionsSubtitle: 'Five realities of Haldia’s coast',
+    conditionsSubtitle: 'Five realities of Haldia\'s coast',
     conditions: [
       { title: 'Salt air', text: "Jetty and tank-farm pipework at Haldia meets salt from the Hooghly estuary all year. Specify 316 or 316L there and keep 304 for control rooms." },
       { title: 'Heavy monsoon', text: 'Rain falls for months, and outdoor pipework stays wet. Seal threads fully, and inspect after the monsoon.' },
@@ -302,16 +302,16 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Durgapur | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Durgapur, Bidhannagar, Benachity and Andal. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and Sch 80 nipples for Durgapur's steel-plant contractors, power stations, sponge-iron and ferro-alloy units. Shutdown lists quoted as one order.",
     h1: 'SS Nipple Supplier in Durgapur',
-    headline: 'Heat-Ready SS, MS and Schedule 80 Nipples for Durgapur’s Steel Plant Contractors, Power Stations and Sponge-Iron Units',
-    tagline: 'Stainless Steel Nipples for Bengal’s Steel and Power City',
+    headline: 'Heat-Ready SS, MS and Schedule 80 Nipples for Durgapur\'s Steel Plant Contractors, Power Stations and Sponge-Iron Units',
+    tagline: 'Stainless Steel Nipples for Bengal\'s Steel and Power City',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples with heavy-wall options, supplied from Ahmedabad to Durgapur, Bidhannagar, Benachity, Andal, Raniganj, Panagarh and Kanksa.',
     heroParagraphs: [
       "Durgapur was built to make steel and power, and it still does. A large integrated steel plant and an alloy-steel plant sit on the Damodar, thermal power stations feed the grid, and the industrial belt around them is packed with sponge-iron kilns, ferro-alloy furnaces, rolling units, coke and chemical works and hundreds of contractors who maintain them. Summer temperatures pass 43 degrees, the monsoon is heavy and humid, and everything near a furnace is coated in fine dust.",
       "Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad and ships them to Durgapur buyers. We supply heavy-wall options for steam and high-temperature lines, we plan around overhaul dates and we're direct about lead times on a very long road."
     ],
-    trustTitle: 'A Certified Supplier for Bengal’s Steel Belt',
+    trustTitle: 'A Certified Supplier for Bengal\'s Steel Belt',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
@@ -349,7 +349,7 @@ export const westBengalData = {
       { mat: 'SS 316', good: 'Instrumentation, dosing, harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, ammonia, heat' }
     ],
-    materialRule: "Durgapur's intense furnace heat and abrasive mill dust require Schedule 80 heavy-wall SS 304 for cooling and steam circuits, and high-tensile heavy-wall MS for dry hydraulic applications.",
+    materialRule: "Durgapur's intense furnace heat and abrasive mill dust require Schedule 80 heavy-wall SS 304 for cooling and steam circuits, and heavy-wall MS for dry hydraulic applications.",
     conditionsTitle: 'What Furnace Heat and Humid Monsoons Do to a Nipple',
     conditionsSubtitle: 'Five realities of an industrial steel city',
     conditions: [
@@ -367,7 +367,7 @@ export const westBengalData = {
       { name: 'Integrated & Alloy Steel Plants', desc: 'Blast furnace, ladle furnace, rolling mill and continuous casting line utilities.' },
       { name: 'Thermal Power Stations', desc: 'Boiler blowdown, condensate loops, sampling lines and turbine hall piping.' },
       { name: 'Sponge-Iron & Ferro-Alloy Units', desc: 'Cooling-water jackets, dust injection lines and gas scrubber fittings.' },
-      { name: 'Rolling Mills & Heavy Engineering', desc: 'High-pressure hydraulic drops and centralized lubrication lines.' },
+      { name: 'Rolling Mills & Heavy Engineering', desc: 'High-pressure hydraulic drops and centralised lubrication lines.' },
       { name: 'Shutdown & EPC Contractors', desc: 'Consolidated bills of materials for planned blast-furnace and boiler overhauls.' },
       { name: 'Industrial Belt Distributors', desc: 'Fast-moving size assortments for suppliers across Durgapur, Benachity and Andal.' }
     ],
@@ -375,7 +375,7 @@ export const westBengalData = {
     ],
     route: 'Dispatched by road freight along the national-highway corridor through central India and the Grand Trunk Road belt.',
     faqs: [
-      { q: 'Can you supply Schedule 80 nipples for steam?', a: 'Yes. We supply heavy-wall Schedule 80 nipples in SS 304 and SS 316 rated for high pressure and temperature.' },
+      { q: 'Can you supply Schedule 80 nipples for steam?', a: 'Yes. We supply heavy-wall Schedule 80 nipples in SS 304 and SS 316 for steam and higher-pressure duty. Your engineer confirms the pressure rating for the size and temperature.' },
       { q: 'Which grade for power-plant instrument lines?', a: 'Commonly SS 316, but your design engineer decides. We supply to your specification.' },
       { q: 'Do you deliver to Andal, Benachity and Panagarh?', a: 'Yes. We deliver across the Durgapur region.' }
     ],
@@ -395,7 +395,7 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Asansol–Raniganj | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Asansol–Raniganj, Asansol, Raniganj and Burnpur. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for the Raniganj coalfield, Burnpur and Kulti steel, Chittaranjan's locomotive vendors and local paper and ceramic units.",
     h1: 'SS Nipple Supplier in Asansol–Raniganj',
     headline: 'Rugged SS, MS and Brass Nipples for the Raniganj Coalfield, Burnpur and Kulti Steel, and Chittaranjan and Asansol Rail Vendors',
     tagline: 'Stainless Steel Nipples for Coal, Steel and Rail Country',
@@ -431,7 +431,7 @@ export const westBengalData = {
     snapshotNote: 'Typical selections only. Confirm duty conditions and pressure ratings with your plant engineer.',
     questionsSubtitle: 'Written for mine, rail and mill buyers',
     questions: [
-      { num: '01', title: 'Is it a vendor drawing?', text: 'Rail and locomotive vendors work to approved drawings and inspection. Send the drawing, revision, tolerance and finish, and we’ll quote and machine to it.' },
+      { num: '01', title: 'Is it a vendor drawing?', text: 'Rail and locomotive vendors work to approved drawings and inspection. Send the drawing, revision, tolerance and finish, and we\'ll quote and machine to it.' },
       { num: '02', title: 'Is it a spare for old equipment?', text: "Send two worn pieces if you have them. Wear hides the true size on one, and a second piece helps us find the original." },
       { num: '03', title: 'How much dust, vibration and heat?', text: "Name the machine: haulage, crusher, rolling stand or kiln. A crusher needs thicker wall and support, while a kiln needs heat-rated sealant." }
     ],
@@ -455,7 +455,7 @@ export const westBengalData = {
       'Pressure-test air and hydraulic lines before returning to service, following your procedure.'
     ],
     customDetails: [
-      'Nipples to a vendor’s drawing, for rail and locomotive assemblies.'
+      'Nipples to a vendor\'s drawing, for rail and locomotive assemblies.'
     ],
     industries: [
       { name: 'Coal Mines & Washeries', desc: 'Underground dewatering, hydraulic rigs and slurry washing lines.' },
@@ -490,9 +490,9 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Kharagpur–Midnapore | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Kharagpur–Midnapore, Kharagpur and Midnapore. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Kharagpur's railway vendors and foundries, and Midnapore's potato cold stores, rice mills and campus labs. Parts to drawing.",
     h1: 'SS Nipple Supplier in Kharagpur–Midnapore',
-    headline: 'SS, MS and Brass Nipples for Kharagpur’s Railway Workshops and Foundries, and Midnapore’s Cold Storages, Rice Mills and Campuses',
+    headline: 'SS, MS and Brass Nipples for Kharagpur\'s Railway Workshops and Foundries, and Midnapore\'s Cold Storages, Rice Mills and Campuses',
     tagline: 'Stainless Steel Nipples for the Railway Town and the Rice-and-Potato Heartland',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples, supplied from Ahmedabad to Kharagpur, Midnapore, Salboni, Jhargram, Debra, Ghatal and Chandrakona.',
     heroParagraphs: [
@@ -504,7 +504,7 @@ export const westBengalData = {
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
       { num: 'Rail/Lab', label: 'Drawings & Labs', sub: 'Smooth threads & precision' },
-      { num: 'Ammonia', label: 'Cold-Chain Aware', sub: 'Zero copper alloy advice' }
+      { num: 'Ammonia', label: 'Cold-Chain Aware', sub: 'No brass on ammonia lines' }
     ],
     whyTitle: 'Rail Workshops, Foundries, Cold Stores and Campuses',
     whySubtitle: 'Why this twin-town belt buys nipples for vendors, cold chains and labs',
@@ -523,11 +523,11 @@ export const westBengalData = {
       { app: 'Flood-prone and ground-level lines', grade: 'SS 304 / 316', type: 'Hex, barrel', thread: 'Sch 40', note: 'Flush and dry after flooding' },
       { app: 'Older-equipment spares', grade: 'Custom', type: 'Machined to sample', thread: 'Sample match', note: 'Match thread and length' }
     ],
-    snapshotNote: 'Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer’s specification.',
+    snapshotNote: 'Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer\'s specification.',
     questionsSubtitle: 'Written for rail, cold-store, mill and campus buyers',
     questions: [
-      { num: '01', title: 'Is it a vendor drawing?', text: 'Rail vendors work to approved drawings and inspection. Send the drawing, revision, tolerance and finish, and we’ll quote and machine to it.' },
-      { num: '02', title: 'Is it an ammonia line?', text: 'Never use brass or copper alloys on ammonia. Follow your refrigeration designer’s specification, and we’ll supply to it.' },
+      { num: '01', title: 'Is it a vendor drawing?', text: 'Rail vendors work to approved drawings and inspection. Send the drawing, revision, tolerance and finish, and we\'ll quote and machine to it.' },
+      { num: '02', title: 'Is it an ammonia line?', text: 'Never use brass or copper alloys on ammonia. Follow your refrigeration designer\'s specification, and we\'ll supply to it.' },
       { num: '03', title: 'Is it steam, and at what pressure?', text: "Foundry cupola water, rice-mill steam and lab gas lines are often bought together here. Split the steam lines out and give their pressure." },
       { num: '04', title: 'Could the line flood?', text: 'Low-lying sheds in flood-prone areas need stainless and well-sealed threads. Flush and dry lines after a flood.' }
     ],
@@ -550,7 +550,7 @@ export const westBengalData = {
     fittingTips: [
     ],
     customDetails: [
-      'Nipples to a vendor’s drawing, for railway-related assemblies.'
+      'Nipples to a vendor\'s drawing, for railway-related assemblies.'
     ],
     industries: [
       { name: 'Railway Workshops & Vendors', desc: 'Overhaul shops, wagon repair units and component vendors around Kharagpur.' },
@@ -585,16 +585,16 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Siliguri | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Siliguri, Fulbari, Matigara and Dabgram. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for tea factories in the Terai and Dooars, Siliguri's tea-machinery makers, plywood units, hotels, hospitals and dealers.",
     h1: 'SS Nipple Supplier in Siliguri',
-    headline: 'SS, MS and Brass Nipples for Siliguri’s Tea Factories, Tea-Machinery Makers, Plywood and Food Units, and North Bengal’s Traders',
+    headline: 'SS, MS and Brass Nipples for Siliguri\'s Tea Factories, Tea-Machinery Makers, Plywood and Food Units, and North Bengal\'s Traders',
     tagline: 'Stainless Steel Nipples for the Gateway to the Hills and the Northeast',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples, supplied from Ahmedabad to Siliguri, Fulbari, Matigara, Dabgram, Pradhan Nagar, Jalpaiguri, Dhupguri and Alipurduar.',
     heroParagraphs: [
       "Siliguri sits where the plains of North Bengal meet the foothills, and almost everything moving between the rest of India and Sikkim, Bhutan, Nepal, Bangladesh and the Northeast passes through it. The trade that grew up around that position is busy and varied. Tea from the Terai and Dooars is blended, packed and auctioned here. Tea factories across the region dry leaf with hot air and steam. Plywood and timber units, food processors, hospitals that serve a huge catchment and hotels for the Darjeeling and Gangtok tourist flow all depend on small threaded fittings that have to survive some of the wettest weather in Bengal.",
       "Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad. Siliguri is one of our longest hauls, so we ask for complete lists, build assortments for the dealers who restock the whole region and plan factory orders around the winter shutdown."
     ],
-    trustTitle: 'A Certified Supplier for North Bengal’s Tea and Trade Belt',
+    trustTitle: 'A Certified Supplier for North Bengal\'s Tea and Trade Belt',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
@@ -623,7 +623,7 @@ export const westBengalData = {
     questions: [
       { num: '01', title: 'Is it a tea-factory line?', text: 'Boiler and dryer lines need a heavier wall and a high-temperature sealant. Tea dust is fine and dry, so keep threads clean. Tell us the pressure and fluid, and ask your engineer to confirm what a threaded joint may carry.' },
       { num: '02', title: 'When is the winter overhaul?', text: 'Most tea factories shut for the cool season and maintain. Parts must be on site before that window opens. Send the list in good time.' },
-      { num: '03', title: 'Is the line wet most of the year?', text: 'Siliguri’s rain and humidity rust mild steel on damp lines. Stainless and sealed threads last longer.' }
+      { num: '03', title: 'Is the line wet most of the year?', text: 'Siliguri\'s rain and humidity rust mild steel on damp lines. Stainless and sealed threads last longer.' }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Steam, hot water, wash-down, hospital and hotel plumbing', bad: 'Chloride-rich or strongly chemical lines' },
@@ -631,8 +631,8 @@ export const westBengalData = {
       { mat: 'Mild steel', good: 'Dry air and utility lines', bad: 'Wet, steam or humid service' },
       { mat: 'Brass', good: 'Domestic water, pneumatics', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "North Bengal’s sub-Himalayan monsoon brings extreme humidity. SS 304 in Schedule 80 is the usual choice for tea-dryer steam lines, so joints are not opened in the middle of the season.",
-    conditionsTitle: 'What North Bengal’s Rain and Seasons Demand',
+    materialRule: "North Bengal's sub-Himalayan monsoon brings extreme humidity. SS 304 in Schedule 80 is the usual choice for tea-dryer steam lines, so joints are not opened in the middle of the season.",
+    conditionsTitle: 'What North Bengal\'s Rain and Seasons Demand',
     conditionsSubtitle: 'Five realities of tea country and the foothills',
     conditions: [
       { title: 'Heavy monsoon and humidity', text: 'Rain falls for months and keeps lines damp. Seal threads fully, and choose stainless where lines stay wet.' },
@@ -649,10 +649,10 @@ export const westBengalData = {
     ],
     industries: [
       { name: 'Tea Processing & Gardens', desc: 'Boilers, withering troughs, CTC rollers and dryers across Terai and Dooars.' },
-      { name: 'Tea Machinery Fabricators', desc: 'Specialized lathe shops and equipment repairers at Fulbari and Matigara.' },
+      { name: 'Tea Machinery Fabricators', desc: 'Specialist lathe shops and equipment repairers at Fulbari and Matigara.' },
       { name: 'Plywood & Timber Plants', desc: 'High-temperature hydraulic presses and boiler steam distribution.' },
-      { name: 'Hospitals & Medical Colleges', desc: 'North Bengal Medical College and regional multi-specialty clinical piping.' },
-      { name: 'Tourism Hotels & Resorts', desc: 'Hot-water, steam and kitchen laundry utility plumbing.' },
+      { name: 'Hospitals & Medical Colleges', desc: 'North Bengal Medical College and regional multi-speciality hospital pipework.' },
+      { name: 'Tourism Hotels & Resorts', desc: 'Hot-water, steam, kitchen and laundry plumbing.' },
       { name: 'Regional Trade Distributors', desc: 'Hardware distributors supplying Sikkim, Bhutan, Assam and North Bengal.' }
     ],
     whySunrise: [
@@ -681,16 +681,16 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Hooghly–Serampore | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Hooghly–Serampore, Serampore, Rishra and Konnagar. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Hooghly's jute mills, Chinsurah and Chandannagar workshops, Dankuni warehouses and Arambagh's potato cold stores.",
     h1: 'SS Nipple Supplier in Hooghly–Serampore',
-    headline: 'SS, MS and Brass Nipples for Hooghly’s Jute Mills, Chinsurah and Chandannagar Workshops, Dankuni Logistics Parks and Potato Cold Storages',
+    headline: 'SS, MS and Brass Nipples for Hooghly\'s Jute Mills, Chinsurah and Chandannagar Workshops, Dankuni Logistics Parks and Potato Cold Storages',
     tagline: 'Stainless Steel Nipples for the Old Mill Towns Along the Hooghly',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples, with custom machining to sample, supplied from Ahmedabad to Serampore, Rishra, Konnagar, Uttarpara, Chandannagar, Chinsurah, Dankuni and Arambagh.',
     heroParagraphs: [
       "The west bank of the Hooghly, running north from Howrah, is Bengal's mill belt. Jute mills line the river at Serampore, Rishra, Champdani and Bhadreswar, and many have run for a century on the same boilers, engines and steam lines. Behind them sit paper, chemical and engineering units, small foundries in the old river towns, and, at Dankuni and along the expressway, a new layer of warehouses, FMCG depots and logistics parks. Further inland, the Hooghly district is one of Bengal's great potato belts, with cold storages in every block.",
       "Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad and ships them to Hooghly buyers. We keep quotes plain, copy worn parts from a sample for old mill equipment and supply assortments for the dealers who serve the river towns."
     ],
-    trustTitle: 'A Certified Supplier for Bengal’s River-Bank Mills',
+    trustTitle: 'A Certified Supplier for Bengal\'s River-Bank Mills',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
@@ -713,13 +713,13 @@ export const westBengalData = {
       { app: 'Cold-chain and potato cold-store utilities', grade: 'SS 304 / 316', type: 'Hex, hose', thread: 'BSPT', note: 'Ammonia lines: follow designer spec' },
       { app: 'Older-equipment spares', grade: 'Custom', type: 'Machined to sample', thread: 'Sample match', note: 'Match thread and length' }
     ],
-    snapshotNote: 'Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer’s specification.',
+    snapshotNote: 'Ammonia refrigeration lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your refrigeration designer\'s specification.',
     questionsSubtitle: 'Written for mills, depots and cold-store buyers',
     questions: [
       { num: '01', title: 'How old is the machine?', text: "Some mill engines on this bank date from the early 1900s, with threads to match. Send the part, because a sketch can miss the thread form." },
       { num: '02', title: 'Is it steam, and at what pressure?', text: "Batching, calendering and drying each use steam in a jute mill. Give the header pressure and say which joints see condensate." },
-      { num: '03', title: 'Is it an ammonia line?', text: 'Never use brass or copper alloys on ammonia. Follow your refrigeration designer’s specification, and we’ll supply to it.' },
-      { num: '04', title: 'Do you need a full list?', text: 'Warehouses and logistics parks buy dozens of sizes at once. Send the list from your piping drawing, and we’ll quote it as one order.' }
+      { num: '03', title: 'Is it an ammonia line?', text: 'Never use brass or copper alloys on ammonia. Follow your refrigeration designer\'s specification, and we\'ll supply to it.' },
+      { num: '04', title: 'Do you need a full list?', text: 'Warehouses and logistics parks buy dozens of sizes at once. Send the list from your piping drawing, and we\'ll quote it as one order.' }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Steam, hot water, cooling water, utility, cold-chain wash-down', bad: 'Chloride-rich or strongly chemical lines' },
@@ -729,13 +729,13 @@ export const westBengalData = {
     ],
     materialRule: "Riverbank humidity and corrosive river water demand stainless steel on steam and process risers. Never use brass fittings on ammonia refrigeration systems in Arambagh cold storages.",
     conditionsTitle: 'What Old Mills and River Air Demand',
-    conditionsSubtitle: 'Five realities of the Hooghly’s mill towns',
+    conditionsSubtitle: 'Five realities of the Hooghly\'s mill towns',
     conditions: [
       { title: 'Century-old plant', text: 'Old boilers, engines and pipework need careful matching. Custom machining from a sample keeps them running.' },
       { title: 'Jute-season peaks', text: 'Raw jute arrives in the monsoon and mills run flat out afterwards. A steam failure then is expensive.' },
       { title: 'Lint and dust', text: "Jute lint wraps around joints and soaks up oil. It hides leaks and can catch fire near steam, so clear it before every inspection." },
       { title: 'Humid, flood-prone riverside', text: 'Monsoon humidity rusts mild steel quickly, and low-lying areas can flood. Stainless and sealed threads recover better.' },
-      { title: 'New depots, fast schedules', text: 'Dankuni’s warehouses fit out on tight dates. Send lists early.' }
+      { title: 'New depots, fast schedules', text: 'Dankuni\'s warehouses fit out on tight dates. Send lists early.' }
     ],
     fittingTips: [
     ],
@@ -774,16 +774,16 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Bardhaman | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Bardhaman, Bardhaman (Burdwan), Katwa and Kalna. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and MS nipples for Bardhaman's rice parboiling mills, mustard and rice-bran oil plants and potato cold stores. Sch 80 steam sizes in bulk.",
     h1: 'SS Nipple Supplier in Bardhaman',
-    headline: 'SS and MS Nipples for Bardhaman’s Rice Parboiling Mills, Mustard-Oil and Rice-Bran-Oil Plants and Potato Cold Storages',
+    headline: 'SS and MS Nipples for Bardhaman\'s Rice Parboiling Mills, Mustard-Oil and Rice-Bran-Oil Plants and Potato Cold Storages',
     tagline: 'Stainless Steel Nipples for the Rice Bowl of Bengal',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples, supplied from Ahmedabad to Bardhaman (Burdwan), Katwa, Kalna, Guskara, Memari, Ausgram and Galsi.',
     heroParagraphs: [
       "Bardhaman is the rice bowl of Bengal. The Damodar's canals water the fields, harvests are enormous, and the district holds an astonishing number of rice mills, from small boiling-and-husking units to large parboiling plants that run steam boilers for much of the year. Beside them, mustard-oil mills press and filter the oil Bengal cooks with, rice-bran-oil plants extract and refine it, and potato cold storages hold a good share of the state's crop. The town itself is a busy rail junction and market centre with a medical college and a university.",
       "Sunrise Industries makes and stocks stainless steel, mild steel and brass nipples in Ahmedabad and ships them to Bardhaman buyers. We supply steam-rated and hot-water nipples to the mills, ammonia-aware advice to the cold stores and assortments to the dealers who serve the district."
     ],
-    trustTitle: 'A Certified Supplier for Bengal’s Rice and Oil Belt',
+    trustTitle: 'A Certified Supplier for Bengal\'s Rice and Oil Belt',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Industrial fitting manufacturing' },
@@ -807,12 +807,12 @@ export const westBengalData = {
       { app: 'Hospital and university plumbing', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Hidden joints' },
       { app: 'Older-equipment spares', grade: 'Custom', type: 'Machined to sample', thread: 'Sample match', note: 'Match thread and length' }
     ],
-    snapshotNote: 'Ammonia refrigeration and solvent-extraction lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your designer’s specification.',
+    snapshotNote: 'Ammonia refrigeration and solvent-extraction lines have their own material rules. Brass and copper alloys are not suitable for ammonia. Follow your designer\'s specification.',
     questionsSubtitle: 'Written for mill, oil and cold-store buyers',
     questions: [
       { num: '01', title: 'Is it steam, hot water or hot oil?', text: "Rice-bran oil plants run hotter than rice mills. If your unit does both, keep the two lists apart so the oil side gets the right seal." },
       { num: '02', title: 'What season is it?', text: "Potatoes fill the stores around March and new paddy comes from November. The quiet months between are the time to open pipework." },
-      { num: '03', title: 'Is it an ammonia or solvent line?', text: 'Never use brass or copper alloys on ammonia. Solvent-extraction lines follow your designer’s specification. We supply to it.' }
+      { num: '03', title: 'Is it an ammonia or solvent line?', text: 'Never use brass or copper alloys on ammonia. Solvent-extraction lines follow your designer\'s specification. We supply to it.' }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Steam, hot water, condensate, wash-down, food-adjacent utilities', bad: 'Chloride-rich or strongly chemical lines' },
@@ -821,13 +821,13 @@ export const westBengalData = {
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Ammonia, steam with alkali, strong chemicals' }
     ],
     materialRule: "Rice boilers and the utility lines of mustard-oil mills suit SS 304, which handles heat and does not rust. Potato cold stores that use ammonia must not have copper or brass fittings.",
-    conditionsTitle: 'What Bardhaman’s Seasons and Mills Demand',
+    conditionsTitle: 'What Bardhaman\'s Seasons and Mills Demand',
     conditionsSubtitle: 'Five realities of a paddy and mustard district',
     conditions: [
       { title: 'Harvest rushes', text: 'Paddy, mustard and potato each peak in their season, and mills run flat out. A failed fitting then is costly.' },
       { title: 'Boilers on long shifts', text: "A mill that parboils in three batches a day heats and cools its header three times. Put those joints on a monthly tightness check." },
       { title: 'Husk, bran and dust', text: "Husk ash from the furnace is gritty and sharp. Keep it off open threads, and do not store nipples in the boiler house." },
-      { title: 'Humid, flood-prone canals and rivers', text: 'Monsoon humidity rusts mild steel, and the Damodar’s floods have reached low-lying areas. Stainless and sealed threads recover better.' },
+      { title: 'Humid, flood-prone canals and rivers', text: 'Monsoon humidity rusts mild steel, and the Damodar\'s floods have reached low-lying areas. Stainless and sealed threads recover better.' },
       { title: 'Dealer-led supply', text: 'Mills here buy through local dealers who want assortments and reliable reorders.' }
     ],
     fittingTips: [
@@ -847,7 +847,7 @@ export const westBengalData = {
     route: 'Dispatched by road freight along the national-highway corridor through central India and the Grand Trunk Road belt.',
     faqs: [
       { q: 'Which nipple for mustard-oil mill lines?', a: 'SS 304 or MS depending on duty. Tell us the temperature and fluid.' },
-      { q: 'Can you deliver before the harvest rush?', a: 'Tell us the date, and we’ll say honestly whether we can meet it.' },
+      { q: 'Can you deliver before the harvest rush?', a: 'Tell us the date, and we\'ll say honestly whether we can meet it.' },
       { q: 'Do you deliver to Katwa, Kalna and Guskara?', a: 'Yes. We deliver across Purba and Paschim Bardhaman.' }
     ],
     ctaHeadline: 'Bardhaman, Katwa, Kalna, Guskara, Memari: Send Your Sample or Size List',
@@ -866,9 +866,9 @@ export const westBengalData = {
     stateName: 'West Bengal',
     stateSlug: 'west-bengal',
     title: 'SS Nipple Supplier in Barrackpore–Kalyani | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Barrackpore–Kalyani, Barrackpore and Titagarh. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples to drawing for Ichapore's ordnance and Titagarh's wagon vendors, jute mills at Naihati and Kalyani's steel and forging units.",
     h1: 'SS Nipple Supplier in Barrackpore–Kalyani',
-    headline: 'Specification-Led SS, MS and Brass Nipples for Barrackpore, Titagarh and Ichapore’s Ordnance, Wagon and Jute Industries, and Kalyani’s Steel and Forging Units',
+    headline: 'Specification-Led SS, MS and Brass Nipples for Barrackpore, Titagarh and Ichapore\'s Ordnance, Wagon and Jute Industries, and Kalyani\'s Steel and Forging Units',
     tagline: 'Stainless Steel Nipples for the Northern Kolkata Industrial Belt',
     subHeading: 'SS 304, MS and brass hex, barrel, close and reducing nipples with custom machining to drawing, supplied from Ahmedabad to Barrackpore, Titagarh, Ichapore, Naihati, Kankinara, Barasat, Kalyani and Dum Dum.',
     heroParagraphs: [
@@ -905,7 +905,7 @@ export const westBengalData = {
       { num: '01', title: 'What does your drawing say?', text: 'Defence and rail vendors send revision-controlled drawings. Send the revision, thread, tolerance and finish, and tell us what paperwork you need.' },
       { num: '02', title: 'Is it a spare for old equipment?', text: "Jute, wagon and ordnance shops along the Hooghly keep machines for generations. Send the nipple, its machine number and the yearly quantity." },
       { num: '03', title: 'Is it steam or hydraulic, and at what pressure?', text: "A test rig may see far higher pressure than the machine it tests. State the test pressure, since pipe nipples do not suit every hydraulic duty." },
-      { num: '04', title: 'How clean must it be?', text: 'Hospital and laboratory utilities want smooth, clean threads. Tell us the requirement, and we’ll say what we can supply.' }
+      { num: '04', title: 'How clean must it be?', text: 'Hospital and laboratory utilities want smooth, clean threads. Tell us the requirement, and we\'ll say what we can supply.' }
     ],
     materialTable: [
       { mat: 'Mild steel', good: 'Dry air, hydraulic and lubrication lines', bad: 'Wet, steam or hygienic service' },
@@ -913,7 +913,7 @@ export const westBengalData = {
       { mat: 'SS 316 / 316L', good: 'Dosing and harsher cleaning chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia, high temperature' }
     ],
-    materialRule: "Drawing tolerances and heat treatment define this corridor. We supply certified SS 304 and alloy steel nipples strictly matching engineering prints and inspection standards.",
+    materialRule: "Drawing tolerances and heat treatment define this corridor. We make SS 304 and MS nipples to your drawing, and agree the inspection with you before we start.",
     conditionsTitle: 'What Vendor Audits and Old Machines Demand',
     conditionsSubtitle: 'Five realities of a drawing-led industrial belt',
     conditions: [
@@ -932,11 +932,11 @@ export const westBengalData = {
       { name: 'Titagarh Wagons & Rail Ancillaries', desc: 'Bogie hydraulic lines, air-brake drops and pneumatic equipment.' },
       { name: 'Hooghly Bank Jute Mills', desc: 'Batching steam boilers and processing lines at Kankinara and Naihati.' },
       { name: 'Kalyani Forging & Steel Works', desc: 'Quench lines, high-pressure cooling manifolds and foundry air lines.' },
-      { name: 'AIIMS Kalyani & Healthcare Campus', desc: 'Sanitary hot-water, steam sterilization and clean lab lines.' },
+      { name: 'AIIMS Kalyani & Healthcare Campus', desc: 'Sanitary hot-water, steam-sterilisation and clean lab lines.' },
       { name: 'Barasat & Airport Warehousing', desc: 'Industrial estate utility systems and hardware merchant supply.' }
     ],
     whySunrise: [
-      'Honest about documents. We’ll say what we can provide.'
+      'Honest about documents. We\'ll say what we can provide.'
     ],
     route: 'Dispatched by road freight along the national-highway corridor through central India.',
     faqs: [

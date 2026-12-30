@@ -8,7 +8,12 @@ import { faqSchema, itemListSchema } from '../seo/schema';
 import { states } from '../data/locations';
 import { stateGuides } from '../data/stateGuides';
 import { stateDetails } from '../data/stateDetails';
+import { stateProducts } from '../data/stateProducts';
 import LinkTable from '../components/LinkTable';
+import Img from '../components/Img';
+import { imageAlt, productImage } from '../data/imageAlts';
+
+const RANGE = '/assets/images/nipple-range.webp';
 
 export default function StatePage({ state }) {
   const guide = stateGuides[state.slug];
@@ -22,6 +27,7 @@ export default function StatePage({ state }) {
         title={guide.title}
         description={guide.metaDescription}
         path={path}
+        image={RANGE}
         pageType="CollectionPage"
         breadcrumbs={crumbs}
         extra={[
@@ -38,11 +44,15 @@ export default function StatePage({ state }) {
       </section>
 
       <section className="section">
-        <div className="container">
+        <div className="container text-photo">
           <div className="prose">
             <h2>What {state.name} buyers need from a nipple</h2>
             {guide.intro.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
           </div>
+          <figure>
+            <Img src={RANGE} alt={imageAlt(RANGE)} eager />
+            <figcaption>Barrel, hex and close nipples in stainless steel, mild steel and brass (3D illustration)</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -63,6 +73,24 @@ export default function StatePage({ state }) {
       <section className="section">
         <div className="container">
           <div className="prose">
+            <h2>Four products that suit {state.name} jobs</h2>
+          </div>
+          <div className="pick-grid">
+            {stateProducts[state.slug].map(([slug, name, fits, write]) => (
+              <article className="pick-card" key={slug}>
+                <Img src={productImage(slug)} alt={imageAlt(productImage(slug))} sizes="(max-width: 640px) 92vw, 280px" />
+                <h3><Link to={`/product/${slug}`}>{name}</Link></h3>
+                <p>{fits}</p>
+                <p className="pick-write"><strong>Write on the order:</strong> {write}.</p>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section section-light">
+        <div className="container">
+          <div className="prose">
             <h2>Buying calendar for {state.name}</h2>
           </div>
           <LinkTable label={`Buying calendar for ${state.name}`} columns={['When', 'What happens', 'What to do']} rows={calendar} />
@@ -74,7 +102,7 @@ export default function StatePage({ state }) {
         </div>
       </section>
 
-      <section className="section section-light">
+      <section className="section">
         <div className="container narrow">
           <h2 className="state-cities-title">Questions from {state.name} buyers</h2>
           <FaqAccordion items={faqs} />

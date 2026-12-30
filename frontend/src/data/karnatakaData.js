@@ -27,7 +27,7 @@ export const karnatakaData = {
     whyTitle: 'Peenya, Aerospace and the Cooling Loops of a Tech City',
     whySubtitle: 'Why Bengaluru buys small parts in huge variety',
     whyParagraphs: [
-      'Peenya is among the largest industrial estates in Asia, a dense grid of job shops, tool rooms, fabricators, casting finishers and component makers, many of them supplying aerospace, defence, auto and electronics customers. Around the city, Bommasandra and Jigani host pharma and biotech units, Whitefield and Electronic City hold electronics and IT campuses, and the Devanahalli aerospace park and the HAL complex anchor the aerospace chain. Add the city’s hospitals, hotels, breweries and tens of thousands of apartments, many with their own sewage-treatment and water systems.',
+      'Peenya is among the largest industrial estates in Asia, a dense grid of job shops, tool rooms, fabricators, casting finishers and component makers, many of them supplying aerospace, defence, auto and electronics customers. Around the city, Bommasandra and Jigani host pharma and biotech units, Whitefield and Electronic City hold electronics and IT campuses, and the Devanahalli aerospace park and the HAL complex anchor the aerospace chain. Add the city\'s hospitals, hotels, breweries and tens of thousands of apartments, many with their own sewage-treatment and water systems.',
       'That produces a demand pattern unlike any other city. Most buyers want small quantities of many sizes, quickly, and they reorder constantly. A machine shop in Peenya might need twenty nipples of six types for a test rig. A facility contractor in Whitefield might need hundreds of identical ones for a chiller loop. A pharma engineer in Bommasandra might need one with a particular finish and a certificate.',
       'We try to be the supplier who handles all three without fuss.'
     ],
@@ -146,7 +146,7 @@ export const karnatakaData = {
       { num: '01', title: 'Does the line touch food?', text: 'Utility lines around food plants and kitchens need clean stainless with smooth, burr-free threads. Avoid painted, galvanised or plated fittings that can flake. Product-contact piping usually uses sanitary fittings, and nipples serve the utility side.' },
       { num: '02', title: 'What cleaning chemicals are used?', text: 'Food plants and hospitals clean with caustic, acid and sometimes chlorine-based sanitisers. Chlorides can pit 304 over time, so use 316 on those lines and rinse well.' },
       { num: '03', title: 'Is it a hidden joint?', text: 'Hotels, hospitals and apartment blocks bury pipes behind finishes. A failed fitting there is expensive. Stainless is cheap insurance.' },
-      { num: '04', title: 'What thread does the equipment use?', text: 'Imported packaging and process machinery often comes with NPT, while local pipework uses BSPT. They don’t interchange. Send a photo or the part number.' }
+      { num: '04', title: 'What thread does the equipment use?', text: 'Imported packaging and process machinery often comes with NPT, while local pipework uses BSPT. They don\'t interchange. Send a photo or the part number.' }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Food-plant utilities, hot water, steam, hotel plumbing', bad: 'Chlorine-based sanitiser lines' },
@@ -175,7 +175,7 @@ export const karnatakaData = {
       { name: 'Automotive & Two-Wheelers', desc: 'Assembly fixtures, wash stations, and plant compressed air.' },
       { name: 'Electronics & General Manufacturing', desc: 'Hootagalli and Belagola component manufacturing lines.' },
       { name: 'Hotels, Resorts & Restaurants', desc: 'Kitchen plant rooms, boiler lines, and water treatment.' },
-      { name: 'Hospitals & Medical Facilities', desc: 'Sterilization steam feeds, clean water, and plumbing risers.' }
+      { name: 'Hospitals & Medical Facilities', desc: 'Steriliser steam feeds, clean water, and plumbing risers.' }
     ],
     whySunrise: [
     ],
@@ -264,7 +264,7 @@ export const karnatakaData = {
       'Keep spares dry and sealed.'
     ],
     customDetails: [
-      'Nipples to a customer’s drawing, for rail, bus-body and equipment assemblies.'
+      'Nipples to a customer\'s drawing, for rail, bus-body and equipment assemblies.'
     ],
     industries: [
       { name: 'Railway Workshops & Vendors', desc: 'Coach and wagon overhaul piping, brake test rigs, and utility lines.' },
@@ -281,7 +281,7 @@ export const karnatakaData = {
     route: 'Dispatched by road freight along the national highway via Pune and Belagavi.',
     faqs: [
       { q: 'Do you supply railway-workshop vendors?', a: 'Yes. Confirm the specification and inspection documents your customer requires.' },
-      { q: 'Which nipple for foundry cooling water?', a: 'SS 304 for heat and scale resistance without oxidation.' },
+      { q: 'Which nipple for foundry cooling water?', a: 'SS 304. It copes with heat and scale, and it does not rust the way MS does.' },
       { q: 'Do you deliver to Gadag, Haveri and Koppal?', a: 'Yes. We deliver across the entire North Karnataka commercial belt.' }
     ],
     ctaHeadline: 'Hubballi, Dharwad, Gokul Road, Tarihal, Belur: Send Your Drawing or Size List',
@@ -300,7 +300,7 @@ export const karnatakaData = {
     stateName: 'Karnataka',
     stateSlug: 'karnataka',
     title: 'SS Nipple Supplier in Belagavi | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Belagavi, Belagavi (Belgaum), Udyambag and Macche. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and brass nipples for Belagavi's hydraulics and pump makers, foundries, aerospace machine shops and sugar mills. Machined to drawing or sample.",
     h1: 'SS Nipple Supplier in Belagavi',
     headline: "Precision SS, MS and Brass Nipples for Belagavi's Hydraulics, Pneumatics, Aerospace and Foundry Industries",
     tagline: "Nipples for Karnataka's Hydraulics and Precision-Casting Capital",
@@ -319,9 +319,9 @@ export const karnatakaData = {
     whyTitle: 'A Border Town That Builds Hydraulics, Aerospace Parts and Castings',
     whySubtitle: "Why Belagavi's buyers care about ports, threads and finishes",
     whyParagraphs: [
-      'Belagavi, also written Belgaum, sits at the Karnataka–Maharashtra border, and its industry draws on both sides. The Udyambag and Macche estates and the Kanbargi area are known for foundries, machine shops and a large cluster of hydraulic and pneumatic equipment makers. Hattargi hosts an aerospace manufacturing cluster that machines precision structures and components. The district also has one of Karnataka’s strongest sugar belts, large agro-processing and dairy operations, and the Maratha Light Infantry centre, which brings its own supply chain.',
-      'That makes Belagavi’s nipple demand unusually technical. A hydraulic-cylinder maker needs ports that match a customer’s pressure rating. An aerospace supplier needs controlled dimensions and sometimes paperwork. A foundry needs rugged coolant and air fittings. A sugar mill needs steam-rated stainless.',
-      'The nipple here is rarely just a nipple. It’s a spec, and we treat it as one.'
+      'Belagavi, also written Belgaum, sits at the Karnataka–Maharashtra border, and its industry draws on both sides. The Udyambag and Macche estates and the Kanbargi area are known for foundries, machine shops and a large cluster of hydraulic and pneumatic equipment makers. Hattargi hosts an aerospace manufacturing cluster that machines precision structures and components. The district also has one of Karnataka\'s strongest sugar belts, large agro-processing and dairy operations, and the Maratha Light Infantry centre, which brings its own supply chain.',
+      'That makes Belagavi\'s nipple demand unusually technical. A hydraulic-cylinder maker needs ports that match a customer\'s pressure rating. An aerospace supplier needs controlled dimensions and sometimes paperwork. A foundry needs rugged coolant and air fittings. A sugar mill needs steam-rated stainless.',
+      'The nipple here is rarely just a nipple. It\'s a spec, and we treat it as one.'
     ],
     snapshotTable: [
       { app: 'Hydraulic-cylinder test benches', grade: 'MS, heavy wall', type: 'Hex, barrel', thread: 'BSPT / NPT', note: 'Confirm pressure with your engineer' },
@@ -353,12 +353,12 @@ export const karnatakaData = {
       { title: 'Specification-led buying', text: 'Customers send drawings, pressure ratings and revisions. Confirm the revision before we cut metal.' },
       { title: 'Heavy monsoon', text: 'Belagavi sits near the Western Ghats and gets heavy rain. Outdoor pipework stays wet for months, so stainless and sealed threads last longer.' },
       { title: 'Sugar-season peaks', text: 'Mills run flat out through the crushing season. Order steam-line spares before it starts.' },
-      { title: 'Border-town logistics', text: 'Belagavi trades with Kolhapur, Pune and Hubballi. Buyers often want one dispatch covering several sites. Tell us the plan, and we’ll consolidate where possible.' }
+      { title: 'Border-town logistics', text: 'Belagavi trades with Kolhapur, Pune and Hubballi. Buyers often want one dispatch covering several sites. Tell us the plan, and we\'ll consolidate where possible.' }
     ],
     fittingTips: [
-      'Clean threads and bores before assembly. Swarf is a hydraulic system’s worst enemy.',
+      'Clean threads and bores before assembly. Swarf is a hydraulic system\'s worst enemy.',
       'Use sealants compatible with hydraulic fluid and oils, not just PTFE tape.',
-      'Don’t over-tighten into cast or aluminium housings.'
+      'Don\'t over-tighten into cast or aluminium housings.'
     ],
     customDetails: [
       'Heavy-wall nipples for hydraulic ports and test benches.',
@@ -400,13 +400,13 @@ export const karnatakaData = {
     stateName: 'Karnataka',
     stateSlug: 'karnataka',
     title: 'SS Nipple Supplier in Mangaluru | Sunrise Industries',
-    metaDescription: 'Corrosion-resistant SS 316 and 316L nipples for Mangaluru’s port, refinery, fertiliser, seafood and cashew industries. BSP/NPT, Sch 40/80. ISO 9001:2015.',
+    metaDescription: 'Corrosion-resistant SS 316 and 316L nipples for Mangaluru\'s port, refinery, fertiliser, seafood and cashew industries. BSP/NPT, Sch 40/80. ISO 9001:2015.',
     h1: 'SS Nipple Supplier in Mangaluru',
     headline: "Marine-Grade SS 316L Nipples for Mangaluru's Port, Refinery, Seafood and Cashew Industries",
     tagline: 'Stainless Steel Nipples for Salt Air, Monsoon and Process Plants',
     subHeading: 'SS 316 and 316L hex, barrel, close and reducing nipples, with SS 304 for sheltered lines, supplied from Ahmedabad to Mangaluru, Baikampady, Panambur, Bajpe, Mulky, Surathkal and Puttur.',
     heroParagraphs: [
-      "Mangaluru sits on the Arabian Sea at the mouth of two rivers, and the coast shapes everything. Monsoon rain here is among the heaviest in India, the air is salty and humid all year, and the industries around the New Mangalore Port, refinery, fertiliser, chemical, seafood and cashew plants, put pipework in conditions that quickly separate good grades from bad.",
+      "Mangaluru sits on the Arabian Sea at the mouth of two rivers, and the coast shapes everything. Monsoon rain here is among the heaviest in India, the air is salty and humid all year, and the industries around the New Mangalore Port (refinery, fertiliser, chemical, seafood and cashew plants) put pipework in conditions that quickly separate good grades from bad.",
       "Sunrise Industries makes and stocks stainless steel nipples in Ahmedabad and ships them to Mangaluru buyers. We'll say plainly when 304 won't last and 316L will, we pack for coastal conditions, and we plan around the long road down the western coast."
     ],
     trustTitle: "A Certified Supplier for India's Wet Coast",
@@ -419,8 +419,8 @@ export const karnatakaData = {
     whyTitle: 'A Port City With a Refinery, Fertiliser Plants and Cashew Factories',
     whySubtitle: "Why Mangaluru's pipework faces salt from outside and chemistry from inside",
     whyParagraphs: [
-      'Mangaluru is Karnataka’s main port and its chemical and petrochemical gateway. The New Mangalore Port at Panambur handles bulk cargo, petroleum, fertiliser and containers. Around it sit a major refinery and petrochemical complex, fertiliser and chemical plants, and storage terminals. The Baikampady industrial area hosts seafood processing, cold storage, ice plants, engineering units and cashew processing, while Bajpe and Mulky add more manufacturing. The city is also a major healthcare and education centre, with large hospitals and hotels. Puttur and the Dakshina Kannada hinterland add cashew, arecanut and rubber processing.',
-      'Coastal Karnataka also receives some of the heaviest monsoon rainfall in India, and the air carries salt year-round. For metal, that’s an unforgiving combination.',
+      'Mangaluru is Karnataka\'s main port and its chemical and petrochemical gateway. The New Mangalore Port at Panambur handles bulk cargo, petroleum, fertiliser and containers. Around it sit a major refinery and petrochemical complex, fertiliser and chemical plants, and storage terminals. The Baikampady industrial area hosts seafood processing, cold storage, ice plants, engineering units and cashew processing, while Bajpe and Mulky add more manufacturing. The city is also a major healthcare and education centre, with large hospitals and hotels. Puttur and the Dakshina Kannada hinterland add cashew, arecanut and rubber processing.',
+      'Coastal Karnataka also receives some of the heaviest monsoon rainfall in India, and the air carries salt year-round. For metal, that\'s an unforgiving combination.',
       'Nipples here need to survive salt spray, humidity, wash-down and often chemicals. That points to 316 or 316L for most outdoor and process lines, with 304 for sheltered utilities.'
     ],
     snapshotTable: [
@@ -433,12 +433,12 @@ export const karnatakaData = {
       { app: 'Hospital and hotel plumbing', grade: 'SS 304 / 316', type: 'Hex, barrel', thread: 'BSPT', note: 'Humidity and hidden joints' },
       { app: 'Sheltered indoor utilities', grade: 'SS 304', type: 'Hex, close', thread: 'BSPT', note: 'Dry, indoor only' }
     ],
-    snapshotNote: 'Ammonia refrigeration lines have their own material rules. Follow your refrigeration designer’s specification.',
+    snapshotNote: 'Ammonia refrigeration lines have their own material rules. Follow your refrigeration designer\'s specification.',
     questions: [
       { num: '01', title: 'Is it outside, or in salty air?', text: 'Anything outdoors in Mangaluru faces salt, humidity and monsoon. Choose 316 or 316L. Standard 304 can tea-stain and pit within a season.' },
       { num: '02', title: "What's in the line?", text: "Crude, urea, brine and cashew steam have nothing in common but the port city. Name the fluid, strength and temperature so the grade can be judged." },
-      { num: '03', title: 'Is it a refrigeration line?', text: 'Ammonia and refrigerant systems have specific material requirements. Follow your refrigeration designer’s specification.' },
-      { num: '04', title: 'How will it travel and be stored?', text: 'Mangaluru is a long haul and wet. Tell us if parts will sit outdoors or in a damp store, and we’ll pack accordingly.' }
+      { num: '03', title: 'Is it a refrigeration line?', text: 'Ammonia and refrigerant systems have specific material requirements. Follow your refrigeration designer\'s specification.' },
+      { num: '04', title: 'How will it travel and be stored?', text: 'Mangaluru is a long haul and wet. Tell us if parts will sit outdoors or in a damp store, and we\'ll pack accordingly.' }
     ],
     materialTable: [
       { mat: 'SS 316L', good: 'Outdoor, port, chemical, seafood and effluent lines', bad: 'Cost-sensitive dry indoor lines' },
@@ -497,7 +497,7 @@ export const karnatakaData = {
     stateName: 'Karnataka',
     stateSlug: 'karnataka',
     title: 'SS Nipple Supplier in Tumakuru | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Tumakuru, Vasanthanarasapura, Kyatsandra and Gubbi. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304, MS and brass nipples for Vasanthanarasapura's factories and food parks, Gubbi's aerospace suppliers and Tiptur's coconut units. BSP and NPT.",
     h1: 'SS Nipple Supplier in Tumakuru',
     headline: "SS Nipples for Tumakuru's New Industrial Township, Food Parks, Aerospace Suppliers and Engineering Plants",
     tagline: "Stainless Steel Nipples for Bengaluru's Growing Industrial Neighbour",
@@ -516,9 +516,9 @@ export const karnatakaData = {
     whyTitle: 'A Township of New Plants Beside the Capital',
     whySubtitle: 'Why Tumakuru buys nipples for new installations, not just repairs',
     whyParagraphs: [
-      'Tumakuru sits about 70 km from Bengaluru on the national highway, and it has become one of the main places where Bengaluru’s industry expands. A large industrial township and the Vasanthanarasapura estate, planned as a node on a national industrial corridor, host engineering, electronics, auto-component, food and general manufacturing plants, with a food park supporting agro-processing. Gubbi, nearby, hosts a helicopter factory and an aerospace and defence supply chain. The wider district adds coconut and copra processing at Tiptur, groundnut and other agro units, and the large Pavagada solar park in the west.',
+      'Tumakuru sits about 70 km from Bengaluru on the national highway, and it has become one of the main places where Bengaluru\'s industry expands. A large industrial township and the Vasanthanarasapura estate, planned as a node on a national industrial corridor, host engineering, electronics, auto-component, food and general manufacturing plants, with a food park supporting agro-processing. Gubbi, nearby, hosts a helicopter factory and an aerospace and defence supply chain. The wider district adds coconut and copra processing at Tiptur, groundnut and other agro units, and the large Pavagada solar park in the west.',
       'That gives Tumakuru an unusual demand mix. A great deal of it comes from new installations: fresh plants fitting out utilities, process lines and cooling systems with imported equipment, all needing complete size lists on a schedule. The rest comes from established food and agro-processors and from engineering vendors who feed Bengaluru.',
-      'We supply all of it, and we’re especially useful where a new plant needs a lot of different sizes at once.'
+      'We supply all of it, and we\'re especially useful where a new plant needs a lot of different sizes at once.'
     ],
     snapshotTable: [
       { app: 'New-plant utility headers (water, air, cooling)', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT', note: 'Send the full size list' },
@@ -534,8 +534,8 @@ export const karnatakaData = {
     questions: [
       { num: '01', title: 'Do you have the full size list?', text: "New plants buy hundreds of nipples across dozens of sizes. Send the list from your piping drawing or bill of materials, and we'll quote it as one order and one dispatch." },
       { num: '02', title: 'What does the imported equipment need?', text: "Ask the machine supplier for the utility connection sheet. It shows size, thread and flow for each port before the machine reaches Vasanthanarasapura." },
-      { num: '03', title: "What's the duty on each line?", text: 'Cooling water, steam, cleaning chemicals and food-adjacent water each call for a different grade. Tell us the duty, and we’ll suggest the grade.' },
-      { num: '04', title: 'When does commissioning start?', text: 'New plants run to commissioning dates. Give us yours, and we’ll plan dispatch backward from it.' }
+      { num: '03', title: "What's the duty on each line?", text: 'Cooling water, steam, cleaning chemicals and food-adjacent water each call for a different grade. Tell us the duty, and we\'ll suggest the grade.' },
+      { num: '04', title: 'When does commissioning start?', text: 'New plants run to commissioning dates. Give us yours, and we\'ll plan dispatch backward from it.' }
     ],
     materialTable: [
       { mat: 'SS 304', good: 'Water, steam, cooling, food-plant utilities', bad: 'Chloride-rich or chemical lines' },
@@ -615,9 +615,9 @@ export const karnatakaData = {
     whyTitle: 'Iron Ore, Steel and Power in Red-Dust Country',
     whySubtitle: "Why Ballari's maintenance teams buy nipples by the shutdown",
     whyParagraphs: [
-      'The Ballari and Vijayanagara districts hold some of India’s richest iron-ore and manganese deposits, around Sandur and Hosapete. On that base sits an industrial cluster: an integrated steel complex at Toranagallu, sponge-iron and pig-iron units, ferro-alloy plants, rolling mills and captive and state power stations including the Kudatini thermal station. Hosapete and Kampli add engineering workshops, and the nearby Hampi heritage site brings hotels and tourism to the region.',
-      'Plants like these run on shutdown calendars. A blast furnace, a power boiler or a rolling mill is stopped for planned maintenance, and everything that’s needed must be on site before the window opens. Contractors work to tight schedules, and small items such as nipples are often forgotten until the day they’re needed.',
-      'Heat, dust and long distances define Ballari’s supply problem. We solve it by asking for the list early, supplying heavy-wall and stainless options and packing for a long trip.'
+      'The Ballari and Vijayanagara districts hold some of India\'s richest iron-ore and manganese deposits, around Sandur and Hosapete. On that base sits an industrial cluster: an integrated steel complex at Toranagallu, sponge-iron and pig-iron units, ferro-alloy plants, rolling mills and captive and state power stations including the Kudatini thermal station. Hosapete and Kampli add engineering workshops, and the nearby Hampi heritage site brings hotels and tourism to the region.',
+      'Plants like these run on shutdown calendars. A blast furnace, a power boiler or a rolling mill is stopped for planned maintenance, and everything that\'s needed must be on site before the window opens. Contractors work to tight schedules, and small items such as nipples are often forgotten until the day they\'re needed.',
+      'Heat, dust and long distances define Ballari\'s supply problem. We solve it by asking for the list early, supplying heavy-wall and stainless options and packing for a long trip.'
     ],
     snapshotTable: [
       { app: 'Steel-plant cooling-water circuits', grade: 'SS 304', type: 'Hex, barrel', thread: 'BSPT (Sch 40/80)', note: 'Heat and scale' },
@@ -634,7 +634,7 @@ export const karnatakaData = {
       { num: '01', title: 'What are the temperature and pressure?', text: "Give both the normal and the highest value for the line. A mill that swings from idle to full load tests a joint more than steady steam does." },
       { num: '02', title: 'How much dust and vibration?', text: 'Iron-ore and mill dust is abrasive, and it works into threads. Clean threads before fitting, and use anti-seize on stainless.' },
       { num: '03', title: 'When does the shutdown start?', text: "Tell us the first day of the stop and the last day your store can accept goods. We plan from the second date, not the first." },
-      { num: '04', title: 'Is it a spare for old equipment?', text: 'Many plants run machines whose makers’ catalogues are long gone. Send the worn nipple or a measured sketch, and we’ll machine a match.' }
+      { num: '04', title: 'Is it a spare for old equipment?', text: 'Many plants run machines whose makers\' catalogues are long gone. Send the worn nipple or a measured sketch, and we\'ll machine a match.' }
     ],
     materialTable: [
       { mat: 'Mild steel', good: 'Dry hydraulic and compressed-air lines', bad: 'Wet, steam or corrosive service' },
@@ -642,7 +642,7 @@ export const karnatakaData = {
       { mat: 'SS 316', good: 'Instrumentation, dosing, harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics', bad: 'Steam with alkali, ammonia, heat' }
     ],
-    materialRule: 'Furnace heat and abrasive ore dust punish threaded joints. Heavy-wall Schedule 80 in SS 304 or MS provides the required safety margin.',
+    materialRule: 'Furnace heat and abrasive ore dust punish threaded joints. Heavy-wall Schedule 80 in SS 304 or MS leaves more metal under the thread, which is why most plants here ask for it.',
     conditionsTitle: 'What Iron-Ore Country Does to a Nipple',
     conditionsSubtitle: 'Five realities of heat, dust and shutdowns',
     conditions: [
@@ -707,7 +707,7 @@ export const karnatakaData = {
     whyTitle: 'Cotton, Rice, Oil and a Dealer Market in the Middle of the State',
     whySubtitle: "Why Davanagere's mills and traders buy nipples differently",
     whyParagraphs: [
-      'Davanagere sits almost in the middle of Karnataka, and its economy reflects its position. The city was once known as a cotton-textile centre, and spinning and weaving units still operate. Today the district’s strongest suit is agro-processing: parboiling rice mills, edible-oil extraction and refining, maize and starch units, sugar and ethanol processing, and cattle-feed plants. Harihar, on the Tungabhadra, adds a long-established industrial base, and Channagiri, Honnali and Jagalur feed the mills with crops.',
+      'Davanagere sits almost in the middle of Karnataka, and its economy reflects its position. The city was once known as a cotton-textile centre, and spinning and weaving units still operate. Today the district\'s strongest suit is agro-processing: parboiling rice mills, edible-oil extraction and refining, maize and starch units, sugar and ethanol processing, and cattle-feed plants. Harihar, on the Tungabhadra, adds a long-established industrial base, and Channagiri, Honnali and Jagalur feed the mills with crops.',
       'The city is also a trading and distribution hub. Dealers in hardware, plumbing and industrial supplies serve Chitradurga, Shivamogga, Haveri and the surrounding districts.',
       'That creates two kinds of buyer. Mills need steam-rated and hot-water nipples they can trust through a season, and often need spares for machines that were built decades ago. Dealers need assortments and reliable reorders. We supply both.'
     ],
@@ -741,7 +741,7 @@ export const karnatakaData = {
       { title: 'Harvest-season peaks', text: 'Mills run flat out after the harvest. A leak during the rush is expensive. Stock spares before.' },
       { title: 'Dust and husk', text: 'Rice husk, oilseed dust and cotton lint get into threads. Clean before fitting, and store spares sealed.' },
       { title: 'Old machines, scarce parts', text: 'Custom machining from a sample keeps older equipment running.' },
-      { title: 'A dealer’s market', text: 'Davanagere’s traders supply a wide area and want assortments, clean packing and reliable reorders.' }
+      { title: 'A dealer\'s market', text: 'Davanagere\'s traders supply a wide area and want assortments, clean packing and reliable reorders.' }
     ],
     fittingTips: [
     ],
@@ -798,7 +798,7 @@ export const karnatakaData = {
     whyTitle: 'Limestone, Cement and Pulses in the Deccan Heat',
     whySubtitle: 'Why Kalaburagi buys nipples for dust, heat and distance',
     whyParagraphs: [
-      'Kalaburagi district, in the Kalyana Karnataka region, sits on rich limestone. Around Sedam, Chittapur, Wadi and Shahabad, several large cement plants and limestone mines operate, with kilns, mills, packing plants and captive power supporting them. Kalaburagi city is the district’s commercial centre and is known across India for toor dal: dal mills here process and ship pigeon peas to markets nationwide. Nearby Raichur adds a thermal power station, large rice mills and agro-processing. Solar parks across the region add new construction.',
+      'Kalaburagi district, in the Kalyana Karnataka region, sits on rich limestone. Around Sedam, Chittapur, Wadi and Shahabad, several large cement plants and limestone mines operate, with kilns, mills, packing plants and captive power supporting them. Kalaburagi city is the district\'s commercial centre and is known across India for toor dal: dal mills here process and ship pigeon peas to markets nationwide. Nearby Raichur adds a thermal power station, large rice mills and agro-processing. Solar parks across the region add new construction.',
       'Cement and dal mills run to different rhythms, but both are dust-heavy and run long hours. Cement plants use compressed air for pneumatic conveying and bag filters, cooling water for mills and kilns, and hydraulics on crushers. Dal mills run dryers, polishers and boilers, with fine dust everywhere.',
       'For a nipple supplier, that means two things: choose the right wall and grade for heat, and be straight about delivery, because Kalaburagi is a long way from Gujarat.'
     ],
@@ -871,7 +871,7 @@ export const karnatakaData = {
     stateName: 'Karnataka',
     stateSlug: 'karnataka',
     title: 'SS Nipple Supplier in Kolar | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Kolar, Narasapura, Vemagal, Malur and Srinivaspur. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and 316 nipples for Kolar's electronics and two-wheeler plants at Narasapura, mango-pulp units at Srinivaspur, and dairies. BSP and NPT threads.",
     h1: 'SS Nipple Supplier in Kolar',
     headline: "Clean, Consistent SS Nipples for Kolar's Electronics and Two-Wheeler Plants, Mango-Pulp and Dairy Units",
     tagline: 'Stainless Steel Nipples for the Narasapura–Vemagal Industrial Belt',
@@ -890,8 +890,8 @@ export const karnatakaData = {
     whyTitle: 'From Gold Fields to Phone Factories, Mango Pulp and Milk',
     whySubtitle: "Why Kolar's plants buy nipples for cleanliness, cooling and consistency",
     whyParagraphs: [
-      'Kolar district has changed. The Narasapura estate hosts one of India’s largest electronics assembly plants and a major two-wheeler factory, with Vemagal and Malur adding auto-component, engineering and general manufacturing units. These plants run cooling-water loops, compressed air, DM water, chilled-water systems and cleanroom-adjacent utilities, with a large number of identical joints and strict standards. Around them, tier-1 and tier-2 suppliers have followed.',
-      'The agricultural side is just as active. Srinivaspur and nearby towns have many mango-pulp and juice-processing units that run hot-fill lines, steam and wash-down. The Kolar milk union runs a large dairy operation, and the district’s tomato market feeds processing and distribution businesses. The old Kolar Gold Fields area keeps a mining-services and engineering base, and the K.C. Valley treated-water scheme highlights how carefully the region manages water.',
+      'Kolar district has changed. The Narasapura estate hosts one of India\'s largest electronics assembly plants and a major two-wheeler factory, with Vemagal and Malur adding auto-component, engineering and general manufacturing units. These plants run cooling-water loops, compressed air, DM water, chilled-water systems and cleanroom-adjacent utilities, with a large number of identical joints and strict standards. Around them, tier-1 and tier-2 suppliers have followed.',
+      'The agricultural side is just as active. Srinivaspur and nearby towns have many mango-pulp and juice-processing units that run hot-fill lines, steam and wash-down. The Kolar milk union runs a large dairy operation, and the district\'s tomato market feeds processing and distribution businesses. The old Kolar Gold Fields area keeps a mining-services and engineering base, and the K.C. Valley treated-water scheme highlights how carefully the region manages water.',
       'That makes Kolar a market of two halves. Electronics and two-wheeler plants want consistency, clean threads and quick answers. Food and dairy units want hygiene and steam-ready stainless. We supply both.'
     ],
     snapshotTable: [
@@ -945,7 +945,7 @@ export const karnatakaData = {
     route: 'Dispatched by road freight via Bengaluru with coordinated tracking.',
     faqs: [
       { q: 'Which nipple for electronics-plant cooling loops?', a: 'SS 304 with consistent threads and well-sealed joints for leak-free, long-term operation.' },
-      { q: 'Do you supply dairy and food units?', a: 'Yes. Tell us the line duty and cleaning sanitizers for food-contact compliance.' },
+      { q: 'Do you supply dairy and food units?', a: 'Yes. Tell us the line duty and the cleaning chemicals you use, and we will suggest the grade for the utility side.' },
       { q: 'Can you supply a large identical quantity?', a: 'Yes. Send the total count for single-batch quotation and manufacture.' },
       { q: 'Can you combine Kolar and Bengaluru deliveries?', a: 'Often, since freight travels on the same corridor. Provide both site details.' },
       { q: 'Do you deliver to Narasapura, Vemagal and Srinivaspur?', a: 'Yes. We deliver across the entire Kolar industrial and agro-processing region.' }

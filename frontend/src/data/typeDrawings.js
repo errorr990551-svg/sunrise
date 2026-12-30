@@ -1,12 +1,108 @@
-// Half-section drawings for flange and coupling cards. Not to scale.
+// Half-section drawings for nipple, flange and coupling pages. Not to scale.
 // Every shape is drawn above the centre line (r = distance from it) and mirrored below.
-// steel / pipe / wall: polygons of [x, r]. weld: filled polygons. thread: [x1, x2, r]. hole: [x1, x2, r1, r2].
+// steel / pipe / wall: polygons of [x, r]. weld: filled polygons. thread: [x1, x2, r] or [x1, x2, r1, r2] for a taper. hole: [x1, x2, r1, r2].
+// dims: [x1, x2, y, letter] is a measuring line. labels: [x, y, text]. key: what the letters mean.
 // solid: [x1, x2] hides the join on the centre line of a part with no bore.
 const box = (x1, x2, r1, r2) => [[x1, r1], [x2, r1], [x2, r2], [x1, r2]];
 const pipe = (x1, x2, r1 = 18, r2 = 24) => box(x1, x2, r1, r2);
 const bolt = [122, 146, 49, 56];
 
+const LENGTHS = 'A: overall length. B: thread length.';
+const hexNipple = (metal) => ({
+  alt: `Section and end view of ${metal} hex nipple: a thread on each side of the hexagon`,
+  steel: [[[8, 16], [134, 16], [134, 27], [90, 27], [90, 38], [52, 38], [52, 27], [8, 27]]],
+  thread: [[9, 50, 27], [92, 133, 27]],
+  hex: [188, 42, 16],
+  dims: [[8, 134, 134, 'A'], [8, 51, 26, 'B'], [151.6, 224.4, 134, 'C']],
+  key: `${LENGTHS} C: spanner size across the flats.`
+});
+const barrelNipple = (metal) => ({
+  alt: `Section of ${metal} barrel nipple: threaded at both ends with a plain pipe length between`,
+  steel: [box(14, 226, 18, 28)],
+  thread: [[15, 66, 28], [174, 225, 28]],
+  dims: [[14, 226, 130, 'A'], [14, 67, 28, 'B']],
+  key: `${LENGTHS} Order by A, and add the schedule for the wall.`
+});
+const closeNipple = (metal) => ({
+  alt: `Section of ${metal} close nipple: the two threads almost meet in the middle`,
+  steel: [box(62, 178, 18, 28)],
+  thread: [[63, 116, 28], [124, 177, 28]],
+  dims: [[62, 178, 130, 'A']],
+  key: 'A: overall length. It is about twice the thread length, so there is no plain part to grip.'
+});
+const hexReducer = (metal) => ({
+  alt: `Section and end view of ${metal} hex reducing nipple: a large thread and a small thread with a hexagon between`,
+  steel: [[[8, 9], [134, 9], [134, 18], [90, 18], [90, 38], [52, 38], [52, 27], [8, 27]]],
+  thread: [[9, 50, 27], [92, 133, 18]],
+  hex: [188, 42, 9],
+  dims: [[8, 134, 134, 'A'], [151.6, 224.4, 134, 'C']],
+  labels: [[29, 34, 'Size 1'], [112, 34, 'Size 2']],
+  key: 'Write the larger size first. A: overall length. C: spanner size across the flats.'
+});
+
 export const typeDrawings = {
+  'ss-hex-nipple': hexNipple('an SS'),
+  'ms-hex-nipple': hexNipple('an MS'),
+  'brass-hex-nipple': hexNipple('a brass'),
+  'ss-barrel-nipple': barrelNipple('an SS'),
+  'ms-barrel-nipple': barrelNipple('an MS'),
+  'brass-barrel-nipple': barrelNipple('a brass'),
+  'ss-close-nipple': closeNipple('an SS'),
+  'ms-close-nipple': closeNipple('an MS'),
+  'brass-close-nipple': closeNipple('a brass'),
+  'ss-hex-reducing-nipple': hexReducer('an SS'),
+  'ms-reducing-nipple': hexReducer('an MS'),
+  'brass-reducing-nipple': hexReducer('a brass'),
+  'ss-reducing-nipple': {
+    alt: 'Section of an SS reducing nipple: a cone joins a large threaded end to a small one',
+    steel: [[[14, 21], [92, 21], [138, 10], [226, 10], [226, 18], [138, 18], [92, 32], [14, 32]]],
+    thread: [[15, 66, 32], [178, 225, 18]],
+    dims: [[14, 226, 134, 'A']],
+    labels: [[40, 32, 'Size 1'], [202, 46, 'Size 2']],
+    key: 'Write the larger size first. A: overall length.'
+  },
+  'ss-threaded-pipe-nipple': {
+    alt: 'Section of an SS pipe nipple threaded at one end and plain at the other',
+    steel: [box(14, 226, 18, 28)],
+    thread: [[15, 66, 28]],
+    dims: [[14, 226, 130, 'A'], [14, 67, 28, 'B']],
+    labels: [[200, 36, 'Plain end']],
+    key: `Threaded one end (TOE). ${LENGTHS} Threaded both ends (TBE) has thread B at each end.`
+  },
+  'ss-long-nipple': {
+    alt: 'Section of an SS long nipple: short threads at the ends and a long plain part between',
+    steel: [box(6, 234, 11, 18)],
+    thread: [[7, 40, 18], [200, 233, 18]],
+    dims: [[6, 234, 120, 'A'], [6, 41, 40, 'B'], [41, 199, 40, 'C']],
+    key: `${LENGTHS} C: plain length, which is what passes through the wall or lagging.`
+  },
+  'ss-hose-nipple': {
+    alt: 'Section of an SS hose nipple: pipe thread, hexagon and a barbed tail for the hose',
+    steel: [[[8, 12], [232, 12], [232, 17], [216, 24], [216, 18], [200, 24], [200, 18], [184, 24], [184, 18], [168, 24], [168, 18], [112, 18], [112, 38], [76, 38], [76, 27], [8, 27]]],
+    thread: [[9, 74, 27]],
+    dims: [[8, 75, 28, 'B'], [112, 232, 122, 'C']],
+    key: 'B: thread length. C: hose tail length. Order by pipe thread size and hose bore.'
+  },
+  'ss-welded-nipple': {
+    alt: 'Section of an SS welded nipple: thread at one end and a bevel for a butt weld at the other',
+    steel: [[[14, 18], [226, 18], [226, 20], [216, 28], [14, 28]]],
+    thread: [[15, 66, 28]],
+    dims: [[14, 226, 130, 'A'], [14, 67, 28, 'B']],
+    labels: [[204, 36, 'Weld bevel']],
+    key: LENGTHS
+  },
+  'ss-bsp-nipple': {
+    ...hexNipple('an SS BSP'),
+    key: `${LENGTHS} C: spanner size across the flats. On a parallel BSPP thread the washer seals against the face of the hexagon.`
+  },
+  'ss-npt-nipple': {
+    alt: 'Section of an SS NPT nipple: both threads narrow towards the ends',
+    steel: [[[14, 16], [226, 16], [226, 22], [174, 29], [66, 29], [14, 22]]],
+    thread: [[15, 66, 22, 29], [174, 225, 29, 22]],
+    dims: [[14, 226, 130, 'A'], [14, 67, 28, 'B']],
+    key: `${LENGTHS} The taper is exaggerated here. A real NPT thread narrows by 1 in 16.`
+  },
+
   'ss-slip-on-flange': {
     alt: 'Section of a slip-on flange: the pipe sits inside the ring with a weld at the back and one at the front',
     pipe: [pipe(20, 140)],

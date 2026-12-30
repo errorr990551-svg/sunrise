@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import Img from './Img';
+import { productImage } from '../data/imageAlts';
 import { categoriesData, productsData } from '../data/productsData';
 
 // Curated compact metadata badges to keep cards neat and uniform like SS Nipples
@@ -142,7 +143,7 @@ export default function MegaMenu({ isOpen, onClose }) {
                 >
                   <div className="product-card-thumb">
                     <Img 
-                      src={product.mainImage || '/assets/images/ss-barrel-nipple.webp'} 
+                      src={productImage(product.slug)} 
                       alt=""
                       sizes="64px"
                     />

@@ -9,13 +9,16 @@ import ReferenceTables from '../components/ReferenceTables';
 import Seo from '../components/Seo';
 import NotFound from './NotFound';
 import { isThreadedFamily } from '../data/categoryGuides';
-import { imageAlt } from '../data/imageAlts';
+import { imageAlt, isIllustration, productGallery, productImage } from '../data/imageAlts';
+import { typeDrawings } from '../data/typeDrawings';
+import TypeDrawing from '../components/TypeDrawing';
 import { productsData } from '../data/productsData';
 import { productBulk } from '../data/productBulk';
 import { chartsForProduct, hsnFor } from '../data/productCharts';
 import { faqSchema, serviceSchema } from '../seo/schema';
 import { PHONE, PHONE_HREF, whatsappLink } from '../site';
 import { findSpec } from '../utils/findSpec';
+import { whatIs } from '../utils/grammar';
 
 const SERVICE_CATEGORIES = ['custom-manufacturing', 'cnc-machining-services'];
 
@@ -38,7 +41,7 @@ export default function ProductDetail() {
 
 function ProductPage({ product }) {
   const [activeTab, setActiveTab] = useState('description');
-  const [selectedImage, setSelectedImage] = useState(product.mainImage);
+  const [selectedImage, setSelectedImage] = useState(productImage(product.slug));
   const [isEnquiryModalOpen, setIsEnquiryModalOpen] = useState(false);
 
   const path = `/product/${product.slug}`;
@@ -51,7 +54,7 @@ function ProductPage({ product }) {
   const hsn = hsnFor(product);
   const { charts, links } = chartsForProduct(product);
   const isService = SERVICE_CATEGORIES.includes(product.categorySlug);
-  const gallery = [...new Set([product.mainImage, ...(product.galleryImages || [])])];
+  const gallery = productGallery(product);
 
   const quickSpecs = [
     findSpec(product, ['size', 'diameter', 'thickness']),
@@ -81,7 +84,7 @@ function ProductPage({ product }) {
         title={product.title}
         description={product.metaDescription}
         path={path}
-        image={product.mainImage}
+        image={productImage(product.slug)}
         pageType={isService ? 'WebPage' : 'ItemPage'}
         breadcrumbs={crumbs}
         extra={[
@@ -111,19 +114,33 @@ function ProductPage({ product }) {
                 />
               </div>
 
-              <div className="product-thumb-carousel">
-                {gallery.map((img, idx) => (
-                  <button
-                    type="button"
-                    key={img}
-                    className={`thumb-btn ${selectedImage === img ? 'is-active' : ''}`}
-                    onClick={() => setSelectedImage(img)}
-                    aria-label={`Show photo ${idx + 1}`}
-                  >
-                    <Img src={img} alt="" sizes="90px" />
-                  </button>
-                ))}
-              </div>
+              <p className="picture-note">
+                {isIllustration(selectedImage) && <>3D illustration. </>}
+                {isService ? 'The parts we make follow your drawing.' : 'Size, finish and proportions follow your order.'}
+              </p>
+
+              {gallery.length > 1 && (
+                <div className="product-thumb-carousel">
+                  {gallery.map((img) => (
+                    <button
+                      type="button"
+                      key={img}
+                      className={`thumb-btn ${selectedImage === img ? 'is-active' : ''}`}
+                      onClick={() => setSelectedImage(img)}
+                      aria-label={`Show picture: ${imageAlt(img)}`}
+                    >
+                      <Img src={img} alt="" sizes="90px" />
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              {typeDrawings[product.slug] && (
+                <figure className="section-drawing">
+                  <TypeDrawing slug={product.slug} />
+                  <figcaption>{typeDrawings[product.slug].key || 'Orange marks a weld and zigzag lines mark a thread.'} Section drawing, not to scale.</figcaption>
+                </figure>
+              )}
 
               <div className="product-trust-strip">
                 <div className="trust-pill">
@@ -141,7 +158,7 @@ function ProductPage({ product }) {
             {/* Right Column: Key Details and CTA */}
             <div className="product-meta-details">
               <div className="category-meta-tag">
-                <Link to={`/product-category/${product.categorySlug}`} className="category-pill-tag">{product.categoryName}</Link>
+                <Link to={`/product-category/${product.categorySlug}`} className="category-pill-tag">{product.categoryName}</Link>{' '}
                 <span className="origin-pill-tag">Ahmedabad, India</span>
               </div>
 
@@ -156,7 +173,7 @@ function ProductPage({ product }) {
                 <ul className="chevron-feature-list">
                   {product.keyFeatures.map((feat) => (
                     <li key={feat} className="chevron-feature-item">
-                      <span className="chevron-symbol" aria-hidden="true">&gt;</span>
+                      <span className="chevron-symbol" aria-hidden="true">&gt;</span>{' '}
                       <span className="feature-text">{feat}</span>
                     </li>
                   ))}
@@ -165,19 +182,19 @@ function ProductPage({ product }) {
 
               <div className="compliance-badges-strip">
                 <div className="compliance-item">
-                  <span className="comp-bold">ISO 9001</span>
+                  <span className="comp-bold">ISO 9001</span>{' '}
                   <span className="comp-sub">Certified</span>
                 </div>
                 <div className="compliance-item">
-                  <span className="comp-bold">Since 2010</span>
+                  <span className="comp-bold">Since 2010</span>{' '}
                   <span className="comp-sub">Ahmedabad Works</span>
                 </div>
                 <div className="compliance-item">
-                  <span className="comp-bold">5+ Countries</span>
+                  <span className="comp-bold">5+ Countries</span>{' '}
                   <span className="comp-sub">Export Reach</span>
                 </div>
                 <div className="compliance-item">
-                  <span className="comp-bold">10+ Lines</span>
+                  <span className="comp-bold">10+ Lines</span>{' '}
                   <span className="comp-sub">CNC Turning</span>
                 </div>
               </div>
@@ -189,11 +206,11 @@ function ProductPage({ product }) {
                   onClick={() => setIsEnquiryModalOpen(true)}
                 >
                   Enquire Now &rarr;
-                </button>
+                </button>{' '}
 
                 <a href={PHONE_HREF} className="btn btn-outline-dark btn-lg phone-cta-btn">
                   Call {PHONE}
-                </a>
+                </a>{' '}
 
                 <a
                   href={whatsappLink(`Hi Sunrise Industries, I need a quote for ${product.name}`)}
@@ -208,7 +225,7 @@ function ProductPage({ product }) {
               <div className="quick-specs-summary-card">
                 {quickSpecs.map((spec) => (
                   <div className="spec-item" key={spec.parameter}>
-                    <span className="spec-label">{spec.parameter}:</span>
+                    <span className="spec-label">{spec.parameter}:</span>{' '}
                     <span className="spec-val">{spec.details}</span>
                   </div>
                 ))}
@@ -241,7 +258,7 @@ function ProductPage({ product }) {
           <div className="product-tab-content-wrapper">
             <div {...pane('description')}>
               <div className="desc-heading-wrap">
-                <h2 className="tab-section-title">{isService ? `${product.name}: What We Do` : `What Is ${/^(SS|MS)\b/.test(product.name) ? 'an' : 'a'} ${product.name}?`}</h2>
+                <h2 className="tab-section-title">{isService ? `${product.name}: What We Do` : whatIs(product.name)}</h2>
               </div>
 
               <div className="description-text-blocks">
@@ -257,7 +274,7 @@ function ProductPage({ product }) {
                 <ul className="applications-bullet-list">
                   {product.applications.map((app) => (
                     <li key={app} className="application-bullet-item">
-                      <span className="app-dot" aria-hidden="true">&#9679;</span>
+                      <span className="app-dot" aria-hidden="true">&#9679;</span>{' '}
                       <span className="app-text">{app}</span>
                     </li>
                   ))}
@@ -334,7 +351,7 @@ function ProductPage({ product }) {
               <div className="quote-section-btns">
                 <button type="button" className="btn btn-primary btn-lg" onClick={() => setIsEnquiryModalOpen(true)}>
                   Get a Bulk Quote &rarr;
-                </button>
+                </button>{' '}
                 <a href={PHONE_HREF} className="btn btn-outline btn-lg">Call {PHONE}</a>
               </div>
             </div>
@@ -387,7 +404,7 @@ function ProductPage({ product }) {
             {relatedTo(product).map((related) => (
               <Link key={related.slug} to={`/product/${related.slug}`} className="related-product-card">
                 <div className="related-card-img-wrap">
-                  <Img src={related.mainImage} alt="" sizes="(max-width: 768px) 45vw, 280px" />
+                  <Img src={productImage(related.slug)} alt="" sizes="(max-width: 768px) 45vw, 280px" />
                 </div>
                 <div className="related-card-content">
                   <h3 className="related-card-title">{related.name}</h3>

@@ -103,7 +103,7 @@ export const telanganaData = {
     stateName: 'Telangana',
     stateSlug: 'telangana',
     title: 'SS Nipple Supplier in Medchal–Jeedimetla | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Medchal–Jeedimetla, Jeedimetla and Balanagar. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: 'SS, MS and brass nipples for the small units of Jeedimetla, Balanagar, Cherlapally and Uppal: bulk drugs, plastics, workshops. Copies from old samples.',
     h1: 'SS Nipple Supplier in Medchal–Jeedimetla',
     headline: "Fast, Fair SS, MS and Brass Nipples for Jeedimetla, Balanagar, Cherlapally and Medchal's Small Industrial Units",
     tagline: "Stainless Steel Nipples for Hyderabad's Dense Industrial Estates",
@@ -116,7 +116,7 @@ export const telanganaData = {
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Supplying industrial fittings' },
-      { num: 'SS+MS+Brass', label: 'Machined In-House', sub: 'Under one single roof' },
+      { num: 'SS+MS+Brass', label: 'Machined In-House', sub: 'Under one roof' },
       { num: 'To Sample', label: 'Custom Machining', sub: 'For older machines & spares' }
     ],
     whyTitle: 'Hundreds of Small Units Behind Every Gate',
@@ -274,7 +274,7 @@ export const telanganaData = {
       { q: 'Which grade for API reactor and solvent lines?', a: 'SS 316L is the usual starting point. Compatibility depends on the fluid, so send the exact chemical specs.' },
       { q: 'Is 316L enough for strong acids?', a: 'Not always. Some acids and hot chlorides attack 316L. Tell us the chemical and concentration and we advise honestly.' },
       { q: 'What documents can you provide for audits?', a: 'We provide EN 10204 3.1 Material Test Certificates (MTC) covering chemical and mechanical properties.' },
-      { q: 'Can you make mixed-thread nipples for imported reactors?', a: 'Yes. CNC machined with NPT male to BSPT male or vice versa.' },
+      { q: 'Can you make mixed-thread nipples for imported reactors?', a: 'Yes. Yes. We machine nipples with NPT on one end and BSPT on the other.' },
       { q: 'Do you deliver to Bollaram, Pashamylaram and Zaheerabad?', a: 'Yes. We deliver across the entire Sangareddy district.' }
     ],
     ctaHeadline: 'Patancheru, Bollaram, Pashamylaram, Sangareddy, Zaheerabad: Send the Specification',
@@ -293,13 +293,13 @@ export const telanganaData = {
     stateName: 'Telangana',
     stateSlug: 'telangana',
     title: 'SS Nipple Supplier in Shamshabad–Shadnagar | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Shamshabad–Shadnagar, Shamshabad and Adibatla. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and 316 nipples for Adibatla's aerospace shops, Shamshabad's airport services and new warehouses and factories at Shadnagar and Kothur.",
     h1: 'SS Nipple Supplier in Shamshabad–Shadnagar',
     headline: "Precision SS Nipples for Shamshabad, Adibatla and Shadnagar's Aerospace, Airport-MRO, Logistics and New-Build Plants",
     tagline: "Stainless Steel Nipples for Hyderabad's Southern Growth Corridor",
     subHeading: 'SS 304 and 316 hex, barrel, close and reducing nipples with custom machining to drawing, supplied from Ahmedabad to Shamshabad, Adibatla, Tukkuguda, Maheshwaram, Shadnagar, Kothur and Chevella.',
     heroParagraphs: [
-      "South of Hyderabad, the land opens up, and so does the industry. Beside the international airport at Shamshabad sit aircraft-maintenance hangars, cargo terminals and hotels. At Adibatla and Tukkuguda, an aerospace and defence cluster machines structures and components for aircraft and missiles. Along the Bengaluru highway through Shadnagar and Kothur, new factories, warehouses and cold chains go up month by month, and the planned Bharat Future City and new data centres are expected to add more.",
+      "South of Hyderabad, the land opens up, and so does the industry. Beside the international airport at Shamshabad sit aircraft-maintenance hangars, cargo terminals and hotels. At Adibatla and Tukkuguda, an aerospace and defence cluster machines structures and components for aircraft and defence programmes. Along the Bengaluru highway through Shadnagar and Kothur, new factories, warehouses and cold chains go up month by month, and the planned Bharat Future City and new data centres are expected to add more.",
       "Almost everything here is new, and that changes how nipples get bought. New plants order full lists on a schedule, precision shops order to drawing, and nobody wants a part that has to be replaced in the first year.",
       "Sunrise Industries makes and stocks stainless steel nipples in Ahmedabad. We supply the whole size list for a new installation, machine to drawing for precision users and plan dispatch against your commissioning dates."
     ],
@@ -327,7 +327,7 @@ export const telanganaData = {
       { app: 'Pharma-unit clean utilities', grade: 'SS 316L', type: 'Hex, close', thread: 'BSPT / NPT', note: 'Smooth finish; clean duty' },
       { app: 'Warehouse fire, water and air systems', grade: 'MS / SS 304', type: 'Barrel, close', thread: 'BSPT', note: 'Full size lists' }
     ],
-    snapshotNote: 'Typical recommendations for southern Hyderabad corridor projects. Confirm with engineering BOM.',
+    snapshotNote: 'Typical recommendations for southern Hyderabad corridor projects. Confirm against your engineering bill of materials.',
     questionsSubtitle: 'Written for precision and new-build buyers',
     questions: [
       { num: '01', title: 'What does the drawing say?', text: 'Aerospace and defence buyers send revision-controlled drawings. Send the revision, thread, tolerance and finish, and tell us what paperwork you need.' },
@@ -361,7 +361,7 @@ export const telanganaData = {
       'Matched sets for identical production lines and skids.'
     ],
     industries: [
-      { name: 'Aerospace & Defence Hub', desc: 'Precision turned components and missile subassemblies at Adibatla & Tukkuguda.' },
+      { name: 'Aerospace & Defence Hub', desc: 'Precision turned components and sub-assemblies at Adibatla & Tukkuguda.' },
       { name: 'Airport MRO & Hangars', desc: 'Ground support, hangar wash-down, fuelling and compressed air at Shamshabad.' },
       { name: 'Logistics Parks & Warehousing', desc: 'Fire protection, potable water and air networks at Shadnagar & Kothur.' },
       { name: 'Cold-Chain & Food Processing', desc: 'Refrigeration utility lines, wash-down stations and chiller loops.' },
@@ -378,7 +378,7 @@ export const telanganaData = {
       { q: 'Can you machine nipples for aerospace assemblies?', a: 'Yes, we machine to drawing. Confirm the revision, tolerance and documentation required.' },
       { q: 'Can you quote a full size list for a new plant?', a: "Yes. Send the list from your piping drawing, and we'll quote it as one consolidated order." },
       { q: 'Do you supply airport kitchens and hotels?', a: 'Yes. Tell us the duty and cleaning chemicals used.' },
-      { q: 'Can you deliver before our commissioning date?', a: 'Tell us the target date, and we will plan production and road transit to meet it.' },
+      { q: 'Can you deliver before our commissioning date?', a: 'Tell us the target date, and we will tell you honestly whether we can meet it.' },
       { q: 'Do you deliver to Adibatla, Maheshwaram and Kothur?', a: 'Yes. We deliver across the entire Shamshabad–Shadnagar corridor.' }
     ],
     ctaHeadline: 'Shamshabad, Adibatla, Tukkuguda, Shadnagar, Kothur: Send Your Drawing or BOM',
@@ -565,7 +565,7 @@ export const telanganaData = {
     faqs: [
       { q: 'Which nipple for granite gang-saw water lines?', a: 'SS 304 or heavy-wall MS depending on duty. Inspect regularly because abrasive slurry wears fittings.' },
       { q: 'Can you copy a nipple from an imported granite machine?', a: 'Yes, from a worn sample or measured sketch.' },
-      { q: 'Do nipples wear in slurry?', a: 'Yes. Stone slurry is highly abrasive. Inspect and replace on a regular preventative maintenance schedule.' },
+      { q: 'Do nipples wear in slurry?', a: 'Yes. Stone slurry is highly abrasive. Inspect and replace on a regular preventive-maintenance schedule.' },
       { q: 'Do you supply Sircilla textile units?', a: 'Yes. Send your duty conditions and thread sizes.' },
       { q: 'Do you deliver to Sircilla, Jagtial and Huzurabad?', a: 'Yes. We deliver across the entire Karimnagar region.' }
     ],
@@ -585,7 +585,7 @@ export const telanganaData = {
     stateName: 'Telangana',
     stateSlug: 'telangana',
     title: 'SS Nipple Supplier in Nizamabad | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Nizamabad, Armoor, Bodhan, Kamareddy and Bheemgal. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304 and MS nipples for Nizamabad's turmeric boilers and polishers, the rice mills of Armoor and Kamareddy, and jaggery, maize and soybean units.",
     h1: 'SS Nipple Supplier in Nizamabad',
     headline: "Hygienic SS and MS Nipples for Nizamabad's Turmeric Processors, Rice Mills and Jaggery Units",
     tagline: "Stainless Steel Nipples for Telangana's Turmeric and Rice Belt",
@@ -632,7 +632,7 @@ export const telanganaData = {
       { mat: 'Mild steel', good: 'Dry air and utility lines', bad: 'Wet, steam or hygienic service' },
       { mat: 'Brass', good: 'Pneumatics, low-pressure water', bad: 'Steam with alkali, ammonia' }
     ],
-    materialRule: "Because turmeric powder and rhizome dyes stain everything bright yellow, hidden rust on mild steel is impossible to see. Invest in clean SS 304 for food-adjacent piping.",
+    materialRule: "Because turmeric powder and rhizome dyes stain everything bright yellow, rust on mild steel is hard to spot. Invest in clean SS 304 for food-adjacent piping.",
     conditionsTitle: "What Nizamabad's Seasons and Processing Demand",
     conditionsSubtitle: 'Five realities of a turmeric and rice district',
     conditions: [
@@ -679,7 +679,7 @@ export const telanganaData = {
     stateName: 'Telangana',
     stateSlug: 'telangana',
     title: 'SS Nipple Supplier in Khammam–Kothagudem | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Khammam–Kothagudem, Khammam and Kothagudem. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS, MS and Sch 80 nipples for Kothagudem and Manuguru's power stations, Singareni mines, Bhadrachalam's paperboard mill and Khammam's cold stores.",
     h1: 'SS Nipple Supplier in Khammam–Kothagudem',
     headline: "Heat- and Flood-Ready SS, MS and Schedule 80 Nipples for Khammam and Kothagudem's Coal, Power, Paper and Chilli Industries",
     tagline: 'Stainless Steel Nipples for the Godavari Coal and Power Belt',
@@ -752,7 +752,7 @@ export const telanganaData = {
     ],
     route: 'Dispatched by road freight via Hyderabad and Suryapet directly to Khammam/Kothagudem.',
     faqs: [
-      { q: 'Can you deliver before our shutdown?', a: 'Tell us the shutdown dates and BOM list, and we will plan production and freight to arrive ahead of the window.' },
+      { q: 'Can you deliver before our shutdown?', a: 'Tell us the shutdown dates and send the bill of materials, and we will plan production and freight to arrive before the window opens.' },
       { q: 'Does coal dust damage threads?', a: 'Fine coal dust acts as an abrasive and causes galling. Clean thoroughly before fitting, and store spares sealed.' },
       { q: 'Do you deliver to Paloncha, Manuguru and Bhadrachalam?', a: 'Yes. We deliver across the entire Godavari industrial region.' }
     ],
@@ -772,7 +772,7 @@ export const telanganaData = {
     stateName: 'Telangana',
     stateSlug: 'telangana',
     title: 'SS Nipple Supplier in Nalgonda–Suryapet | Sunrise Industries',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Nalgonda–Suryapet, Nalgonda and Suryapet. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "SS 304, 316 and MS nipples for the cement plants of Huzurnagar and Mattampally, Miryalaguda's rice mills and fluoride-removal and RO water plants.",
     h1: 'SS Nipple Supplier in Nalgonda–Suryapet',
     headline: "SS, MS and Brass Nipples for Nalgonda and Suryapet's Cement Plants, Miryalaguda Rice Mills, Power Projects and Water-Treatment Plants",
     tagline: 'Stainless Steel Nipples for the Cement, Rice and Water-Treatment Belt',
@@ -868,7 +868,7 @@ export const telanganaData = {
     stateName: 'Telangana',
     stateSlug: 'telangana',
     title: 'SS Nipple Supplier in Ramagundam–Peddapalli | Sunrise',
-    metaDescription: 'SS 304 and 316 hex, barrel, close and reducing nipples for Ramagundam–Peddapalli, Ramagundam and Godavarikhani. BSP and NPT, made in Ahmedabad. Get a quote.',
+    metaDescription: "Heavy-wall SS and MS nipples for Ramagundam's power station, fertiliser plant and Singareni mines, and Kaghaznagar's paper mill. Overhaul lists quoted.",
     h1: 'SS Nipple Supplier in Ramagundam–Peddapalli',
     headline: "Heavy-Wall SS and MS Nipples for Ramagundam's NTPC Power Station, Fertiliser Plant, Singareni Mines and Peddapalli's Ash and Coal Industries",
     tagline: "Stainless Steel Nipples for Telangana's Power and Fertiliser Capital",
@@ -915,7 +915,7 @@ export const telanganaData = {
       { mat: 'SS 316 / 316L', good: 'Instrumentation, dosing, harsher chemistry', bad: 'Cost-sensitive plain lines' },
       { mat: 'Brass', good: 'Dry pneumatics, low-pressure water', bad: 'Ammonia, steam with alkali, high temperature' }
     ],
-    materialRule: 'CRITICAL RULE FOR FERTILISER & REFRIGERATION PLANTS: Never install brass or copper-bearing alloys on lines carrying ammonia or urea vapors. Use certified SS 304 or SS 316.',
+    materialRule: 'For fertiliser and refrigeration plants: never fit brass or other copper alloys on lines that carry ammonia. Use SS 304 or SS 316, as the plant specification says.',
     conditionsTitle: 'What Coal Dust, Fly Ash and 44-Degree Heat Do to a Nipple',
     conditionsSubtitle: 'Five realities of a power and fertiliser complex',
     conditions: [
@@ -944,8 +944,8 @@ export const telanganaData = {
     ],
     route: 'Dispatched by road freight via Hyderabad and Karimnagar straight to Ramagundam/Peddapalli.',
     faqs: [
-      { q: 'Can you deliver before our overhaul?', a: 'Tell us your shutdown dates and bill of materials, and we schedule dispatch to ensure on-time delivery.' },
-      { q: 'Do nipples wear in ash-slurry lines?', a: 'Yes. Slurry is highly abrasive. Inspect and replace on a regular preventative maintenance schedule.' },
+      { q: 'Can you deliver before our overhaul?', a: 'Tell us your shutdown dates and bill of materials, and we will plan dispatch so that parts arrive before the window opens.' },
+      { q: 'Do nipples wear in ash-slurry lines?', a: 'Yes. Slurry is highly abrasive. Inspect and replace on a regular preventive-maintenance schedule.' },
       { q: 'Do you deliver to Godavarikhani, Mancherial and Kaghaznagar?', a: 'Yes. We deliver across the entire Ramagundam and Peddapalli region.' }
     ],
     ctaHeadline: 'Ramagundam, Godavarikhani, Peddapalli, Mancherial, Kaghaznagar: Send the Specification',

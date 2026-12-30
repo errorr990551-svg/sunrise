@@ -8,15 +8,13 @@ import LinkTable from '../components/LinkTable';
 import QuoteSection from '../components/QuoteSection';
 import ReferenceTables from '../components/ReferenceTables';
 import Seo from '../components/Seo';
-import TypeDrawing from '../components/TypeDrawing';
 import NotFound from './NotFound';
 import { categoryDetails, problemColumns } from '../data/categoryDetails';
 import { categoryGuides, checklistFor } from '../data/categoryGuides';
 import { productBulk } from '../data/productBulk';
-import { imageAlt } from '../data/imageAlts';
+import { imageAlt, productImage } from '../data/imageAlts';
 import { categoriesData, productsData } from '../data/productsData';
 import { tablesForCategory } from '../data/referenceTables';
-import { typeDrawings } from '../data/typeDrawings';
 import { faqSchema, itemListSchema } from '../seo/schema';
 import { PHONE, PHONE_HREF } from '../site';
 import { findSpec } from '../utils/findSpec';
@@ -41,9 +39,6 @@ export default function CategoryDetail() {
   };
   const faqs = [...guide.faqs, ...detail.faqs];
   const products = category.productSlugs.map((slug) => productsData[slug]).filter(Boolean);
-  // Card photos are shown only when most products have their own. Otherwise a drawing is used, or no picture at all.
-  const hasOwnPhotos = new Set(products.map((product) => product.mainImage)).size * 2 >= products.length;
-  const hasDrawings = !hasOwnPhotos && products.every((product) => typeDrawings[product.slug]);
   const sizeSpec = (product) => findSpec(product, ['size', 'diameter', 'thickness', 'capacity', 'tolerance', 'material']);
 
   return (
@@ -71,7 +66,7 @@ export default function CategoryDetail() {
           <div className="category-hero-layout">
             <div className="category-hero-content">
               <div className="category-tagline">
-                <span className="hero-badge">{category.badge || 'Direct Factory Manufacturer'}</span>
+                <span className="hero-badge">{category.badge || 'Direct Factory Manufacturer'}</span>{' '}
                 <span className="iso-tag">ISO 9001:2015 Certified</span>
               </div>
 
@@ -94,7 +89,7 @@ export default function CategoryDetail() {
               <div className="category-hero-actions">
                 <button type="button" className="btn btn-primary btn-lg" onClick={() => setQuoteFor(category.name)}>
                   Get a Quote &rarr;
-                </button>
+                </button>{' '}
                 <a href={PHONE_HREF} className="btn btn-outline-white btn-lg">
                   Call: {PHONE}
                 </a>
@@ -115,10 +110,10 @@ export default function CategoryDetail() {
           <p className="category-intro">{detail.intro}</p>
           <LinkTable label={guide.chartLabel} columns={detail.jobs.columns} rows={detail.jobs.rows} note={detail.jobs.note} />
           <nav className="page-jumps link-list" aria-label="On this page">
-            <a href="#compare">{detail.compare.title}</a>
-            <a href="#bulk-buying">Bulk orders and prices</a>
-            <a href="#problems">Problems and fixes</a>
-            {tables.length > 0 && <a href="#charts">Charts</a>}
+            <a href="#compare">{detail.compare.title}</a>{' '}
+            <a href="#bulk-buying">Bulk orders and prices</a>{' '}
+            <a href="#problems">Problems and fixes</a>{' '}
+            {tables.length > 0 && <a href="#charts">Charts{' '}</a>}
             <a href="#faqs">FAQs</a>
           </nav>
         </div>
@@ -129,21 +124,20 @@ export default function CategoryDetail() {
         <div className="container">
           <div className="section-title-wrap text-center">
             <h2 className="section-main-heading">All {category.name}</h2>
-            {hasDrawings && <p className="drawing-key">Section drawings, not to scale. Orange marks a weld and zigzag lines mark a thread.</p>}
+            <p className="drawing-key">Pictures are illustrations of each type. Size, grade and finish follow your order.</p>
           </div>
 
           <div className="category-cards-grid">
             {products.map((product) => {
               const size = sizeSpec(product);
-              const second = findSpec(product, ['thread', 'finish', 'pattern', 'standard']);
+              const second = [['thread'], ['finish'], ['pattern'], ['standard'], ['material']]
+                .map((words) => findSpec(product, words))
+                .find((spec) => spec && spec !== size);
               return (
                 <div key={product.slug} className="category-product-card">
-                  {(hasOwnPhotos || hasDrawings) && (
-                    <div className="card-thumb-wrap">
-                      {hasOwnPhotos ? <Img src={product.mainImage} alt="" sizes="(max-width: 768px) 92vw, 380px" /> : <TypeDrawing slug={product.slug} />}
-                      {hasOwnPhotos && <span className="card-pill-grade">{product.technicalSpecs[0].details.split(',')[0]}</span>}
-                    </div>
-                  )}
+                  <div className="card-thumb-wrap">
+                    <Img src={productImage(product.slug)} alt={imageAlt(productImage(product.slug))} sizes="(max-width: 768px) 92vw, 380px" />
+                  </div>
 
                   <div className="card-body-content">
                     <h3 className="card-product-title">
@@ -154,14 +148,14 @@ export default function CategoryDetail() {
 
                     <div className="card-specs-row">
                       {[size, second].filter(Boolean).map((spec) => (
-                        <span className="spec-badge" key={spec.parameter}>{spec.parameter}: {spec.details}</span>
+                        <span className="spec-badge" key={spec.parameter}>{spec.parameter}: {spec.details}{' '}</span>
                       ))}
                     </div>
 
                     <div className="card-actions-flex">
                       <Link to={`/product/${product.slug}`} className="btn btn-outline-primary btn-sm" aria-label={`View ${product.name}`}>
                         View Details &rarr;
-                      </Link>
+                      </Link>{' '}
                       <button type="button" className="btn btn-primary btn-sm" onClick={() => setQuoteFor(product.name)}>
                         Enquire
                       </button>
@@ -268,7 +262,7 @@ export default function CategoryDetail() {
           <div className="category-pills-wrap">
             {categoriesData.filter((other) => other.slug !== category.slug).map((other) => (
               <Link key={other.slug} to={other.url} className="category-nav-pill">
-                <span>{other.name}</span>
+                <span>{other.name}</span>{' '}
                 <span className="pill-arrow" aria-hidden="true">&rarr;</span>
               </Link>
             ))}

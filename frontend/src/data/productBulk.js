@@ -30,7 +30,7 @@ export const productBulk = {
     'A round-body step between two pipe sizes',
     'SS 316 reducing nipple, 1" x 1/2", Sch 80, BSPT both ends, 90 mm overall, 200 pcs',
     'Every size pair is a separate set-up, so ten pairs of 50 pieces cost more than three pairs of 170. List the pairs your plant uses, then remove the ones a stocked nipple and reducing coupling could cover. Check the flow table below before you standardise on a large step. Going from 1" to 1/2" makes the water move almost three times faster.',
-    ['Writing 1/2" x 1" on one line and 1" x 1/2" on the next. Put the larger size first every time.', 'Mixing thread standards by accident. If one end is NPT and the other BSPT, say which size gets which.', 'Forgetting that the smaller end sets the pressure and flow limit for the joint.'],
+    ['Writing 1/2" x 1" on one line and 1" x 1/2" on the next. Put the larger size first every time.', 'Mixing thread standards by accident. If one end is NPT and the other BSPT, say which size gets which.', 'Forgetting that the larger end sets the pressure limit and the smaller end sets the flow.'],
     ['Sort one box by eye. Mixed pairs such as 1" x 3/4" and 1" x 1/2" are easy to confuse.', 'Gauge both ends, because each is cut with a different tool.']
   ),
   'ss-hex-reducing-nipple': note(
@@ -57,7 +57,7 @@ export const productBulk = {
   'ss-hose-nipple': note(
     'Joining flexible hose to a threaded port',
     'SS 316 hose nipple, 1" BSPT male x 25 mm hose tail, 300 pcs, tail length 45 mm',
-    'Two sizes decide this part: the thread and the hose bore. They do not always match, so a 1" thread may need a 25 mm or a 32 mm tail. List your hoses by inside diameter, then pair each with its port. Dairies, tanker builders and washdown contractors usually settle on a handful of pairs and reorder those.',
+    'Two sizes decide this part: the thread and the hose bore. They do not always match, so a 1" thread may need a 25 mm or a 32 mm tail. List your hoses by inside diameter, then pair each with its port. Dairies, tanker builders and wash-down contractors usually settle on a handful of pairs and reorder those.',
     ['Giving only the thread size and assuming the tail will suit the hose.', 'Measuring the outside of the hose. The tail fits the inside.', 'Ordering tails too short for two clamps on suction or pressure hose.'],
     ['Push a cut piece of your own hose onto a sample. It should need firm hand force.', 'Feel the barbs for sharp edges that could cut the hose lining.']
   ),

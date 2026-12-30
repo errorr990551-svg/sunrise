@@ -227,7 +227,7 @@ export const maharashtraData = {
     whyTitle: 'A Wine Capital With an Engineering Belt',
     whySubtitle: 'Why Nashik buyers need clean fittings and consistent threads in the same order',
     whyParagraphs: [
-      'Nashik is often called India’s wine capital. Vineyards stretch across the district, and wineries here crush, ferment, chill, filter and bottle in stainless steel tanks and piping. Grapes, onions, dairy and other agro-processing add more food and beverage units. On the industrial side, the Ambad and Satpur estates and the Sinnar MIDC house engineering, electrical, auto-component and general manufacturing units, with larger names such as Mahindra, Bosch and HAL’s Ojhar facility long associated with the city.',
+      'Nashik is often called India\'s wine capital. Vineyards stretch across the district, and wineries here crush, ferment, chill, filter and bottle in stainless steel tanks and piping. Grapes, onions, dairy and other agro-processing add more food and beverage units. On the industrial side, the Ambad and Satpur estates and the Sinnar MIDC house engineering, electrical, auto-component and general manufacturing units, with larger names such as Mahindra, Bosch and HAL\'s Ojhar facility long associated with the city.',
       'Nashik is also a pilgrimage city. Panchavati, Trimbakeshwar and the Godavari ghats draw crowds all year, and the Simhastha Kumbh Mela, expected in 2027, is already driving hotel, water-supply and infrastructure work.',
       'So Nashik buys nipples for three different reasons: hygiene in food and beverage, consistency in engineering, and volume in building services. We supply all three.'
     ],
@@ -245,7 +245,7 @@ export const maharashtraData = {
     questions: [
       { num: '01', title: 'Is it product-contact or utility?', text: 'Wine, milk and juice usually move through sanitary fittings, not threaded joints. Nipples serve utility lines: glycol, cooling water, steam, compressed air and wash-down.' },
       { num: '02', title: 'What cleaning chemicals are used?', text: 'Wineries and dairies clean with caustic, acid and chlorine solutions. Chlorides can pit 304 over time. For chemical dosing, choose 316 and rinse well.' },
-      { num: '03', title: 'Is it a cold line?', text: "Glycol and chilled-water lines sweat in humid weather. Stainless doesn't rust under insulation damage the way mild steel does." },
+      { num: '03', title: 'Is it a cold line?', text: "Glycol and chilled-water lines sweat in humid weather. Stainless doesn't rust under damaged insulation the way mild steel does." },
       { num: '04', title: 'What is the thread on the imported machine?', text: 'Bottling, filling and pressing equipment often comes with its own threads. BSPT and NPT do not interchange. Send a photo or part number.' }
     ],
     materialTable: [
@@ -255,7 +255,7 @@ export const maharashtraData = {
       { mat: 'Mild steel', good: 'Dry painted air and coolant lines in engineering', bad: 'Anything wet, hygienic or food-adjacent' }
     ],
     materialRule: 'For food and beverage utilities, SS 304 is the default choice for pure water and glycol loops. SS 316 is reserved for CIP chemicals and dosing lines.',
-    conditionsTitle: 'What Nashik’s Processors and Plants Face',
+    conditionsTitle: 'What Nashik\'s Processors and Plants Face',
     conditionsSubtitle: 'Five realities of grape country and the MIDC belt',
     conditions: [
       { title: 'Harvest and crush peaks', text: 'Wineries run at full tilt through grape harvest. A failed fitting during crush is an expensive leak. Order spares before harvest begins.' },
@@ -325,7 +325,7 @@ export const maharashtraData = {
     whyTitle: 'A Fast-Growing Industrial City in a Dry Region',
     whySubtitle: "Why Aurangabad's plants buy nipples with water in mind",
     whyParagraphs: [
-      'Chhatrapati Sambhajinagar, long known as Aurangabad, is one of Maharashtra’s main industrial centres. Waluj and Chikalthana hold the established auto-component, engineering, pharma and beverage plants. Shendra and Bidkin, part of the Delhi–Mumbai Industrial Corridor’s AURIC development, are bringing newer vehicle, electric-mobility and manufacturing investment. Nearby Jalna adds steel re-rolling and seed processing. Tourists heading to Ajanta, Ellora and Bibi Ka Maqbara keep hotels and restaurants busy.',
+      'Chhatrapati Sambhajinagar, long known as Aurangabad, is one of Maharashtra\'s main industrial centres. Waluj and Chikalthana hold the established auto-component, engineering, pharma and beverage plants. Shendra and Bidkin, part of the Delhi–Mumbai Industrial Corridor\'s AURIC development, are bringing newer vehicle, electric-mobility and manufacturing investment. Nearby Jalna adds steel re-rolling and seed processing. Tourists heading to Ajanta, Ellora and Bibi Ka Maqbara keep hotels and restaurants busy.',
       'The region sits in Marathwada, which is drier than coastal or western Maharashtra, and summer temperatures run high. Plants here treat water as an input to manage. Cooling towers, boilers, effluent treatment and recycling systems all depend on tight pipework, and nipples on those lines are small, frequent leak points.',
       'A nipple supplier here has a simple job: fit right, hold tight and leave no weeps.'
     ],
@@ -412,10 +412,10 @@ export const maharashtraData = {
     tagline: 'Stainless Steel Nipples Built for Heat, Dust and Long Distances',
     subHeading: 'SS 304 and 316 hex, barrel, close and reducing nipples, with heavy-wall options, supplied from Ahmedabad to Nagpur, MIHAN, Butibori, Hingna, Kalmeshwar, Koradi and across Vidarbha.',
     heroParagraphs: [
-      "Nagpur is hot. Summer temperatures regularly pass 45 degrees, the air is dry and dusty, and the industries around the city, power stations, coal and manganese mining, heavy engineering and aviation maintenance, put pipework through real punishment. Small threaded joints loosen as metal expands, dust gets into every thread, and steam and cooling-water lines run day and night.",
+      "Nagpur is hot. Summer temperatures regularly pass 45 degrees, the air is dry and dusty, and the industries around the city (power stations, coal and manganese mining, heavy engineering and aviation maintenance) put pipework through real punishment. Small threaded joints loosen as metal expands, dust gets into every thread, and steam and cooling-water lines run day and night.",
       "Sunrise Industries makes and stocks stainless steel nipples in Ahmedabad and ships them to Nagpur and the wider Vidarbha region. We supply heavy-wall options for steam and high-temperature lines, and we plan dispatch around the long distance between us."
     ],
-    trustTitle: 'A Certified Supplier for Central India’s Heavy Industry',
+    trustTitle: 'A Certified Supplier for Central India\'s Heavy Industry',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Making industrial fittings' },
@@ -425,7 +425,7 @@ export const maharashtraData = {
     whyTitle: 'The Orange City at the Centre of India',
     whySubtitle: 'Why Nagpur buys nipples for heat, dust and distance',
     whyParagraphs: [
-      'Nagpur sits almost in the geographic middle of India, and its economy reflects that. Coal-fired power stations at Koradi and Khaperkheda feed Maharashtra’s grid. Coal and manganese mining around Vidarbha supports a chain of contractors and workshops. MIHAN, the multi-modal cargo hub and special economic zone, brings aircraft maintenance, logistics and manufacturing. Industrial estates at Butibori, Hingna and Kalmeshwar host engineering, steel, cement, chemical and defence-related units, and the city’s orange-processing and food industries add another layer. Nagpur also acts as a distribution hub for Chhattisgarh, Madhya Pradesh and Telangana.',
+      'Nagpur sits almost in the geographic middle of India, and its economy reflects that. Coal-fired power stations at Koradi and Khaperkheda feed Maharashtra\'s grid. Coal and manganese mining around Vidarbha supports a chain of contractors and workshops. MIHAN, the multi-modal cargo hub and special economic zone, brings aircraft maintenance, logistics and manufacturing. Industrial estates at Butibori, Hingna and Kalmeshwar host engineering, steel, cement, chemical and defence-related units, and the city\'s orange-processing and food industries add another layer. Nagpur also acts as a distribution hub for Chhattisgarh, Madhya Pradesh and Telangana.',
       'That gives Nagpur an unusual demand profile. Power and mining buyers need heavy, heat-tolerant fittings and care over specification. Aerospace and precision buyers need controlled dimensions. General engineering and food buyers need everyday sizes. And distributors here supply plants far beyond the city.',
       'Our job is to match the grade and wall to the duty, and to be straight about timing, because Nagpur is a long way from Ahmedabad.'
     ],
@@ -435,7 +435,7 @@ export const maharashtraData = {
       { app: 'Cooling-water lines', grade: 'SS 304', type: 'Barrel, hex (Sch 40)', thread: 'BSPT', note: 'Withstands extreme heat and scale' },
       { app: 'DM and chemical-dosing lines', grade: 'SS 316', type: 'Hex, reducing', thread: 'BSPT', note: 'Check chemical compatibility' },
       { app: 'Mining workshop air and water', grade: 'MS or SS 304', type: 'Barrel, close (Sch 40)', thread: 'BSPT', note: 'Rugged handling and dust' },
-      { app: 'Aircraft MRO and precision parts', grade: 'Custom', type: 'Machined to drawing', thread: 'Specified', note: 'Tolerance and finish certified' },
+      { app: 'Aircraft MRO and precision parts', grade: 'Custom', type: 'Machined to drawing', thread: 'Specified', note: 'Tolerance and finish to drawing' },
       { app: 'Orange and food processing', grade: 'SS 304', type: 'Hex, hose (Sch 40)', thread: 'BSPT', note: 'Hygienic wash-down points' }
     ],
     snapshotNote: 'Typical selections only. Pressure class, temperature and code compliance are set by your design engineer.',
@@ -452,7 +452,7 @@ export const maharashtraData = {
       { mat: 'Mild steel', good: 'Dry compressed air, workshop utility', bad: 'Wet, hot or corrosive service' }
     ],
     materialRule: 'In extreme summer ambient temperatures exceeding 45°C, thermal expansion stresses threaded joints. Schedule 80 heavy-wall nipples provide extra mechanical rigidity on critical lines.',
-    conditionsTitle: 'What Vidarbha’s Heat and Dust Do to a Nipple',
+    conditionsTitle: 'What Vidarbha\'s Heat and Dust Do to a Nipple',
     conditionsSubtitle: 'Five realities of central India',
     conditions: [
       { title: 'Extreme summer heat (45°C+)', text: 'High heat expands pipework and bakes sealants. Use high-temp rated sealants and re-check tightness after the first hot cycles.' },
@@ -483,7 +483,7 @@ export const maharashtraData = {
     ],
     route: 'Dispatched by dependable road freight across to Vidarbha.',
     faqs: [
-      { q: 'Can you deliver before our planned plant shutdown?', a: 'Tell us your shutdown date and bill of materials; we will commit to a reliable dispatch schedule.' },
+      { q: 'Can you deliver before our planned plant shutdown?', a: 'Tell us your shutdown date and bill of materials; we will confirm a dispatch schedule in the quote.' },
       { q: 'Do you deliver to Butibori, Hingna and Koradi?', a: 'Yes. We deliver across Nagpur, MIHAN SEZ, Butibori, Hingna, Kalmeshwar and Koradi.' },
       { q: 'Do you supply regional distributors?', a: 'Yes. We provide wholesale packing and volume pricing for Vidarbha stockists.' }
     ],
@@ -522,7 +522,7 @@ export const maharashtraData = {
     whyTitle: 'Foundries, Sugar and Milk in the Panchganga Valley',
     whySubtitle: "Why Kolhapur's pipework works harder than most",
     whyParagraphs: [
-      'Kolhapur is one of western India’s major foundry and casting clusters. The industrial estates at Shiroli, Gokul Shirgaon, Udyam Nagar and Kagal–Hatkanangale turn out castings for automotive, pump, valve, machine-tool and agricultural users, and a deep layer of machine shops finishes them. The district is also part of Maharashtra’s sugar belt, with many cooperative and private sugar mills, and home to Gokul, one of the state’s largest dairy cooperatives. Ichalkaranji, nearby, is a powerloom and textile centre with its own boilers, processing and dyeing units.',
+      'Kolhapur is one of western India\'s major foundry and casting clusters. The industrial estates at Shiroli, Gokul Shirgaon, Udyam Nagar and Kagal–Hatkanangale turn out castings for automotive, pump, valve, machine-tool and agricultural users, and a deep layer of machine shops finishes them. The district is also part of Maharashtra\'s sugar belt, with many cooperative and private sugar mills, and home to Gokul, one of the state\'s largest dairy cooperatives. Ichalkaranji, nearby, is a powerloom and textile centre with its own boilers, processing and dyeing units.',
       'That means Kolhapur buys nipples for four very different jobs. Foundries need them on cooling-water, compressed-air and hydraulic circuits in a hot, sandy environment. Sugar mills need them on steam, condensate and juice-heating lines. Dairies need clean stainless for hot water and wash-down. Textile units need them for boilers, dyeing and utilities.',
       'And all of them live in a region of heavy monsoon rain and, in recent years, serious river flooding.'
     ],
@@ -583,7 +583,7 @@ export const maharashtraData = {
     ],
     route: 'Dispatched by road freight via Mumbai and Pune down to Kolhapur.',
     faqs: [
-      { q: 'Which nipple for foundry cooling-water lines?', a: 'SS 304 for heat and scale resistance without rusting.' },
+      { q: 'Which nipple for foundry cooling-water lines?', a: 'SS 304. It copes with heat and scale, and it does not rust the way MS does.' },
       { q: 'MS or stainless for foundry hydraulics?', a: 'Heavy-wall MS is standard for dry hydraulic lines; verify operating pressure with your engineer.' },
       { q: 'Do you deliver to Shiroli, Kagal and Ichalkaranji?', a: 'Yes. We deliver across Kolhapur, Shiroli, Gokul Shirgaon, Kagal, Ichalkaranji and Sangli.' }
     ],
@@ -609,10 +609,10 @@ export const maharashtraData = {
     tagline: 'Stainless Steel Nipples for the Thane–Kalyan Industrial Belt',
     subHeading: 'SS 316L, 316 and 304 hex, barrel, close and reducing nipples, with heavy-wall options for reactor and utility lines, supplied from Ahmedabad to Thane, Wagle Estate, Dombivli, Ambernath, Badlapur and Kalyan.',
     heroParagraphs: [
-      "A chemical plant lives or dies on its small bore fittings. Reactor jackets, solvent lines, scrubbers, brine chillers and steam tracing are all connected by short threaded pieces, and the wrong grade or a weeping joint isn't just a maintenance problem. In the chemical belt around Thane, it is a safety and audit matter.",
+      "A chemical plant lives or dies on its small-bore fittings. Reactor jackets, solvent lines, scrubbers, brine chillers and steam tracing are all connected by short threaded pieces, and the wrong grade or a weeping joint isn't just a maintenance problem. In the chemical belt around Thane, it is a safety and audit matter.",
       "Sunrise Industries makes and stocks stainless steel nipples in Ahmedabad, and Thane is among our nearest big markets on the western corridor. We supply the grade and wall your process engineer specifies, tell you plainly when a duty needs more than we supply, and keep the common sizes available for the small, frequent orders these plants place."
     ],
-    trustTitle: 'A Certified Supplier Close to Thane’s Chemical Belt',
+    trustTitle: 'A Certified Supplier Close to Thane\'s Chemical Belt',
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Making industrial fittings' },
@@ -702,7 +702,7 @@ export const maharashtraData = {
     metaDescription: "Export-ready SS 304 and 316 nipples for Navi Mumbai's Taloja chemical and pharma units, data centres, cold storage and JNPT exporters. ISO 9001:2015.",
     h1: 'SS Nipple Supplier in Navi Mumbai',
     headline: "Export-Ready SS Nipples for Navi Mumbai's Taloja Plants, Data Centres and JNPT-Linked Exporters",
-    tagline: 'Stainless Steel Nipples for Navi Mumbai’s Planned Industrial City',
+    tagline: 'Stainless Steel Nipples for Navi Mumbai\'s Planned Industrial City',
     subHeading: 'SS 304 and 316 hex, barrel, close and reducing nipples with export-ready packing, supplied from Ahmedabad to Navi Mumbai, Taloja, Turbhe, Rabale, Mahape, Airoli, Vashi and Panvel.',
     heroParagraphs: [
       "Navi Mumbai was planned as an industrial and commercial city, and it shows. Taloja's chemical and pharma estate, the electronics and IT-linked units of the TTC belt, data centres in Airoli and Mahape, the cold stores near Vashi's markets, and the container yards that feed JNPT all sit within an hour of each other. What they share is a need for clean, correct, well-documented fittings, delivered on schedule.",
@@ -718,7 +718,7 @@ export const maharashtraData = {
     whyTitle: 'A Port, a Plateau of Plants and a Cloud of Cooling Loops',
     whySubtitle: 'Why Navi Mumbai buyers need clean threads and clean paperwork',
     whyParagraphs: [
-      'Navi Mumbai’s industrial geography is easy to read. Taloja MIDC, in the east, is a large chemical, pharma, engineering and steel estate. The Thane–Belapur (TTC) belt, running through Turbhe, Rabale, Mahape and Airoli, houses electronics, pharma, IT-linked units and a cluster of data centres. Vashi and the APMC markets drive cold storage and food logistics. Uran and the JNPT area at Nhava Sheva handle container traffic, container freight stations and the warehousing around them. The new international airport, open to flights since December 2025, is adding more.',
+      'Navi Mumbai\'s industrial geography is easy to read. Taloja MIDC, in the east, is a large chemical, pharma, engineering and steel estate. The Thane–Belapur (TTC) belt, running through Turbhe, Rabale, Mahape and Airoli, houses electronics, pharma, IT-linked units and a cluster of data centres. Vashi and the APMC markets drive cold storage and food logistics. Uran and the JNPT area at Nhava Sheva handle container traffic, container freight stations and the warehousing around them. The new international airport, open to flights since December 2025, is adding more.',
       'That gives the city three distinct nipple buyers. Process plants in Taloja want grade, thread and documentation. Data centres, cold stores and large buildings want hundreds of reliable chilled-water and cooling connections. Exporters and equipment makers shipping out of JNPT want parts packed and marked for the journey.',
       'We supply all three, and we say so plainly when something is outside what we stock.'
     ],
@@ -745,7 +745,7 @@ export const maharashtraData = {
       { mat: 'Brass', good: 'Pneumatics, low-pressure air', bad: 'Ammonia, strong chemicals, coastal outdoors' }
     ],
     materialRule: 'For skids exported through JNPT, take the grade and thread from the buyer\'s specification. North American buyers usually want NPT, while many European buyers want BSP.',
-    conditionsTitle: 'What Navi Mumbai’s Mix of Industries Needs',
+    conditionsTitle: 'What Navi Mumbai\'s Mix of Industries Needs',
     conditionsSubtitle: 'Five realities of a planned city beside the sea',
     conditions: [
       { title: 'Strict JNPT export vessel schedules', text: 'Cut-off dates and gate-in windows at JNPT leave little slack. Tell us your shipping deadline and we plan backward from it.' },
@@ -779,10 +779,10 @@ export const maharashtraData = {
     route: 'Dispatched by direct road freight down the western corridor.',
     faqs: [
       { q: 'Can you pack nipples for container export from JNPT?', a: 'Yes. We regularly export to 5+ countries and provide ocean-worthy packing and markings.' },
-      { q: 'Which nipple for data-centre chilled-water loops?', a: 'SS 304 is standard, machined to consistent thread depth to prevent micro-weeping.' },
+      { q: 'Which nipple for data-centre chilled-water loops?', a: 'SS 304 is standard, machined to a consistent thread depth so that joints do not weep.' },
       { q: 'Which grade near the Thane Creek or coast?', a: 'SS 316 or 316L is strongly recommended against coastal creek salt air.' },
       { q: 'Do you deliver to Taloja, Turbhe and Airoli?', a: 'Yes. We deliver across all industrial estates in Navi Mumbai and Panvel.' },
-      { q: 'Can you supply large identical batches for cooling loops?', a: 'Yes. Single-heat batch runs are supplied with uniform gauge tolerances.' }
+      { q: 'Can you supply large identical batches for cooling loops?', a: 'Yes. Send the total count, and we will plan it as one batch and check the threads with the same gauges.' }
     ],
     ctaHeadline: 'Navi Mumbai, Taloja, Turbhe, Rabale, Airoli, Panvel: Send Your Size List',
     ctaSub: 'Tell us your shipping date, and we will plan dispatch backward from it.',
@@ -819,9 +819,9 @@ export const maharashtraData = {
     whyTitle: 'Towels, Chaddars and Power in a Hot, Dry District',
     whySubtitle: 'Why Solapur buys nipples for heat, steam and long service',
     whyParagraphs: [
-      'Solapur’s name is tied to textiles. The Solapur chaddar and its terry towels are known across India, and the city’s powerloom, spinning, processing and garment units form one of Maharashtra’s largest textile clusters, centred on Akkalkot Road, Chincholi and Hotgi. The district also has a strong sugar industry and sits near the NTPC Solapur super thermal power station. Pandharpur, nearby, draws huge crowds during the Ashadhi and Kartiki pilgrimages, which supports hotels, catering and water-supply works.',
+      'Solapur\'s name is tied to textiles. The Solapur chaddar and its terry towels are known across India, and the city\'s powerloom, spinning, processing and garment units form one of Maharashtra\'s largest textile clusters, centred on Akkalkot Road, Chincholi and Hotgi. The district also has a strong sugar industry and sits near the NTPC Solapur super thermal power station. Pandharpur, nearby, draws huge crowds during the Ashadhi and Kartiki pilgrimages, which supports hotels, catering and water-supply works.',
       'Solapur lies in a semi-arid, rain-shadow region, with hot summers and limited rainfall. Textile processing needs a lot of steam and hot water, and boilers run long hours. Pipework joints expand and contract daily, and a loose or corroded nipple on a steam or thermic-fluid line is a safety and productivity problem.',
-      'Solapur buyers also compare prices carefully. We don’t compete by promising the lowest number. We compete by recommending the right grade the first time, so the nipple doesn’t have to be replaced twice.'
+      'Solapur buyers also compare prices carefully. We don\'t compete by promising the lowest number. We compete by recommending the right grade the first time, so the nipple doesn\'t have to be replaced twice.'
     ],
     snapshotTable: [
       { app: 'Boiler and steam headers', grade: 'SS 304 (Sch 80)', type: 'Barrel, hex', thread: 'BSPT', note: 'High-temp sealant; confirm duty' },
@@ -847,7 +847,7 @@ export const maharashtraData = {
       { mat: 'Mild steel', good: 'Dry painted air lines in weaving sheds', bad: 'Steam, wet or corrosive service' }
     ],
     materialRule: 'In textile processing, a single steam leak stops a stentering line. Investing in Schedule 80 stainless nipples on boiler headers pays for itself in avoided shutdowns.',
-    conditionsTitle: 'What Solapur’s Heat and Boilers Do to a Nipple',
+    conditionsTitle: 'What Solapur\'s Heat and Boilers Do to a Nipple',
     conditionsSubtitle: 'Five realities of a hot textile district',
     conditions: [
       { title: 'Long, hot semi-arid summers', text: "Loom sheds and boiler houses here are hot even at night from April to June. Joints rarely cool fully, so test them in the morning and again in the afternoon." },
@@ -906,13 +906,13 @@ export const maharashtraData = {
     trustStats: [
       { num: 'ISO', label: '9001:2015', sub: 'Certified quality system' },
       { num: '2010', label: 'Since 2010', sub: 'Making industrial fittings' },
-      { num: '316L', label: 'Corrosion Shield', sub: 'Dual coastal & chemical defense' },
+      { num: '316L', label: 'Corrosion Shield', sub: 'Dual coastal & chemical defence' },
       { num: 'Nearest', label: 'Western Highway', sub: 'Shortest transit to Tarapur' }
     ],
     whyTitle: 'The Tarapur–Boisar Belt: Chemistry, Coast and Compliance',
     whySubtitle: 'Why this belt buys nipples for corrosion from inside and out',
     whyParagraphs: [
-      'Palghar district begins just across the Gujarat border and runs down the coast towards Mumbai. At its centre, the Tarapur and Boisar MIDC estates hold a very large cluster of chemical, pharmaceutical, bulk-drug, dye, pigment, steel, plastics and engineering units. The Tarapur Atomic Power Station sits on the same coast, and a common effluent treatment plant serves many of the estate’s units. Dahanu, to the north, has its own power station and horticulture, and Vasai-Virar, to the south, adds a large urban and industrial base.',
+      'Palghar district begins just across the Gujarat border and runs down the coast towards Mumbai. At its centre, the Tarapur and Boisar MIDC estates hold a very large cluster of chemical, pharmaceutical, bulk-drug, dye, pigment, steel, plastics and engineering units. The Tarapur Atomic Power Station sits on the same coast, and a common effluent treatment plant serves many of the estate\'s units. Dahanu, to the north, has its own power station and horticulture, and Vasai-Virar, to the south, adds a large urban and industrial base.',
       'Three features shape nipple demand here. First, chemistry: acids, solvents, alkalis and chlorinated compounds move through small-bore lines, and compatibility decides the grade. Second, the coast: salt air and humidity attack exposed pipework all year. Third, compliance: plants in the estate are inspected and audited, and effluent systems carry particular attention.',
       'In this environment, the cost of a failed fitting is far higher than its price. We help you choose once and choose well.'
     ],

@@ -1,6 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import Breadcrumbs from '../components/Breadcrumbs';
+import Img from '../components/Img';
+import { imageAlt, productImage } from '../data/imageAlts';
 import FaqAccordion from '../components/FaqAccordion';
 import QuoteSection from '../components/QuoteSection';
 import Seo from '../components/Seo';
@@ -91,6 +93,7 @@ export default function AboutUs() {
 
           <div className="cards-grid">
             <div className="feature-card">
+              <div className="product-thumb-wrap"><Img src={productImage('ss-304-nipple')} alt={imageAlt(productImage('ss-304-nipple'))} /></div>
               <h3 className="feature-card-title">Stainless Steel Nipples</h3>
               <p className="feature-card-desc">
                 Hex, barrel, close, reducing and hose nipples in SS 304 and 316, with mild steel and brass options.
@@ -99,6 +102,7 @@ export default function AboutUs() {
             </div>
 
             <div className="feature-card">
+              <div className="product-thumb-wrap"><Img src={productImage('ss-weld-neck-flange')} alt={imageAlt(productImage('ss-weld-neck-flange'))} /></div>
               <h3 className="feature-card-title">Fittings &amp; Flanges</h3>
               <p className="feature-card-desc">
                 Couplings up to Class 6000, flanges in Class 150 to 600, and investment-cast elbows, tees and unions.
@@ -107,6 +111,7 @@ export default function AboutUs() {
             </div>
 
             <div className="feature-card">
+              <div className="product-thumb-wrap"><Img src={productImage('ss-round-tube')} alt={imageAlt(productImage('ss-round-tube'))} /></div>
               <h3 className="feature-card-title">Pipes, Tubes &amp; Flat Products</h3>
               <p className="feature-card-desc">
                 Seamless, welded and EFW pipes, plus stainless sheets, plates, coils and slit strips.
@@ -115,6 +120,7 @@ export default function AboutUs() {
             </div>
 
             <div className="feature-card">
+              <div className="product-thumb-wrap"><Img src={productImage('ss-perforated-sheet')} alt={imageAlt(productImage('ss-perforated-sheet'))} /></div>
               <h3 className="feature-card-title">Special Products</h3>
               <p className="feature-card-desc">
                 Perforated sheets, expanded metal mesh, decorative sheets and profiles, billets and special alloy plates.
@@ -123,6 +129,7 @@ export default function AboutUs() {
             </div>
 
             <div className="feature-card">
+              <div className="product-thumb-wrap"><Img src={productImage('cnc-machined-components')} alt={imageAlt(productImage('cnc-machined-components'))} /></div>
               <h3 className="feature-card-title">Custom Machining</h3>
               <p className="feature-card-desc">
                 CNC machining in stainless, mild steel, brass and aluminium, from one-off prototypes to mass production.
@@ -131,6 +138,7 @@ export default function AboutUs() {
             </div>
 
             <div className="feature-card">
+              <div className="product-thumb-wrap"><Img src={productImage('sheet-metal-fabrication')} alt={imageAlt(productImage('sheet-metal-fabrication'))} /></div>
               <h3 className="feature-card-title">Fabrication &amp; Finishing</h3>
               <p className="feature-card-desc">
                 Laser cutting, sheet-metal bending, powder coating, pickling passivation and PVD coating.
@@ -170,9 +178,15 @@ export default function AboutUs() {
             <h2>What ISO 9001 Means for Your Order</h2>
             <p className="section-subhead">Records that lead back from the box to the bar</p>
           </div>
-          <div className="prose">
-            <p>Our quality system is certified to ISO 9001:2015. In daily work that means written steps, fixed inspection points and records for each batch. If you have a question about a part months later, the batch can be traced.</p>
-            <p>ISO 9001 covers how we work. It does not certify the metal in your box. For that, ask for an EN 10204 3.1 certificate with the enquiry, or a NABL lab report if your project needs one. Our <Link to="/bulk-orders">bulk order guide</Link> explains which paper proves what.</p>
+          <div className="text-photo">
+            <div className="prose">
+              <p>Our quality system is certified to ISO 9001:2015. In daily work that means written steps, fixed inspection points and records for each batch. If you have a question about a part months later, the batch can be traced.</p>
+              <p>ISO 9001 covers how we work. It does not certify the metal in your box. For that, ask for an EN 10204 3.1 certificate with the enquiry, or a NABL lab report if your project needs one. Our <Link to="/bulk-orders">bulk order guide</Link> explains which paper proves what.</p>
+            </div>
+            <figure>
+              <Img src="/assets/images/gauge-check.webp" alt={imageAlt('/assets/images/gauge-check.webp')} />
+              <figcaption>A nipple between a ring gauge and a plug gauge (3D illustration)</figcaption>
+            </figure>
           </div>
         </div>
       </section>

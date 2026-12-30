@@ -12,7 +12,7 @@ export const categoriesData = [
     h1: 'SS Nipples: Types, Sizes, Grades and Threads',
     primaryKeywords: 'SS nipples manufacturer in Ahmedabad, stainless steel nipples, SS pipe nipple supplier India, SS nipple exporter',
     heroSubheading: 'An SS nipple is a short stainless steel pipe piece with male threads that joins two female fittings. We make hex, barrel, close, reducing and hose types in SS 304 and 316, with BSP or NPT threads.',
-    image: '/assets/images/ss-barrel-nipple.webp',
+    image: '/assets/images/products/ss-304-nipple.webp',
     productSlugs: [
       'ss-barrel-nipple',
       'ss-hex-nipple',
@@ -41,7 +41,7 @@ export const categoriesData = [
     h1: 'MS Nipples Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'MS nipples manufacturer in Ahmedabad, mild steel nipples, MS pipe nipple supplier India, GI nipple manufacturer, carbon steel nipple',
     heroSubheading: 'An MS nipple is a short mild steel pipe piece, threaded at one or both ends, that joins two fittings. We supply black and galvanised types from 1/8" to 4", with BSP or NPT threads.',
-    image: '/assets/images/ss-close-nipple.webp',
+    image: '/assets/images/products/ms-hex-nipple.webp',
     productSlugs: [
       'ms-barrel-nipple',
       'ms-hex-nipple',
@@ -61,7 +61,7 @@ export const categoriesData = [
     h1: 'Brass Nipples Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'brass nipples manufacturer in Ahmedabad, brass pipe nipple, brass hex nipple supplier India, brass threaded nipple, CNC brass nipple',
     heroSubheading: 'A brass nipple joins two female-threaded fittings on water, air and gas lines. We machine barrel, hex, close and reducing types from 1/8" to 2", with BSP or NPT threads.',
-    image: '/assets/images/ss-hex-nipple.webp',
+    image: '/assets/images/products/brass-hex-nipple.webp',
     productSlugs: ['brass-barrel-nipple', 'brass-hex-nipple', 'brass-close-nipple', 'brass-reducing-nipple']
   },
   {
@@ -76,7 +76,7 @@ export const categoriesData = [
     h1: 'SS Flanges Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'SS flanges manufacturer in Ahmedabad, stainless steel flanges, SS flange supplier India, ASME B16.5 flanges, SS 316 flanges',
     heroSubheading: 'An SS flange joins pipe to pipe, valves or equipment with bolts and a gasket, so the joint can be opened again. We supply slip-on, weld neck, blind, socket weld and threaded types in SS 304 and 316, Class 150 to 600.',
-    image: '/assets/images/ss-pipe-fittings-range.webp',
+    image: '/assets/images/products/ss-weld-neck-flange.webp',
     productSlugs: [
       'ss-slip-on-flange',
       'ss-weld-neck-flange',
@@ -101,7 +101,7 @@ export const categoriesData = [
     h1: 'SS Couplings Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'SS couplings manufacturer in Ahmedabad, stainless steel couplings, SS pipe coupling supplier India, SS threaded coupling, SS 316 coupling',
     heroSubheading: 'An SS coupling is a short sleeve that joins two pipes end to end. We make full, half, reducing, threaded and socket weld types in SS 304 and 316, from 1/8" to 4".',
-    image: '/assets/images/ss-reducing-nipple.webp',
+    image: '/assets/images/products/ss-full-coupling.webp',
     productSlugs: [
       'ss-full-coupling',
       'ss-half-coupling',
@@ -126,7 +126,7 @@ export const categoriesData = [
     h1: 'SS & MS Tubes Manufacturer & Stockist in Ahmedabad',
     primaryKeywords: 'SS tubes supplier in Ahmedabad, stainless steel tubes, MS tubes manufacturer, SS square tube, SS seamless tube',
     heroSubheading: 'We supply stainless steel and mild steel tubes in round, square and rectangular sections, seamless or welded. SS tubes come in 304 and 316 to ASTM A269 and A554.',
-    image: '/assets/images/cnc-turning-ss-nipple.webp',
+    image: '/assets/images/products/ss-round-tube.webp',
     productSlugs: [
       'ss-round-tube',
       'ss-square-tube',
@@ -152,7 +152,7 @@ export const categoriesData = [
     h1: 'SS Sheets & Circles Supplier & Stockist in Ahmedabad',
     primaryKeywords: 'SS sheet supplier in Ahmedabad, stainless steel sheets, SS 304 sheet, SS circles manufacturer, SS perforated sheet',
     heroSubheading: 'We stock SS 304 and 316 sheets, perforated sheets, circles and chequered plates in Ahmedabad. Choose 2B, BA or No. 4 finish, to ASTM A240.',
-    image: '/assets/images/cnc-turning-ss-nipple.webp',
+    image: '/assets/images/products/ss-316-sheet.webp',
     productSlugs: [
       'ss-304-sheet',
       'ss-316-sheet',
@@ -177,7 +177,7 @@ export const categoriesData = [
     h1: 'Brass Parts Manufacturer & Supplier in Ahmedabad',
     primaryKeywords: 'brass parts manufacturer in Ahmedabad, CNC brass components, brass turned parts, brass fittings supplier India, custom brass parts',
     heroSubheading: 'We machine brass parts on CNC lathes to your drawing: turned components, fittings, bushes, nuts, washers and inserts, in small or bulk quantities.',
-    image: '/assets/images/custom-cnc-nipples.webp',
+    image: '/assets/images/products/brass-turned-parts.webp',
     productSlugs: [
       'brass-turned-parts',
       'brass-fittings',
@@ -201,7 +201,7 @@ export const categoriesData = [
     h1: 'Custom Manufacturing Services in Ahmedabad',
     primaryKeywords: 'custom manufacturing Ahmedabad, custom metal parts manufacturer India, contract manufacturing metal, build to print manufacturer, custom metal fabrication',
     heroSubheading: 'We make custom parts in stainless steel, mild steel, brass and aluminium. Services cover fabrication, prototypes, sheet metal work and mass production.',
-    image: '/assets/images/cnc-machinist-workshop.webp',
+    image: '/assets/images/products/custom-metal-fabrication.webp',
     productSlugs: [
       'custom-metal-fabrication',
       'prototype-development',
@@ -225,7 +225,7 @@ export const categoriesData = [
     h1: 'CNC Machining Services in Ahmedabad',
     primaryKeywords: 'CNC machining services Ahmedabad, custom CNC machining India, CNC turning services, CNC milling services, precision machined components',
     heroSubheading: 'We machine parts to your drawing in stainless steel, mild steel, brass and aluminium. Services cover CNC turning, milling, VMC and multi-axis work, from one prototype to a production batch.',
-    image: '/assets/images/custom-cnc-nipples.webp',
+    image: '/assets/images/products/cnc-machined-components.webp',
     productSlugs: [
       'cnc-turning',
       'cnc-milling',

@@ -25,11 +25,11 @@ export default function Footer() {
         <div className="footer-col">
           <h2 className="footer-heading">Quick Links</h2>
           <div className="footer-links">
-            <Link to="/">Home</Link>
-            <Link to="/about-us">About Us</Link>
-            <Link to="/products">Products Catalog</Link>
-            <Link to="/bulk-orders">Bulk Orders</Link>
-            <Link to="/contact-us">Contact Us</Link>
+            <Link to="/">Home</Link>{' '}
+            <Link to="/about-us">About Us</Link>{' '}
+            <Link to="/products">Product Catalogue</Link>{' '}
+            <Link to="/bulk-orders">Bulk Orders</Link>{' '}
+            <Link to="/contact-us">Contact Us</Link>{' '}
             <Link to="/market-area">Market Area</Link>
           </div>
         </div>
@@ -37,11 +37,11 @@ export default function Footer() {
         <div className="footer-col">
           <h2 className="footer-heading">SS Nipples</h2>
           <div className="footer-links">
-            <Link to="/product/ss-hex-nipple">SS Hex Nipple</Link>
-            <Link to="/product/ss-barrel-nipple">SS Barrel Nipple</Link>
-            <Link to="/product/ss-close-nipple">SS Close Nipple</Link>
-            <Link to="/product/ss-reducing-nipple">SS Reducing Nipple</Link>
-            <Link to="/product/ss-hose-nipple">SS Hose Nipple</Link>
+            <Link to="/product/ss-hex-nipple">SS Hex Nipple</Link>{' '}
+            <Link to="/product/ss-barrel-nipple">SS Barrel Nipple</Link>{' '}
+            <Link to="/product/ss-close-nipple">SS Close Nipple</Link>{' '}
+            <Link to="/product/ss-reducing-nipple">SS Reducing Nipple</Link>{' '}
+            <Link to="/product/ss-hose-nipple">SS Hose Nipple</Link>{' '}
             <Link to="/product-category/ss-nipples">View All SS Nipples &rarr;</Link>
           </div>
         </div>
@@ -49,7 +49,7 @@ export default function Footer() {
         <div className="footer-col">
           <h2 className="footer-heading">Products</h2>
           <div className="footer-links">
-            {categoriesData.map((category) => <Link key={category.slug} to={category.url}>{category.name}</Link>)}
+            {categoriesData.map((category) => <Link key={category.slug} to={category.url}>{category.name}{' '}</Link>)}
           </div>
         </div>
 
@@ -57,14 +57,14 @@ export default function Footer() {
           <h2 className="footer-heading">Contact Details</h2>
           <div className="footer-links">
             <div className="footer-contact-item">
-              <span className="footer-contact-label">Phone Support:</span>
-              <a href="tel:+916264131446">+91 62641 31446</a>
+              <span className="footer-contact-label">Phone Support:</span>{' '}
+              <a href="tel:+916264131446">+91 62641 31446</a>{' '}
               <a href="tel:+919783043132">+91 97830 43132</a>
             </div>
             <div className="footer-contact-item" style={{ marginTop: '0.4rem' }}>
-              <span className="footer-contact-label">Email Enquiries:</span>
-              <a href="mailto:sales@sunrise.industries">sales@sunrise.industries</a>
-              <a href="mailto:info@sunrise.industries">info@sunrise.industries</a>
+              <span className="footer-contact-label">Email Enquiries:</span>{' '}
+              <a href="mailto:sales@sunrise.industries">sales@sunrise.industries</a>{' '}
+              <a href="mailto:info@sunrise.industries">info@sunrise.industries</a>{' '}
               <a href="mailto:exports@sunrise.industries">exports@sunrise.industries</a>
             </div>
           </div>
@@ -72,8 +72,8 @@ export default function Footer() {
       </div>
 
       <nav className="container footer-states" aria-label="States we supply">
-        <span>States we supply:</span>
-        {states.map((state) => <Link key={state.slug} to={`/${state.slug}`}>{state.name}</Link>)}
+        <span>States we supply:</span>{' '}
+        {states.map((state) => <Link key={state.slug} to={`/${state.slug}`}>{state.name}{' '}</Link>)}
       </nav>
 
       <div className="footer-bottom">

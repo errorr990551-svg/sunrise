@@ -4,9 +4,12 @@ import { typeDrawings } from '../data/typeDrawings';
 const AXIS = 75;
 const points = (shape, side) => shape.map(([x, r]) => `${x},${AXIS - side * r}`).join(' ');
 
-function threadLine([x1, x2, r], side) {
+function threadLine([x1, x2, r1, r2 = r1], side) {
   const steps = Math.round((x2 - x1) / 3);
-  return Array.from({ length: steps + 1 }, (_, i) => `${(x1 + (i * (x2 - x1)) / steps).toFixed(1)},${AXIS - side * (r + (i % 2 ? 2 : -2))}`).join(' ');
+  return Array.from({ length: steps + 1 }, (_, i) => {
+    const r = r1 + ((r2 - r1) * i) / steps;
+    return `${(x1 + (i * (x2 - x1)) / steps).toFixed(1)},${(AXIS - side * (r + (i % 2 ? 2 : -2))).toFixed(1)}`;
+  }).join(' ');
 }
 
 function hexagon([cx, radius]) {
@@ -40,6 +43,14 @@ export default function TypeDrawing({ slug }) {
         </>
       )}
       {drawing.solid && <line className="td-join" x1={drawing.solid[0] + 0.7} x2={drawing.solid[1] - 0.7} y1={AXIS} y2={AXIS} />}
+      {(drawing.dims || []).map(([x1, x2, y, letter]) => (
+        <g key={letter} className="td-dim">
+          <path d={`M${x1} ${y - 5}v10M${x2} ${y - 5}v10M${x1} ${y}H${x2}M${x1 + 5} ${y - 2.5}L${x1} ${y}l5 2.5M${x2 - 5} ${y - 2.5}L${x2} ${y}l-5 2.5`} />
+          <rect x={(x1 + x2) / 2 - 7} y={y - 7} width="14" height="14" />
+          <text x={(x1 + x2) / 2} y={y + 4}>{letter}</text>
+        </g>
+      ))}
+      {(drawing.labels || []).map(([x, y, text]) => <text key={text} className="td-label" x={x} y={y}>{text}</text>)}
       <line className="td-axis" x1="4" x2={drawing.hex ? 142 : 236} y1={AXIS} y2={AXIS} />
     </svg>
   );
