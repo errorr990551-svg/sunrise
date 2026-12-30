@@ -105,6 +105,7 @@ export default function BulkOrders() {
         title="Bulk Orders: SS, MS and Brass Nipples | Sunrise"
         description="How to buy pipe nipples, fittings and machined parts in bulk: purchase order format, certificates, lot sampling, HSN and GST, packing and delivery."
         path="/bulk-orders"
+        image="/assets/images/schedule-40-80-160.webp"
         breadcrumbs={crumbs}
         extra={[faqSchema(faqs)]}
       />

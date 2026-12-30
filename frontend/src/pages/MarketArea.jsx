@@ -57,6 +57,7 @@ export default function MarketArea() {
         title="SS Nipple Supplier Across India: 80 Cities | Sunrise"
         description="Sunrise Industries supplies SS nipples from Ahmedabad to 80 industrial cities in 8 states, from Chennai and Mumbai to Kolkata and Hyderabad. Find yours."
         path="/market-area"
+        image="/assets/images/counted-carton.webp"
         pageType="CollectionPage"
         breadcrumbs={crumbs}
         extra={[itemListSchema('States supplied', states.map((state) => ({ name: state.name, path: `/${state.slug}` })))]}

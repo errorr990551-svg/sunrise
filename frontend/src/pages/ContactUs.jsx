@@ -34,6 +34,7 @@ export default function ContactUs() {
         title="Contact Sunrise Industries, Ahmedabad | SS Nipple Quotes"
         description="Call or WhatsApp +91 62641 31446 or send your size list for a quote on SS, MS and brass nipples. Works at Rakhiyal Road, Ahmedabad 380023."
         path="/contact-us"
+        image="/assets/images/nipple-range.webp"
         pageType="ContactPage"
         breadcrumbs={crumbs}
       />

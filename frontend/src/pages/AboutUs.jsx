@@ -39,6 +39,7 @@ export default function AboutUs() {
         title="About Sunrise Industries | SS Nipple Maker, Ahmedabad"
         description="Sunrise Industries has made stainless steel nipples, fittings and CNC parts in Ahmedabad since 2010. See how we work, check quality and serve buyers."
         path="/about-us"
+        image="/assets/images/gauge-check.webp"
         pageType="AboutPage"
         breadcrumbs={crumbs}
         extra={[faqSchema(aboutFaqs)]}
