@@ -76,12 +76,12 @@ for (const page of pages) {
 }
 save('404.html', (await buildPage('/404', [])).html);
 
-// Sitemap: every page once, with the date its content last changed
+// Sitemap: every page once, with the date its content last changed and its own picture
 save('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${built.map(({ path, module, data = [] }) => {
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+${built.map(({ path, module, image, data = [] }) => {
     const date = lastChanged([module, ...data]);
-    return `  <url><loc>${SITE_URL}${path}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}</url>`;
+    return `  <url><loc>${SITE_URL}${path}</loc>${date ? `<lastmod>${date}</lastmod>` : ''}${image ? `<image:image><image:loc>${SITE_URL}${image}</image:loc></image:image>` : ''}</url>`;
   }).join('\n')}
 </urlset>
 `);
