@@ -92,7 +92,7 @@
 }
 
 .sidebar-title {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.8px;
@@ -212,7 +212,7 @@
 
 .category-badge {
   display: inline-block;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.6px;
@@ -381,42 +381,46 @@
 }
 
 /* Mobile Accordion in drawer */
-.mobile-product-accordion {
-  width: 100%;
-  border-top: 1px solid #edf2f7;
-  border-bottom: 1px solid #edf2f7;
-  margin: 0.5rem 0;
-}
-
 .mobile-accordion-toggle {
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0.75rem 1rem;
-  background: #f8fafc;
+  padding: 0.85rem 0;
+  background: none;
   border: none;
+  border-bottom: 1px solid var(--light-border);
   font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 1rem;
+  font-weight: 600;
+  font-size: 1.05rem;
+  line-height: inherit;
   color: var(--text-primary);
   cursor: pointer;
 }
 
 .mobile-accordion-body {
-  padding: 0.5rem 1rem;
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  background: #ffffff;
+  padding: 0.35rem 0 0.35rem 1rem;
+  border-bottom: 1px solid var(--light-border);
 }
 
 .mobile-sublink {
-  font-size: 0.9rem;
-  color: #4a5568;
+  padding: 0.6rem 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
   text-decoration: none;
-  padding: 0.4rem 0;
-  border-bottom: 1px dashed #edf2f7;
+}
+
+.mobile-menu-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 1.5rem;
+}
+
+.mobile-menu-contact .btn {
+  flex: 1 1 200px;
 }
 
 /* --------------------------------------------------------------------------
@@ -697,7 +701,7 @@
 }
 
 .comp-sub {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   color: #64748b;
 }
 
@@ -745,7 +749,7 @@
 
 .btn-whatsapp {
   background-color: #25d366;
-  color: #ffffff;
+  color: #06281a;
   border: none;
   font-weight: 700;
   padding: 0.85rem 1.4rem;
@@ -756,7 +760,7 @@
 
 .btn-whatsapp:hover {
   background-color: #1ebc57;
-  color: #ffffff;
+  color: #06281a;
 }
 
 /* Quick Specs Summary Card */
@@ -1742,7 +1746,7 @@
   left: 12px;
   background: #fff3dc;
   color: #b45309;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 800;
   padding: 3px 8px;
   border-radius: 4px;
@@ -1813,20 +1817,36 @@
 /* --------------------------------------------------------------------------
    7. ENQUIRY MODAL (Quick Direct Factory RFQ)
    -------------------------------------------------------------------------- */
-.modal-backdrop {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+/* A native <dialog>, so the browser keeps the keyboard focus inside it */
+.modal-container {
+  width: min(650px, 100vw - 1.5rem);
+  max-width: none;
+  max-height: calc(100vh - 1.5rem);
+  max-height: calc(100dvh - 1.5rem);
+  margin: auto;
+  padding: 2.25rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #ffffff;
+  color: inherit;
+  border: none;
+  border-top: 4px solid var(--primary);
+  border-radius: 12px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+.modal-container[open] {
+  animation: fadeInModal 0.2s ease-out;
+}
+
+.modal-container::backdrop {
   background: rgba(15, 23, 42, 0.75);
   backdrop-filter: blur(4px);
-  z-index: 2000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-  animation: fadeInModal 0.2s ease-out;
+}
+
+/* The page behind the pop-up does not scroll */
+body:has(dialog[open]) {
+  overflow: hidden;
 }
 
 @keyframes fadeInModal {
@@ -1834,32 +1854,27 @@
   to { opacity: 1; }
 }
 
-.modal-container {
-  background: #ffffff;
-  border-radius: 12px;
-  width: 650px;
-  max-width: 100%;
-  max-height: 90vh;
-  overflow-y: auto;
-  padding: 2.25rem;
-  position: relative;
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
-  border-top: 4px solid var(--primary);
-}
-
+/* Stays in the corner while the form scrolls */
 .modal-close-btn {
-  position: absolute;
-  top: 16px;
-  right: 18px;
-  background: transparent;
+  position: sticky;
+  top: -1.25rem;
+  float: right;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: -1.25rem -1.25rem 0 0.5rem;
+  background: #ffffff;
   border: none;
-  font-size: 1.75rem;
-  color: #94a3b8;
+  border-radius: 50%;
+  color: #475569;
   cursor: pointer;
-  line-height: 1;
+  z-index: 1;
 }
 
 .modal-close-btn:hover {
+  background: #f1f5f9;
   color: #0f172a;
 }
 
@@ -1898,18 +1913,21 @@
 
 .form-row {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+  margin: 0;
 }
 
 .form-row-three {
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .form-group {
   display: flex;
   flex-direction: column;
   gap: 0.4rem;
+  min-width: 0;
+  margin: 0;
 }
 
 .form-group label {
@@ -1925,6 +1943,7 @@
   padding: 0.7rem 0.9rem;
   border: 1.5px solid #cbd5e1;
   border-radius: 6px;
+  background-color: #ffffff;
   font-size: 0.92rem;
   color: #1e293b;
   outline: none;
@@ -1953,8 +1972,7 @@
   margin: 0.65rem 0 0;
 }
 
-.form-error,
-.form-success {
+.form-error {
   margin: 0.75rem 0;
   padding: 0.75rem 1rem;
   border-radius: 6px;
@@ -1967,10 +1985,16 @@
   color: #b91c1c;
 }
 
-.form-success {
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  color: #15803d;
+.form-error-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.75rem;
+}
+
+.form-error-btns .btn {
+  flex: 1 1 180px;
+  padding-inline: 1rem;
 }
 
 /* Spam trap: hidden from people, filled in by bots */
@@ -2023,8 +2047,12 @@
    -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
   .product-showcase-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
     gap: 2rem;
+  }
+
+  .compliance-badges-strip {
+    grid-template-columns: repeat(2, 1fr);
   }
 
   .product-gallery-card {
@@ -2033,6 +2061,7 @@
 
   .main-image-viewport {
     height: 340px;
+    padding: 1.25rem;
   }
 
   .category-hero-layout {
@@ -2066,32 +2095,21 @@
     display: none; /* Handled via mobile drawer accordion on mobile */
   }
 
-  .category-cards-grid,
-  .products-directory-grid,
-  .related-products-grid,
-  .qa-grid,
-  .applications-visual-grid,
-  .features-cards-grid {
-    grid-template-columns: 1fr;
+  .modal-container {
+    padding: 1.5rem 1.15rem;
   }
 
-  .applications-bullet-list {
-    grid-template-columns: 1fr;
+  .modal-close-btn {
+    top: -0.75rem;
+    margin: -0.75rem -0.5rem 0 0.5rem;
   }
 
-  .form-row,
-  .form-row-three,
-  .form-grid-2,
-  .form-grid-3 {
-    grid-template-columns: 1fr;
+  .modal-title {
+    font-size: 1.4rem;
   }
 
-  .compliance-badges-strip {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .quick-specs-summary-card {
-    grid-template-columns: 1fr;
+  .modal-form {
+    gap: 0.9rem;
   }
 
   .product-main-heading {
@@ -2123,5 +2141,87 @@
   .custom-specs-callout {
     flex-direction: column;
     text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .category-cards-grid,
+  .products-directory-grid,
+  .qa-grid,
+  .applications-visual-grid,
+  .features-cards-grid,
+  .applications-bullet-list,
+  .quick-specs-summary-card {
+    grid-template-columns: 1fr;
+  }
+
+  .related-products-grid {
+    gap: 0.75rem;
+  }
+
+  .related-card-content {
+    padding: 1rem 0.6rem;
+  }
+
+  .related-card-img-wrap {
+    height: 150px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0.9rem;
+  }
+
+  /* Grade on its own line, then size and quantity side by side */
+  .form-row-three {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-row-three > :first-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Phones: picture, then name and buttons, then drawing and checks */
+@media (max-width: 700px) {
+  .product-hero-showcase {
+    padding: 1.5rem 0 2.5rem;
+  }
+
+  .product-showcase-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .product-gallery-card {
+    display: contents;
+  }
+
+  .product-meta-details {
+    margin: 1.5rem 0 0;
+  }
+
+  .main-image-viewport {
+    height: 280px;
+  }
+
+  .section-drawing,
+  .product-trust-strip {
+    order: 1;
+  }
+}
+
+/* All four product tabs fit on one line of a phone */
+@media (max-width: 480px) {
+  .product-tabs-header {
+    justify-content: space-between;
+    gap: 0.75rem;
+  }
+
+  .product-tab-btn {
+    padding-inline: 0;
+    font-size: 0.88rem;
   }
 }

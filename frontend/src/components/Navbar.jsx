@@ -2,6 +2,7 @@ import React, { lazy, Suspense, useState, useRef, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import EnquiryModal from './EnquiryModal';
 import { categoriesData } from '../data/categoriesData';
+import { PHONE, PHONE_HREF, whatsappLink } from '../site';
 
 // Holds every product, so it is only downloaded when someone opens the menu
 const MegaMenu = lazy(() => import('./MegaMenu'));
@@ -11,12 +12,13 @@ export default function Navbar() {
   const [megaMenuOpen, setMegaMenuOpen] = useState(false);
   const [mobileProductExpand, setMobileProductExpand] = useState(false);
   const [isQuoteModalOpen, setIsQuoteModalOpen] = useState(false);
+  const [quoteProduct, setQuoteProduct] = useState('Stainless Steel Pipe Nipples');
   
   const navProductRef = useRef(null);
   const closeTimeoutRef = useRef(null);
   const location = useLocation();
 
-  // Close mega menu on route change
+  // Close the menus on route change
   useEffect(() => {
     setMegaMenuOpen(false);
     setMobileMenuOpen(false);
@@ -35,6 +37,30 @@ export default function Navbar() {
       document.removeEventListener('mousedown', handleOutsideClick);
     };
   }, []);
+
+  // While the small-screen menu covers the page: no scrolling behind it, and Escape closes it
+  useEffect(() => {
+    if (!mobileMenuOpen) return undefined;
+    const closeOnEscape = (event) => event.key === 'Escape' && setMobileMenuOpen(false);
+    const wideScreen = window.matchMedia('(min-width: 1200px)');
+    const closeWhenWide = () => wideScreen.matches && setMobileMenuOpen(false);
+    document.body.classList.add('menu-open');
+    document.addEventListener('keydown', closeOnEscape);
+    wideScreen.addEventListener('change', closeWhenWide);
+    return () => {
+      document.body.classList.remove('menu-open');
+      document.removeEventListener('keydown', closeOnEscape);
+      wideScreen.removeEventListener('change', closeWhenWide);
+    };
+  }, [mobileMenuOpen]);
+
+  // On a product or category page the quote is for that page's product
+  const openQuote = () => {
+    const current = location.pathname.startsWith('/product') && document.querySelector('.breadcrumbs [aria-current]')?.textContent;
+    setQuoteProduct(current && current !== 'Products' ? current : 'Stainless Steel Pipe Nipples');
+    closeMenus();
+    setIsQuoteModalOpen(true);
+  };
 
   const handleMouseEnter = () => {
     if (closeTimeoutRef.current) {
@@ -82,7 +108,7 @@ export default function Navbar() {
             <img src="/assets/images/logo.svg" alt="Sunrise Industries, SS nipple manufacturer in Ahmedabad" width="260" height="52" />
           </Link>
 
-          <nav className={`nav-menu ${mobileMenuOpen ? 'active' : ''}`}>
+          <nav id="main-menu" className={`nav-menu ${mobileMenuOpen ? 'is-active' : ''}`}>
             <Link 
               to="/" 
               className={`nav-link ${location.pathname === '/' ? 'active' : ''}`}
@@ -133,12 +159,14 @@ export default function Navbar() {
                   type="button" 
                   className="mobile-accordion-toggle"
                   onClick={() => setMobileProductExpand(!mobileProductExpand)}
+                  aria-expanded={mobileProductExpand}
                 >
-                  <span>Explore Products</span>
-                  <span>{mobileProductExpand ? '−' : '+'}</span>
+                  <span>Products</span>
+                  <span aria-hidden="true">{mobileProductExpand ? '−' : '+'}</span>
                 </button>
                 {mobileProductExpand && (
                   <div className="mobile-accordion-body">
+                    <Link to="/products" className="mobile-sublink" onClick={closeMenus}>All products &rarr;</Link>
                     {categoriesData.map(cat => (
                       <Link 
                         key={cat.slug} 
@@ -181,28 +209,39 @@ export default function Navbar() {
             >
               Contact Us
             </Link>
+
+            {mobileMenuOpen && (
+              <div className="mobile-menu-contact">
+                <a href={PHONE_HREF} className="btn btn-outline">Call {PHONE}</a>
+                <a href={whatsappLink('Hi Sunrise Industries, I need a quote.')} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">WhatsApp Us</a>
+              </div>
+            )}
           </nav>
 
           <div className="nav-actions">
             <button 
               type="button" 
               className="btn btn-primary btn-sm nav-quote-btn" 
-              onClick={() => setIsQuoteModalOpen(true)}
+              onClick={openQuote}
+              aria-label="Get a quote"
+              aria-haspopup="dialog"
             >
-              Get a Quote &rarr;
+              <span><span className="nav-quote-long">Get a </span>Quote<span className="nav-quote-arrow"> &rarr;</span></span>
             </button>
           </div>
 
-          <button 
-            className="mobile-toggle" 
-            aria-label="Toggle navigation menu"
+          <button
+            type="button"
+            className="mobile-toggle"
+            aria-label={mobileMenuOpen ? 'Close menu' : 'Open menu'}
             aria-expanded={mobileMenuOpen}
+            aria-controls="main-menu"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             <svg viewBox="0 0 100 80" width="24" height="24">
-              <rect width="100" height="12" rx="6"/>
-              <rect y="30" width="100" height="12" rx="6"/>
-              <rect y="60" width="100" height="12" rx="6"/>
+              {mobileMenuOpen
+                ? <path d="M20 10l60 60M80 10L20 70" stroke="currentColor" strokeWidth="11" strokeLinecap="round" />
+                : <path d="M6 10h88M6 40h88M6 70h88" stroke="currentColor" strokeWidth="11" strokeLinecap="round" />}
             </svg>
           </button>
         </div>
@@ -212,7 +251,7 @@ export default function Navbar() {
       <EnquiryModal 
         isOpen={isQuoteModalOpen} 
         onClose={() => setIsQuoteModalOpen(false)} 
-        productName="Stainless Steel Pipe Nipples"
+        productName={quoteProduct}
       />
     </>
   );

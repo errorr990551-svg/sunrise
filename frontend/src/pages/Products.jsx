@@ -80,8 +80,8 @@ export default function Products() {
 
           <div className="catalog-search-bar">
             <input 
-              type="text" 
-              placeholder="Search by nipple type, material grade, or thread standard..." 
+              type="search"
+              placeholder="Search, e.g. hex nipple"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               aria-label="Search products"

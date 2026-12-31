@@ -1,8 +1,9 @@
 import React, { useId, useState } from 'react';
-import { sendEnquiry } from '../utils/sendEnquiry';
+import { enquiryOnWhatsApp, sendEnquiry } from '../utils/sendEnquiry';
+import { PHONE, PHONE_HREF } from '../site';
 
 // Quote request form, used inside the pop-up and directly on pages.
-export default function QuoteForm({ productName, className = '' }) {
+export default function QuoteForm({ productName, nameRef, onSent, className = '' }) {
   const id = useId();
   const [formData, setFormData] = useState({
     name: '',
@@ -17,18 +18,19 @@ export default function QuoteForm({ productName, className = '' }) {
   });
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
-  const [error, setError] = useState('');
+  const [error, setError] = useState(null);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (sending) return;
     setSending(true);
-    setError('');
+    setError(null);
     try {
       await sendEnquiry({ ...formData, product: productName });
       setSubmitted(true);
+      onSent?.();
     } catch (err) {
-      setError(err.message);
+      setError(err);
     } finally {
       setSending(false);
     }
@@ -36,12 +38,12 @@ export default function QuoteForm({ productName, className = '' }) {
 
   if (submitted) {
     return (
-      <div className="modal-success-state">
+      <div className="modal-success-state" role="status">
         <div className="success-icon">&#10003;</div>
         <p className="success-title">Thank you for your enquiry!</p>
         <p>Our sales engineer is reviewing your requirement and will share a formal quote within 2 working hours.</p>
         <div className="quick-contact-reminder">
-          Need immediate dispatch? Call: <a href="tel:+916264131446">+91 62641 31446</a>
+          Need immediate dispatch? Call: <a href={PHONE_HREF}>{PHONE}</a>
         </div>
       </div>
     );
@@ -54,6 +56,7 @@ export default function QuoteForm({ productName, className = '' }) {
           <label htmlFor={`${id}-name`}>Full Name *</label>
           <input
             id={`${id}-name`}
+            ref={nameRef}
             autoComplete="name"
             type="text" 
             required 
@@ -67,7 +70,8 @@ export default function QuoteForm({ productName, className = '' }) {
           <input
             id={`${id}-phone`}
             autoComplete="tel"
-            type="tel" 
+            type="tel"
+            minLength={7}
             required 
             placeholder="e.g. +91 98765 43210" 
             value={formData.phone}
@@ -126,7 +130,7 @@ export default function QuoteForm({ productName, className = '' }) {
           <input
             id={`${id}-size`}
             type="text"
-            placeholder='e.g. 1/2" NB, Sch 40'
+            placeholder='e.g. 1/2" NB'
             value={formData.size}
             onChange={(e) => setFormData({...formData, size: e.target.value})}
           />
@@ -167,7 +171,17 @@ export default function QuoteForm({ productName, className = '' }) {
       />
 
       <div className="modal-actions">
-        {error && <p className="form-error" role="alert">{error}</p>}
+        {error && (
+          <div className="form-error" role="alert">
+            <p>{error.message}</p>
+            {!error.canFix && (
+              <div className="form-error-btns">
+                <a href={enquiryOnWhatsApp({ ...formData, product: productName })} target="_blank" rel="noopener noreferrer" className="btn btn-whatsapp">Send on WhatsApp</a>
+                <a href={PHONE_HREF} className="btn btn-outline">Call {PHONE}</a>
+              </div>
+            )}
+          </div>
+        )}
         <button type="submit" className="btn btn-primary modal-submit-btn" disabled={sending}>
           {sending ? 'Sending…' : <>Submit RFQ & Get Quote &rarr;</>}
         </button>

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import Breadcrumbs from '../components/Breadcrumbs';
 import FaqAccordion from '../components/FaqAccordion';
 import Img from '../components/Img';
+import LinkTable from '../components/LinkTable';
 import QuoteSection from '../components/QuoteSection';
 import Seo from '../components/Seo';
 import NotFound from './NotFound';
@@ -175,7 +176,7 @@ export default function CityDetail({ state, cities }) {
             </div>
           </div>
 
-          <div className="cards-grid">
+          <div className="cards-grid-5 range-grid">
             {localTypes.map((type) => (
               <div key={type.slug} className="feature-card">
                 <div className="product-thumb-wrap">
@@ -204,30 +205,17 @@ export default function CityDetail({ state, cities }) {
             <h2>Which Nipple Fits Which Job in {city.name}</h2>
           </div>
 
-          <div style={{ overflowX: 'auto' }}>
-            <table className="specs-table-bordered">
-              <thead>
-                <tr>
-                  <th style={{ width: '32%' }}>Application / Duty</th>
-                  <th>Grade</th>
-                  <th>Type</th>
-                  <th>Thread / Wall</th>
-                  <th>Engineering Note</th>
-                </tr>
-              </thead>
-              <tbody>
-                {city.snapshotTable.map((row, idx) => (
-                  <tr key={idx}>
-                    <td><strong>{row.app}</strong></td>
-                    <td><span className="badge badge-316">{row.grade}</span></td>
-                    <td>{row.type}</td>
-                    <td>{[row.thread, row.wall].filter(Boolean).join(', ') || 'BSPT / NPT'}</td>
-                    <td>{row.note}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <LinkTable
+            label={`Nipple by job in ${city.name}`}
+            columns={['Application / duty', 'Grade', 'Type', 'Thread / wall', 'Engineering note']}
+            rows={city.snapshotTable.map((row) => [
+              row.app,
+              <span key="grade" className="badge badge-316">{row.grade}</span>,
+              row.type,
+              [row.thread, row.wall].filter(Boolean).join(', ') || 'BSPT / NPT',
+              row.note
+            ])}
+          />
           <p style={{ marginTop: '1.25rem' }}>
             Check exact sizes in the <Link to="/product-category/ss-nipples#size-chart">SS nipple size and weight chart</Link> and the <Link to="/product-category/ss-nipples#thread-chart">BSP and NPT thread chart</Link>.
           </p>
@@ -244,7 +232,7 @@ export default function CityDetail({ state, cities }) {
             {city.questionsSubtitle && <p className="section-subhead">{city.questionsSubtitle}</p>}
           </div>
 
-          <div className="iota-steps-flow">
+          <div className="iota-steps-flow fits-row">
             {city.questions.map((q, idx) => (
               <div key={q.title} className="iota-step-card">
                 <div className="iota-step-top">
@@ -257,9 +245,6 @@ export default function CityDetail({ state, cities }) {
                 </div>
                 <h3 className="iota-step-title">{q.title}</h3>
                 <p className="iota-step-desc">{q.text}</p>
-                {idx < city.questions.length - 1 && (
-                  <div className="iota-step-connector">&rarr;</div>
-                )}
               </div>
             ))}
           </div>
@@ -275,21 +260,21 @@ export default function CityDetail({ state, cities }) {
           </div>
 
           <div className="metallurgy-center-wrap">
-            <div style={{ overflowX: 'auto' }}>
-              <table className="metallurgy-table-center">
+            <div className="table-scroll" tabIndex={0} role="region" aria-label="Material guide">
+              <table className="metallurgy-table-center stack-table">
                 <thead>
                   <tr>
-                    <th>Material</th>
-                    <th>Works Well When…</th>
-                    <th>Think Twice When…</th>
+                    <th scope="col">Material</th>
+                    <th scope="col">Works Well When…</th>
+                    <th scope="col">Think Twice When…</th>
                   </tr>
                 </thead>
                 <tbody>
                   {city.materialTable.map((m, idx) => (
                     <tr key={idx}>
-                      <td><strong>{m.mat}</strong></td>
-                      <td>{m.good}</td>
-                      <td>{m.bad}</td>
+                      <th scope="row">{m.mat}</th>
+                      <td data-label="Works well when">{m.good}</td>
+                      <td data-label="Think twice when">{m.bad}</td>
                     </tr>
                   ))}
                 </tbody>

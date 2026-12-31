@@ -65,7 +65,6 @@
 .ref-table-block + .ref-table-block { margin-top: 3rem; }
 .ref-table-scroll { overflow-x: auto; border: 1px solid var(--light-border); border-radius: var(--radius-md); background: #fff; }
 .ref-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
-.ref-table caption { text-align: left; padding: 0.85rem 1rem; color: var(--text-muted); font-size: 0.9rem; }
 .ref-table th, .ref-table td { padding: 0.65rem 1rem; text-align: left; border-top: 1px solid var(--light-border); white-space: nowrap; }
 .ref-table thead th { background: var(--dark-bg); color: #fff; font-weight: 600; white-space: normal; vertical-align: bottom; }
 .ref-table tbody th { color: var(--text-primary); font-weight: 600; }
@@ -153,12 +152,14 @@ p + .po-card { margin-top: 1.5rem; }
 .custom-fab-content h3 { font-size: 1.2rem; margin: 1.5rem 0 0.5rem; }
 .custom-fab-content .tick-list + p { margin-top: 1.25rem; }
 #purchase-order-chart td { white-space: normal; min-width: 180px; }
-#certificate-chart td, #hsn-gst-chart td { white-space: normal; min-width: 160px; }
 
 /* Long words in the trust figures must not push the page wider than a phone */
 @media (max-width: 768px) {
-  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .stat-card { padding: 1rem 0.25rem; }
+}
+@media (max-width: 600px) {
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat-card { border-right: 0; border-bottom: 1px solid var(--light-border); }
   .stat-number { font-size: clamp(1.25rem, 6.4vw, 2.25rem); overflow-wrap: anywhere; }
 }
 
@@ -176,8 +177,8 @@ h3.section-gap { font-size: 1.35rem; margin-bottom: 0.75rem; }
 #bulk-buying .bulk-split .tick-list { margin-bottom: 1rem; }
 
 @media (max-width: 900px) {
-  .ref-table-text tbody th { min-width: 140px; }
-  .ref-table-text td { min-width: 170px; }
+  .ref-table-text tbody th { min-width: 120px; }
+  .ref-table-text td { min-width: 110px; }
 }
 
 .ref-table-lead { max-width: 850px; margin-bottom: 1rem; }
@@ -228,26 +229,31 @@ h3.section-gap { font-size: 1.35rem; margin-bottom: 0.75rem; }
   .stack-table tbody th { min-width: 0; padding: 0 0 0.35rem; border: 0; font-size: 1.05rem; }
   .stack-table td { min-width: 0; padding: 0.15rem 0; border: 0; }
   .stack-table td::before { content: attr(data-label) ': '; color: var(--text-muted); font-weight: 600; }
+  /* One column of answers needs no label */
+  .stack-table td:only-of-type::before { content: none; }
 }
 
 /* Long words in the trust figures must stay inside their box on tablets and desktops too */
-@media (min-width: 769px) {
+@media (min-width: 601px) {
   .stat-card { min-width: 0; }
   .stat-number { font-size: clamp(1.5rem, 2.5vw, 2.25rem); }
 }
+@media (min-width: 601px) and (max-width: 768px) { .stat-number { font-size: clamp(1.3rem, 3.2vw, 1.5rem); } }
 
 /* Home page: material guide rows and product range */
 .table-scroll { overflow-x: auto; }
-.metallurgy-table-center tbody th { background: transparent; border: 1px solid #e2e8f0; }
+.metallurgy-table-center tbody th { background: transparent; border: 1px solid #e2e8f0; color: var(--text-primary); }
 @media (max-width: 640px) {
   .metallurgy-table-center.stack-table tbody th, .metallurgy-table-center.stack-table td { padding: 0.15rem 0; border: 0; text-align: left; }
   .metallurgy-table-center.stack-table tbody th { padding-bottom: 0.4rem; }
+}
+@media (max-width: 600px) {
   .range-grid { gap: 0.9rem; }
-  .range-grid .feature-card { display: grid; grid-template-columns: 96px 1fr; column-gap: 1rem; padding: 1rem; text-align: left; align-items: start; }
+  .range-grid .feature-card { display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 1rem; padding: 1rem; text-align: left; align-items: start; }
   .range-grid .product-thumb-wrap { grid-row: 1 / span 3; width: 96px; height: 96px; margin: 0; padding: 0.4rem; }
   .range-grid .feature-card-title { margin: 0 0 0.25rem; font-size: 1.1rem; }
   .range-grid .feature-card-desc { margin: 0 0 0.5rem; }
-  .range-grid .feature-card-btn { justify-self: start; margin: 0; }
+  .range-grid .feature-card-btn { justify-self: start; margin: 0; padding-inline: 0.75rem; white-space: normal; }
 }
 
 /* State pages, contact template, company facts and category notes */
@@ -262,3 +268,39 @@ h3.section-gap { font-size: 1.35rem; margin-bottom: 0.75rem; }
 .market-state-block .market-state-header { flex-direction: column; align-items: flex-start; gap: 0.25rem; }
 .market-state-header .market-state-summary { margin: 0; }
 .dir-card-footer .btn { padding-inline: 0.75rem; white-space: nowrap; }
+
+/* Touch screens: links and buttons big enough for a finger, and fields iPhones do not zoom into */
+@media (max-width: 1199px), (pointer: coarse) {
+  .form-group input, .form-group select, .form-group textarea, .market-search-input { font-size: 16px; }
+  .footer-links { gap: 0; }
+  .footer-links > a, .footer-contact-item a, .footer-states a { padding-block: 0.5rem; }
+  .footer-states { row-gap: 0; }
+  .footer-states > span { padding-block: 0.5rem; }
+  .contact-details dd > a { display: inline-block; padding-block: 0.5rem; }
+  .breadcrumbs { flex-wrap: wrap; row-gap: 0; }
+  .breadcrumbs a { padding-block: 0.6rem; }
+  .filter-pill, .feature-card-btn, .category-pill-tag { min-height: 40px; }
+  .category-pill-tag { display: inline-flex; align-items: center; }
+  .feature-card-btn { padding-block: 0.6rem; }
+  .products-filter-bar { top: var(--header-small); padding: 0.75rem 0; }
+}
+@media (max-height: 500px) { .products-filter-bar { position: static; } }
+
+.feature-card .tick-list { text-align: left; }
+.cards-grid-5 .feature-card { padding: 1.5rem 1rem; }
+.cards-grid-5 .feature-card-btn { padding-inline: 0.75rem; font-size: 0.82rem; }
+@media (min-width: 601px) { .iota-steps-flow.fits-row { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); } }
+.steps-list { max-width: 850px; margin: 0; padding-left: 1.4rem; list-style: decimal; }
+.steps-list li { padding: 0.35rem 0 0.35rem 0.25rem; }
+.steps-list li::marker { color: var(--primary-dark); font-weight: 700; }
+
+/* Phones: buttons in a stack share one width, and labels stay short */
+@media (max-width: 480px) {
+  .hero-actions, .quote-section-btns, .product-actions-row, .category-hero-actions { flex-direction: column; align-items: stretch; gap: 0.75rem; }
+  .hero-tagline { padding: 0.4rem 0.8rem; }
+  .hero-tagline p { font-size: 0.8rem !important; letter-spacing: 0.02em; }
+  .stats-grid .stat-card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+
+/* A picture that fails to load must not stretch its card past the screen */
+[class*='-grid'] > *, [class*='-card'], [class*='-img-wrap'], [class*='-thumb-wrap'] { min-width: 0; }

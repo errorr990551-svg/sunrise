@@ -14,6 +14,7 @@ const crumbs = [{ name: 'Bulk Orders', path: '/bulk-orders' }];
 
 const orderFields = {
   id: 'purchase-order-chart',
+  wrap: true,
   title: 'What to Write on a Bulk Purchase Order',
   caption: 'Nine details that stop most questions, delays and rejections.',
   columns: ['Detail', 'Good example', 'What goes wrong without it'],
@@ -33,6 +34,7 @@ const orderFields = {
 
 const certificates = {
   id: 'certificate-chart',
+  wrap: true,
   title: 'EN 10204 Certificate Types',
   caption: 'Name the type in your order. "With test certificate" is not specific enough.',
   columns: ['Type', 'What it is', 'Who signs it', 'Typical use'],
@@ -47,6 +49,7 @@ const certificates = {
 
 const gstTable = {
   id: 'hsn-gst-chart',
+  wrap: true,
   title: 'Usual HSN Headings and GST',
   caption: 'For planning only. The rate and code that apply are the ones on the tax invoice.',
   columns: ['Goods', 'Usual HSN heading', 'Usual GST'],

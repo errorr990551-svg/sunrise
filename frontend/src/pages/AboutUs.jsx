@@ -92,7 +92,7 @@ export default function AboutUs() {
             <p className="section-subhead">Our main product and what grew around it</p>
           </div>
 
-          <div className="cards-grid">
+          <div className="cards-grid range-grid">
             <div className="feature-card">
               <div className="product-thumb-wrap"><Img src={productImage('ss-304-nipple')} alt={imageAlt(productImage('ss-304-nipple'))} /></div>
               <h3 className="feature-card-title">Stainless Steel Nipples</h3>

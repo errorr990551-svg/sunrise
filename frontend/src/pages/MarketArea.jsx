@@ -82,7 +82,7 @@ export default function MarketArea() {
           <div className="market-search-wrap">
             <input
               type="text"
-              placeholder="Search city (e.g. Hyderabad, Bengaluru, Mumbai, Pune, Chennai)..."
+              placeholder="Search a city, e.g. Pune"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               aria-label="Search for a city or state"
